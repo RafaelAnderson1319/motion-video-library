@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Teaser 01.01.2027</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 720px;
+    height: 1280px;
+    overflow: hidden;
+    background: #22040B;
+    font-family: Georgia, "Times New Roman", "Palatino Linotype", serif;
+  }
+  #stage {
+    position: relative;
+    width: 720px;
+    height: 1280px;
+    overflow: hidden;
+    background: #651424;
+    perspective: 1400px;
+  }
+  .layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  /* Z0: Cozy classroom burgundy wall */
+  #bg-wall {
+    position: absolute;
+    inset: -40px;
+    background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat;
+    transform-origin: center center;
+    will-change: transform, filter;
+  }
+  #vignette {
+    background: radial-gradient(circle at 50% 44%, rgba(101,20,36,0.06) 15%, rgba(45,6,14,0.58) 72%, rgba(20,2,6,0.88) 100%);
+  }
+  /* Z1: Soft volumetric orange neon ambient glow */
+  #ambient-glow {
+    background: radial-gradient(circle at 50% 45%, rgba(255,88,37,0.38) 0%, rgba(255,196,163,0.12) 32%, rgba(255,88,37,0) 68%);
+    mix-blend-mode: screen;
+    opacity: 0.35;
+  }
+  .scene {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transform-style: preserve-3d;
+  }
+
+  /* ---- SCENE 1: Calendar page flipping onto burgundy wall + orange neon outline ---- */
+  #s1-cal-wrap {
+    position: absolute;
+    left: 50%;
+    top: 43%;
+    width: 430px;
+    height: 430px;
+    margin-left: -215px;
+    margin-top: -215px;
+    transform-style: preserve-3d;
+  }
+  #s1-cal-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 34px 70px rgba(18,2,6,0.72), 0 10px 24px rgba(18,2,6,0.5);
+    background: #651424;
+  }
+  #s1-cal-img {
+    width: 118%;
+    height: 118%;
+    margin-left: -9%;
+    margin-top: -9%;
+    object-fit: cover;
+    display: block;
+  }
+  #s1-neon-svg {
+    position: absolute;
+    inset: -24px;
+    width: calc(100% + 48px);
+    height: calc(100% + 48px);
+    overflow: visible;
+  }
+  .tape-strip {
+    position: absolute;
+    top: -16px;
+    width: 44px;
+    height: 64px;
+    background: linear-gradient(180deg, rgba(255,196,163,0.92), rgba(255,244,236,0.78));
+    border-radius: 3px;
+    box-shadow: 0 6px 14px rgba(25,4,10,0.45);
+    opacity: 0;
+  }
+  #s1-tape-l { left: 74px; transform: rotate(-5deg); }
+  #s1-tape-r { right: 74px; transform: rotate(5deg); }
+
+  /* ---- SCENE 2: Flying cut-out paper pieces assembling wall panel (slightly out of focus) ---- */
+  #s2-panel-wrap {
+    position: absolute;
+    left: 50%;
+    top: 44%;
+    width: 530px;
+    height: 760px;
+    margin-left: -265px;
+    margin-top: -380px;
+    border-radius: 26px;
+    overflow: hidden;
+    box-shadow: 0 38px 90px rgba(18,2,6,0.78), 0 0 60px rgba(255,88,37,0.22);
+    opacity: 0;
+  }
+  #s2-panel-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.06);
+  }
+  #s2-pieces-layer {
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+  }
+  .cutout-piece {
+    position: absolute;
+    filter: drop-shadow(0 14px 20px rgba(20,3,8,0.62));
+    will-change: transform, opacity;
+  }
+  .num-card {
+    width: 78px;
+    height: 92px;
+    border-radius: 10px;
+    background: #FFF4EC;
+    border: 3px solid #FF5825;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #651424;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    font-size: 40px;
+    box-shadow: 0 14px 24px rgba(20,3,8,0.55);
+  }
+  .border-strip {
+    width: 240px;
+    height: 36px;
+    border-radius: 18px;
+    background: repeating-radial-gradient(circle at 18px 36px, #FFC4A3 0 15px, #FF5825 15px 18px, transparent 18px);
+    background-color: #FFF4EC;
+    border: 2px solid #FF5825;
+  }
+
+  /* ---- SCENE 3 & 4: Swirling Calendar Pages + Heavily Blurred Official Logo + Orange Neon Halo ---- */
+  #logo-stage {
+    position: absolute;
+    left: 50%;
+    top: 43%;
+    width: 440px;
+    height: 440px;
+    margin-left: -220px;
+    margin-top: -220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+  }
+  #logo-halo {
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,88,37,0.88);
+    box-shadow:
+      0 0 22px rgba(255,88,37,0.95),
+      0 0 60px rgba(255,88,37,0.65),
+      0 0 120px rgba(255,88,37,0.38),
+      inset 0 0 38px rgba(255,88,37,0.45);
+    background: radial-gradient(circle, rgba(255,244,236,0.22) 0%, rgba(255,88,37,0.12) 55%, rgba(101,20,36,0) 75%);
+  }
+  #logo-badge-bg {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,244,236,0.92) 0%, rgba(255,244,236,0.72) 65%, rgba(255,196,163,0.0) 100%);
+    filter: blur(18px);
+  }
+  #official-logo {
+    position: relative;
+    width: 310px;
+    height: 310px;
+    object-fit: contain;
+    /* Official logo untouched — ONLY blurred so brand name remains unreadable! */
+    filter: blur(21px);
+    transform-origin: center center;
+  }
+
+  .flip-page {
+    position: absolute;
+    left: 50%;
+    top: 43%;
+    width: 340px;
+    height: 370px;
+    margin-left: -170px;
+    margin-top: -185px;
+    border-radius: 14px;
+    background: #FFF4EC;
+    border: 3px solid #FFC4A3;
+    box-shadow: 0 24px 55px rgba(15,2,6,0.68);
+    overflow: hidden;
+    transform-style: preserve-3d;
+    opacity: 0;
+  }
+  .flip-page-top {
+    height: 54px;
+    background: linear-gradient(180deg, #FF5825, #E44717);
+    border-bottom: 4px dotted #FFF4EC;
+  }
+  .flip-page-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px 4px;
+    padding: 20px 18px;
+    color: #651424;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  /* Scene 4 foreground giant calendar wipe */
+  #s4-wipe-page {
+    position: absolute;
+    left: 50%;
+    top: 44%;
+    width: 640px;
+    height: 760px;
+    margin-left: -320px;
+    margin-top: -380px;
+    border-radius: 22px;
+    background: linear-gradient(155deg, #FFF4EC 0%, #FFE4D1 100%);
+    box-shadow: -35px 0 90px rgba(12,1,4,0.85), 35px 0 90px rgba(12,1,4,0.85);
+    border: 4px solid #FFC4A3;
+    overflow: hidden;
+    opacity: 0;
+  }
+  #s4-wipe-page .flip-page-top { height: 96px; }
+  #s4-wipe-page .flip-page-grid { font-size: 34px; gap: 22px 10px; padding: 36px 28px; }
+
+  /* ---- SCENE 5: Wall panel + blurred logo in bg, foreground calendar turning to glowing neon "01.01.2027" ---- */
+  #s5-bg-panel {
+    position: absolute;
+    left: 50%;
+    top: 45%;
+    width: 600px;
+    height: 860px;
+    margin-left: -300px;
+    margin-top: -430px;
+    border-radius: 28px;
+    overflow: hidden;
+    opacity: 0.42;
+    filter: blur(5px) brightness(0.76);
+  }
+  #s5-bg-panel img { width: 100%; height: 100%; object-fit: cover; }
+  #s5-bg-logo-wrap {
+    position: absolute;
+    left: 50%;
+    top: 23%;
+    width: 240px;
+    height: 240px;
+    margin-left: -120px;
+    margin-top: -120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #s5-bg-logo-halo {
+    position: absolute;
+    inset: -12px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,244,236,0.55) 0%, rgba(255,88,37,0.34) 48%, rgba(101,20,36,0) 74%);
+    filter: blur(16px);
+  }
+  #s5-bg-logo {
+    position: relative;
+    width: 195px;
+    height: 195px;
+    object-fit: contain;
+    filter: blur(18px);
+    opacity: 0.85;
+  }
+  #s5-date-card-wrap {
+    position: absolute;
+    left: 50%;
+    top: 56%;
+    width: 540px;
+    height: 360px;
+    margin-left: -270px;
+    margin-top: -180px;
+    transform-style: preserve-3d;
+  }
+  #s5-date-card {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #3D0A16 0%, #24050D 100%);
+    border: 3px solid rgba(255,88,37,0.85);
+    box-shadow:
+      0 30px 80px rgba(10,1,3,0.85),
+      0 0 36px rgba(255,88,37,0.55),
+      inset 0 0 42px rgba(255,88,37,0.22);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .cal-rings {
+    position: absolute;
+    top: 16px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0 70px;
+  }
+  .cal-ring {
+    width: 18px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(180deg, #FFC4A3, #FF5825);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+  }
+  #s5-neon-date {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 86px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #FFF4EC;
+    margin-top: 22px;
+    text-shadow:
+      0 0 8px #FFF4EC,
+      0 0 22px #FF5825,
+      0 0 48px #FF5825,
+      0 0 95px rgba(255,88,37,0.9);
+  }
+
+  /* ---- Z4: Global Cream Serif On-Screen Captions (Scenes 1-4) ---- */
+  #caption-wrap {
+    position: absolute;
+    left: 48px;
+    right: 48px;
+    bottom: 148px;
+    text-align: center;
+    z-index: 40;
+  }
+  #caption-text {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 48px;
+    line-height: 1.24;
+    font-weight: 400;
+    color: #FFF4EC;
+    letter-spacing: 0.4px;
+    text-shadow:
+      0 6px 26px rgba(18,2,6,0.92),
+      0 0 24px rgba(255,88,37,0.34);
+    opacity: 0;
+  }
+
+  #dust-canvas {
+    position: absolute;
+    inset: 0;
+    z-index: 35;
+  }
+  #fade-overlay {
+    position: absolute;
+    inset: 0;
+    background: #140207;
+    opacity: 0;
+    z-index: 60;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="bg-wall"></div>
+  <div id="vignette" class="layer"></div>
+  <div id="ambient-glow" class="layer"></div>
+
+  <!-- SCENE 1 (0-8s) -->
+  <div id="scene-1" class="scene">
+    <div id="s1-cal-wrap">
+      <div id="s1-tape-l" class="tape-strip"></div>
+      <div id="s1-tape-r" class="tape-strip"></div>
+      <div id="s1-cal-card">
+        <img id="s1-cal-img" src="assets/calendar_page_3d.jpg" alt="" />
+      </div>
+      <svg id="s1-neon-svg" viewBox="0 0 478 478">
+        <defs>
+          <filter id="neon-blur" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="8" result="b1" />
+            <feGaussianBlur stdDeviation="18" result="b2" />
+            <feMerge>
+              <feMergeNode in="b2" />
+              <feMergeNode in="b1" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+        <rect id="s1-neon-rect" x="22" y="22" width="434" height="434" rx="16" ry="16"
+          fill="none" stroke="#FF5825" stroke-width="5"
+          stroke-dasharray="1736" stroke-dashoffset="1736"
+          filter="url(#neon-blur)" />
+        <rect id="s1-neon-core" x="22" y="22" width="434" height="434" rx="16" ry="16"
+          fill="none" stroke="#FFF4EC" stroke-width="1.8"
+          stroke-dasharray="1736" stroke-dashoffset="1736" opacity="0.85" />
+      </svg>
+    </div>
+  </div>
+
+  <!-- SCENE 2 (8-16s) -->
+  <div id="scene-2" class="scene">
+    <div id="s2-panel-wrap">
+      <img id="s2-panel-img" src="assets/wall_panel_3d_craft.jpg" alt="" />
+    </div>
+    <div id="s2-pieces-layer"></div>
+  </div>
+
+  <!-- SCENE 3 & 4 SHARED LOGO STAGE + PAGES -->
+  <div id="scene-34" class="scene">
+    <div id="logo-stage">
+      <div id="logo-halo"></div>
+      <div id="logo-badge-bg"></div>
+      <img id="official-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s3-pages-layer"></div>
+    <div id="s4-wipe-page">
+      <div class="flip-page-top"></div>
+      <div class="flip-page-grid" id="s4-wipe-grid"></div>
+    </div>
+  </div>
+
+  <!-- SCENE 5 (32-40s) -->
+  <div id="scene-5" class="scene">
+    <div id="s5-bg-panel">
+      <img src="assets/wall_panel_3d_craft.jpg" alt="" />
+    </div>
+    <div id="s5-bg-logo-wrap">
+      <div id="s5-bg-logo-halo"></div>
+      <img id="s5-bg-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s5-date-card-wrap">
+      <div id="s5-date-card">
+        <div class="cal-rings">
+          <div class="cal-ring"></div>
+          <div class="cal-ring"></div>
+          <div class="cal-ring"></div>
+          <div class="cal-ring"></div>
+        </div>
+        <div id="s5-neon-date">01.01.2027</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Z3: Paper Dust Particles -->
+  <canvas id="dust-canvas" width="720" height="1280"></canvas>
+
+  <!-- Z4: Cream Serif Captions -->
+  <div id="caption-wrap">
+    <div id="caption-text"></div>
+  </div>
+
+  <!-- Fade In/Out -->
+  <div id="fade-overlay"></div>
+</div>
+
+<script>
+// ---- PROFESSIONAL AFTER EFFECTS-STYLE EASING LIBRARY ----
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const norm = (t, t0, t1) => clamp((t - t0) / (t1 - t0), 0, 1);
+
+const easeOutExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const easeInExpo = x => x <= 0 ? 0 : Math.pow(2, 10 * (x - 1));
+const easeInOutQuart = x => x < 0.5 ? 8 * x * x * x * x : 1 - Math.pow(-2 * x + 2, 4) / 2;
+const easeOutQuint = x => 1 - Math.pow(1 - x, 5);
+const easeOutCubic = x => 1 - Math.pow(1 - x, 3);
+const easeInOutCubic = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+// Organic damped spring (smooth overshoot, zero jitter)
+function springOut(x, zeta = 0.62, omega = 11.5) {
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  const wd = omega * Math.sqrt(Math.max(0.01, 1 - zeta * zeta));
+  const raw = 1 - Math.exp(-zeta * omega * x) * (Math.cos(wd * x) + (zeta / Math.sqrt(1 - zeta * zeta)) * Math.sin(wd * x));
+  // normalize endpoint cleanly to 1
+  const end = 1 - Math.exp(-zeta * omega) * (Math.cos(wd) + (zeta / Math.sqrt(1 - zeta * zeta)) * Math.sin(wd));
+  return raw / end;
+}
+
+// Deterministic pseudo-random
+function mulberry32(a) {
+  return function() {
+    let t = a += 0x6D2B79F5;
+    t = Math.imul(t ^ t >>> 15, t | 1);
+    t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+const rand = mulberry32(20270101);
+
+// ---- BUILD PAPER DUST PARTICLES (68 warm bokeh motes) ----
+const dustParticles = Array.from({ length: 68 }, () => ({
+  x: rand() * 720,
+  y: rand() * 1280,
+  r: 1.2 + rand() * 4.2,
+  vx: (rand() - 0.35) * 14,
+  vy: -(8 + rand() * 22),
+  phase: rand() * Math.PI * 2,
+  alpha: 0.16 + rand() * 0.52,
+  color: rand() > 0.35 ? '#FFF4EC' : (rand() > 0.4 ? '#FFC4A3' : '#FF5825'),
+  blur: rand() > 0.65 ? 3 : 0.8
+}));
+
+// ---- BUILD SCENE 2 FLYING CUT-OUT PAPER PIECES (stars, clouds, borders, number cards — ZERO readable words!) ----
+const s2Layer = document.getElementById('s2-pieces-layer');
+const pieceDefs = [];
+
+function starSVG(fill, stroke, size) {
+  return `<svg width="${size}" height="${size}" viewBox="0 0 100 100">
+    <polygon points="50,6 63,36 96,38 71,59 79,92 50,74 21,92 29,59 4,38 37,36"
+      fill="${fill}" stroke="${stroke}" stroke-width="4" stroke-linejoin="round"/>
+  </svg>`;
+}
+function sparkleSVG(fill, size) {
+  return `<svg width="${size}" height="${size}" viewBox="0 0 100 100">
+    <path d="M50 4 Q56 44 96 50 Q56 56 50 96 Q44 56 4 50 Q44 44 50 4 Z" fill="${fill}" />
+  </svg>`;
+}
+function cloudSVG(fill, stroke, size) {
+  return `<svg width="${size}" height="${Math.round(size*0.64)}" viewBox="0 0 180 115">
+    <path d="M36 98 H144 C162 98 174 86 174 70 C174 55 162 44 147 44 C144 23 126 8 104 8 C84 8 68 20 62 37 C56 34 50 33 44 33 C24 33 8 49 8 68 C8 85 20 98 36 98 Z"
+      fill="${fill}" stroke="${stroke}" stroke-width="3.5"/>
+  </svg>`;
+}
+
+const s2Specs = [
+  { html: cloudSVG('#FFF4EC', '#FFC4A3', 175), sx: -220, sy: 240, tx: 140, ty: 440, r0: -25, r1: -3, t0: 8.25, dur: 1.55 },
+  { html: cloudSVG('#FFF4EC', '#FFC4A3', 155), sx: 880, sy: 300, tx: 425, ty: 465, r0: 28, r1: 4, t0: 8.55, dur: 1.55 },
+  { html: starSVG('#FF5825', '#FFF4EC', 88), sx: -120, sy: 120, tx: 165, ty: 600, r0: -140, r1: -12, t0: 8.75, dur: 1.45 },
+  { html: starSVG('#FFC4A3', '#FF5825', 74), sx: 840, sy: 180, tx: 495, ty: 590, r0: 150, r1: 14, t0: 9.05, dur: 1.45 },
+  { html: sparkleSVG('#FF5825', 62), sx: 360, sy: -120, tx: 330, ty: 240, r0: -90, r1: 0, t0: 9.25, dur: 1.35 },
+  { html: `<div class="border-strip"></div>`, sx: -280, sy: 210, tx: 240, ty: 190, r0: -18, r1: 0, t0: 9.45, dur: 1.4 },
+  { html: `<div class="border-strip"></div>`, sx: 960, sy: 880, tx: 240, ty: 880, r0: 16, r1: 0, t0: 9.75, dur: 1.4 },
+  { html: `<div class="num-card">1</div>`, sx: -160, sy: 760, tx: 165, ty: 745, r0: -48, r1: -8, t0: 9.95, dur: 1.45 },
+  { html: `<div class="num-card">2</div>`, sx: 360, sy: 1380, tx: 320, ty: 755, r0: 24, r1: 2, t0: 10.20, dur: 1.45 },
+  { html: `<div class="num-card">3</div>`, sx: 880, sy: 820, tx: 475, ty: 740, r0: 46, r1: 7, t0: 10.45, dur: 1.45 },
+  { html: starSVG('#FFF4EC', '#FF5825', 56), sx: 90, sy: 1360, tx: 210, ty: 315, r0: -120, r1: 15, t0: 10.65, dur: 1.35 },
+  { html: sparkleSVG('#FFC4A3', 50), sx: 640, sy: -100, tx: 515, ty: 330, r0: 110, r1: -10, t0: 10.85, dur: 1.35 },
+];
+
+s2Specs.forEach((sp) => {
+  const el = document.createElement('div');
+  el.className = 'cutout-piece';
+  el.innerHTML = sp.html;
+  s2Layer.appendChild(el);
+  pieceDefs.push({ ...sp, el });
+});
+
+// ---- BUILD SCENE 3 FLIPPING CALENDAR PAGES (12 months, NUMBERS ONLY!) ----
+const s3Layer = document.getElementById('s3-pages-layer');
+const s3Pages = [];
+const monthDays = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const startOffsets = [5, 1, 1, 4, 6, 2, 4, 0, 3, 5, 1, 3];
+
+function fillGrid(gridEl, days, offset) {
+  let html = '';
+  for (let i = 0; i < offset; i++) html += '<div></div>';
+  for (let d = 1; d <= days; d++) {
+    const isWknd = ((offset + d - 1) % 7 === 0);
+    html += `<div style="color:${isWknd ? '#FF5825' : '#651424'}">${d}</div>`;
+  }
+  gridEl.innerHTML = html;
+}
+fillGrid(document.getElementById('s4-wipe-grid'), 31, 5);
+
+for (let i = 0; i < 12; i++) {
+  const p = document.createElement('div');
+  p.className = 'flip-page';
+  p.innerHTML = `<div class="flip-page-top"></div><div class="flip-page-grid"></div>`;
+  fillGrid(p.querySelector('.flip-page-grid'), monthDays[i], startOffsets[i]);
+  s3Layer.appendChild(p);
+  s3Pages.push({ el: p, idx: i, angle: (i / 12) * Math.PI * 2 });
+}
+
+// ---- DOM REFS ----
+const bgWall = document.getElementById('bg-wall');
+const ambientGlow = document.getElementById('ambient-glow');
+const scene1 = document.getElementById('scene-1');
+const scene2 = document.getElementById('scene-2');
+const scene34 = document.getElementById('scene-34');
+const scene5 = document.getElementById('scene-5');
+const s1CalWrap = document.getElementById('s1-cal-wrap');
+const s1NeonRect = document.getElementById('s1-neon-rect');
+const s1NeonCore = document.getElementById('s1-neon-core');
+const s1TapeL = document.getElementById('s1-tape-l');
+const s1TapeR = document.getElementById('s1-tape-r');
+const s2PanelWrap = document.getElementById('s2-panel-wrap');
+const logoStage = document.getElementById('logo-stage');
+const logoHalo = document.getElementById('logo-halo');
+const officialLogo = document.getElementById('official-logo');
+const s4WipePage = document.getElementById('s4-wipe-page');
+const s5BgPanel = document.getElementById('s5-bg-panel');
+const s5BgLogoWrap = document.getElementById('s5-bg-logo-wrap');
+const s5DateCardWrap = document.getElementById('s5-date-card-wrap');
+const s5DateCard = document.getElementById('s5-date-card');
+const s5NeonDate = document.getElementById('s5-neon-date');
+const captionText = document.getElementById('caption-text');
+const fadeOverlay = document.getElementById('fade-overlay');
+const dustCanvas = document.getElementById('dust-canvas');
+const dCtx = dustCanvas.getContext('2d');
+
+function drawDust(t) {
+  dCtx.clearRect(0, 0, 720, 1280);
+  for (const p of dustParticles) {
+    const x = ((p.x + p.vx * t + Math.sin(t * 0.9 + p.phase) * 18) % 760 + 760) % 760 - 20;
+    const y = ((p.y + p.vy * t) % 1320 + 1320) % 1320 - 20;
+    const pulse = 0.65 + 0.35 * Math.sin(t * 1.9 + p.phase);
+    dCtx.save();
+    dCtx.globalAlpha = p.alpha * pulse;
+    dCtx.shadowColor = '#FF5825';
+    dCtx.shadowBlur = p.blur * 4;
+    dCtx.fillStyle = p.color;
+    dCtx.beginPath();
+    dCtx.arc(x, y, p.r, 0, Math.PI * 2);
+    dCtx.fill();
+    dCtx.restore();
+  }
+}
+
+function updateCaption(t) {
+  const cues = [
+    { t0: 0.95, t1: 7.45, text: 'Essa parede tá vazia...' },
+    { t0: 8.60, t1: 15.45, text: 'mas não por muito tempo.' },
+    { t0: 16.65, t1: 23.45, text: 'Que perfil é esse?' },
+    { t0: 27.55, t1: 31.65, text: 'Marca no calendário.' },
+  ];
+  let active = null;
+  for (const c of cues) {
+    if (t >= c.t0 && t <= c.t1) { active = c; break; }
+  }
+  if (!active) {
+    captionText.style.opacity = '0';
+    return;
+  }
+  captionText.textContent = active.text;
+  const inP = easeOutExpo(norm(t, active.t0, active.t0 + 0.85));
+  const outP = easeInOutCubic(norm(t, active.t1 - 0.55, active.t1));
+  const op = inP * (1 - outP);
+  const y = lerp(28, 0, inP) + lerp(0, -14, outP);
+  const blur = lerp(10, 0, inP) + lerp(0, 8, outP);
+  captionText.style.opacity = op.toFixed(4);
+  captionText.style.transform = `translate3d(0, ${y.toFixed(2)}px, 0)`;
+  captionText.style.filter = `blur(${blur.toFixed(2)}px)`;
+}
+
+window.renderFrame = function(t) {
+  // Subtle organic camera push-in + micro float across entire 40s
+  const camScale = 1.0 + 0.055 * (t / 40) + 0.008 * Math.sin(t * 0.5);
+  const camX = Math.sin(t * 0.35) * 6;
+  const camY = Math.cos(t * 0.28) * 5;
+  bgWall.style.transform = `translate3d(${camX.toFixed(2)}px, ${camY.toFixed(2)}px, 0) scale(${camScale.toFixed(4)})`;
+
+  // Ambient orange neon glow intensity modulated by scene drama
+  let glowOp = 0.25 + 0.08 * Math.sin(t * 1.4);
+  if (t >= 2.8 && t < 8) glowOp = 0.42 + 0.08 * Math.sin(t * 2.2);
+  if (t >= 19 && t < 27.2) glowOp = 0.55 + 0.14 * Math.sin(t * 3.1);
+  if (t >= 27.2 && t < 32) glowOp = 0.22; // dim after sharp click
+  if (t >= 32.5) glowOp = 0.62 + 0.06 * Math.sin(t * 2.0);
+  ambientGlow.style.opacity = glowOp.toFixed(3);
+
+  // Scene visibilities with silky crossfades
+  const s1Op = t < 7.35 ? 1 : (t < 8.15 ? 1 - easeInOutCubic(norm(t, 7.35, 8.15)) : 0);
+  const s2Op = t < 7.65 ? 0 : (t < 8.45 ? easeInOutCubic(norm(t, 7.65, 8.45)) : (t < 15.4 ? 1 : (t < 16.15 ? 1 - easeInOutCubic(norm(t, 15.4, 16.15)) : 0)));
+  const s34Op = t < 15.65 ? 0 : (t < 16.35 ? easeInOutCubic(norm(t, 15.65, 16.35)) : (t < 31.45 ? 1 : (t < 32.15 ? 1 - easeInOutCubic(norm(t, 31.45, 32.15)) : 0)));
+  const s5Op = t < 31.65 ? 0 : easeInOutCubic(norm(t, 31.65, 32.35));
+
+  scene1.style.opacity = s1Op.toFixed(4);
+  scene2.style.opacity = s2Op.toFixed(4);
+  scene34.style.opacity = s34Op.toFixed(4);
+  scene5.style.opacity = s5Op.toFixed(4);
+
+  // ==================== SCENE 1 (0-8s) ====================
+  if (s1Op > 0.001) {
+    const flipP = norm(t, 1.15, 2.75);
+    const eFlip = springOut(flipP, 0.72, 9.5);
+    const vis = norm(t, 1.10, 1.45);
+    const tx = lerp(-360, 0, easeOutExpo(flipP));
+    const ty = lerp(-120, 0, easeOutExpo(flipP)) + Math.sin(t * 1.4) * 3.5;
+    const tz = lerp(260, 0, easeOutExpo(flipP));
+    const ry = lerp(-86, 0, eFlip);
+    const rx = lerp(22, 0, eFlip);
+    const rz = lerp(-14, -1.5, eFlip);
+    const sc = lerp(0.76, 1.0, eFlip);
+    s1CalWrap.style.opacity = vis.toFixed(4);
+    s1CalWrap.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, ${tz.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg) rotateX(${rx.toFixed(2)}deg) rotateZ(${rz.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+
+    // Tape strips press onto wall (2.65s - 3.35s)
+    const tl = easeOutCubic(norm(t, 2.65, 3.05));
+    const tr = easeOutCubic(norm(t, 3.05, 3.45));
+    s1TapeL.style.opacity = tl.toFixed(3);
+    s1TapeL.style.transform = `translate3d(0, ${lerp(-18, 0, tl).toFixed(1)}px, 0) scale(${lerp(1.18, 1, tl).toFixed(3)}) rotate(-5deg)`;
+    s1TapeR.style.opacity = tr.toFixed(3);
+    s1TapeR.style.transform = `translate3d(0, ${lerp(-18, 0, tr).toFixed(1)}px, 0) scale(${lerp(1.18, 1, tr).toFixed(3)}) rotate(5deg)`;
+
+    // Orange neon outline traces smoothly around calendar (2.80s -> 4.80s)
+    const neonP = easeInOutQuart(norm(t, 2.80, 4.95));
+    const dashOff = 1736 * (1 - neonP);
+    const pulse = 0.85 + 0.15 * Math.sin(t * 5.0);
+    s1NeonRect.setAttribute('stroke-dashoffset', dashOff.toFixed(1));
+    s1NeonCore.setAttribute('stroke-dashoffset', dashOff.toFixed(1));
+    s1NeonRect.style.opacity = (neonP > 0 ? pulse : 0).toFixed(3);
+    s1NeonCore.style.opacity = (neonP > 0 ? pulse * 0.85 : 0).toFixed(3);
+  }
+
+  // ==================== SCENE 2 (8-16s) ====================
+  if (s2Op > 0.001) {
+    // Cut-out paper pieces fly in & assemble into wall panel (kept gently out of focus!)
+    const panelReveal = easeInOutCubic(norm(t, 10.6, 13.4));
+    const panelScale = lerp(0.86, 1.0, easeOutExpo(norm(t, 10.4, 14.5)));
+    const panelBlur = lerp(9.0, 3.6, panelReveal); // intentionally kept slightly out of focus!
+    s2PanelWrap.style.opacity = (panelReveal * 0.96).toFixed(4);
+    s2PanelWrap.style.transform = `scale(${panelScale.toFixed(4)}) translate3d(0, ${(Math.sin(t * 1.1) * 4).toFixed(1)}px, 0)`;
+    s2PanelWrap.style.filter = `blur(${panelBlur.toFixed(2)}px)`;
+
+    for (const pc of pieceDefs) {
+      const p = norm(t, pc.t0, pc.t0 + pc.dur);
+      const e = springOut(p, 0.72, 10.0);
+      const mergeFade = 1 - easeInOutCubic(norm(t, 12.2, 14.2)) * 0.72;
+      const x = lerp(pc.sx, pc.tx, e);
+      const y = lerp(pc.sy, pc.ty, e) + Math.sin(t * 1.8 + pc.t0) * 3;
+      const r = lerp(pc.r0, pc.r1, e);
+      const op = norm(t, pc.t0, pc.t0 + 0.25) * mergeFade;
+      const b = lerp(0.5, 3.8, panelReveal);
+      pc.el.style.opacity = op.toFixed(4);
+      pc.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${r.toFixed(2)}deg)`;
+      pc.el.style.filter = `blur(${b.toFixed(2)}px) drop-shadow(0 14px 20px rgba(20,3,8,0.62))`;
+    }
+  }
+
+  // ==================== SCENES 3 & 4 (16-32s) ====================
+  if (s34Op > 0.001) {
+    // Scene 3 fast flipping calendar pages (16.0 - 21.8s)
+    const swirlP = easeInOutQuart(norm(t, 19.3, 21.6));
+    for (const pg of s3Pages) {
+      const appearT = 16.05 + pg.idx * 0.26;
+      if (t < appearT || t > 22.1) {
+        pg.el.style.opacity = '0';
+        continue;
+      }
+      const flipLocal = norm(t, appearT, appearT + 0.55);
+      const eFlip = easeOutCubic(flipLocal);
+      // Base flip through center, then radial swirl outward revealing logo!
+      const radius = swirlP * (460 + (pg.idx % 3) * 140);
+      const ang = pg.angle + swirlP * 2.6;
+      const sx = Math.cos(ang) * radius;
+      const sy = Math.sin(ang) * radius;
+      const ry = lerp(110, -18, eFlip) + swirlP * 145;
+      const rx = lerp(-16, 6, eFlip) + swirlP * 38;
+      const rz = (pg.idx - 5.5) * 3.5 + swirlP * 95;
+      const sc = lerp(0.75, 1.0, eFlip) * lerp(1.0, 0.52, swirlP);
+      const fadeOut = 1 - easeInExpo(norm(t, 20.5, 21.85));
+      const op = norm(t, appearT, appearT + 0.14) * fadeOut;
+      pg.el.style.opacity = op.toFixed(4);
+      pg.el.style.transform = `translate3d(${sx.toFixed(1)}px, ${sy.toFixed(1)}px, 0) rotateY(${ry.toFixed(1)}deg) rotateX(${rx.toFixed(1)}deg) rotateZ(${rz.toFixed(1)}deg) scale(${sc.toFixed(4)})`;
+    }
+
+    // Blurred official Ateliê Brincante logo revealed at center (19.6s -> 32.0s)
+    const logoRev = easeOutExpo(norm(t, 19.65, 21.6));
+    const dolly4 = easeInOutCubic(norm(t, 24.0, 27.1));
+    const afterWipe = norm(t, 27.25, 27.55);
+
+    // STRICTLY UNREADABLE BLUR AT ALL TIMES:
+    // Scene 3: 22px -> Scene 4 tease focus pull: 22px down to 11.5px (silhouette hints, name 100% unreadable!) -> snaps back to 24px behind calendar wipe!
+    let logoBlur = 22.0;
+    if (t >= 24.0 && t < 27.25) {
+      logoBlur = lerp(22.0, 11.5, dolly4);
+    } else if (t >= 27.25) {
+      logoBlur = lerp(11.5, 24.0, easeOutExpo(afterWipe));
+    }
+    const logoScale = lerp(0.72, 1.0, logoRev) * (t >= 24.0 ? lerp(1.0, 1.14, dolly4) * lerp(1.0, 0.90, easeOutExpo(afterWipe)) : 1.0);
+    const haloPulse = 1.0 + 0.045 * Math.sin(t * 3.2);
+
+    logoStage.style.opacity = logoRev.toFixed(4);
+    logoStage.style.transform = `scale(${logoScale.toFixed(4)}) translate3d(0, ${(Math.sin(t * 1.2) * 5).toFixed(1)}px, 0)`;
+    logoHalo.style.transform = `scale(${haloPulse.toFixed(4)}) rotate(${(t * 8).toFixed(1)}deg)`;
+    officialLogo.style.filter = `blur(${logoBlur.toFixed(2)}px)`;
+
+    // Scene 4 large calendar page sweeps across foreground (26.95s -> 27.78s), synced with sharp click at 27.32s!
+    if (t >= 26.92 && t <= 27.88) {
+      const wp = easeInOutQuart(norm(t, 26.92, 27.84));
+      const wx = lerp(-860, 860, wp);
+      const wry = lerp(28, -28, wp);
+      const wrz = lerp(-7, 7, wp);
+      s4WipePage.style.opacity = '1';
+      s4WipePage.style.transform = `translate3d(${wx.toFixed(1)}px, 0, 260px) rotateY(${wry.toFixed(1)}deg) rotateZ(${wrz.toFixed(1)}deg)`;
+    } else {
+      s4WipePage.style.opacity = '0';
+    }
+  }
+
+  // ==================== SCENE 5 (32-40s) ====================
+  if (s5Op > 0.001) {
+    // Background finished wall panel + blurred logo
+    const s5In = easeOutExpo(norm(t, 31.8, 33.2));
+    s5BgPanel.style.transform = `scale(${lerp(1.06, 1.0, s5In).toFixed(4)})`;
+    s5BgLogoWrap.style.opacity = lerp(0.5, 0.92, s5In).toFixed(3);
+
+    // Foreground calendar card flips in cleanly (31.95 -> 33.05) and holds ROCK STILL!
+    const cardFlip = norm(t, 31.95, 33.10);
+    const eCard = easeOutQuint(cardFlip);
+    const rx = lerp(-78, 0, eCard);
+    const ty = lerp(110, 0, eCard);
+    const sc = lerp(0.84, 1.0, eCard);
+    s5DateCardWrap.style.opacity = norm(t, 31.95, 32.35).toFixed(4);
+    s5DateCardWrap.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) rotateX(${rx.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+
+    // Sharp orange neon sign ignition at 32.55s (subtle realistic neon flicker then pure rock-steady glow!)
+    let neonInt = 0.12;
+    if (t >= 32.50 && t < 32.85) {
+      const f = (t - 32.50) / 0.35;
+      neonInt = f < 0.25 ? 0.95 : (f < 0.42 ? 0.32 : (f < 0.62 ? 1.0 : lerp(0.75, 1.0, (f - 0.62) / 0.38)));
+    } else if (t >= 32.85) {
+      neonInt = 1.0; // holds sharp & completely still!
+    }
+    s5NeonDate.style.opacity = lerp(0.28, 1.0, neonInt).toFixed(3);
+    const g1 = (22 * neonInt).toFixed(1);
+    const g2 = (48 * neonInt).toFixed(1);
+    const g3 = (96 * neonInt).toFixed(1);
+    s5NeonDate.style.textShadow = `0 0 ${(8*neonInt).toFixed(1)}px #FFF4EC, 0 0 ${g1}px #FF5825, 0 0 ${g2}px #FF5825, 0 0 ${g3}px rgba(255,88,37,0.92)`;
+    s5DateCard.style.boxShadow = `0 30px 80px rgba(10,1,3,0.85), 0 0 ${(44*neonInt).toFixed(1)}px rgba(255,88,37,0.68), inset 0 0 ${(46*neonInt).toFixed(1)}px rgba(255,88,37,0.28)`;
+  }
+
+  // Paper dust & captions
+  drawDust(t);
+  updateCaption(t);
+
+  // Opening fade-in (0 - 0.55s) & Closing soft fade-out (38.7 - 40.0s)
+  let fade = 0;
+  if (t < 0.55) fade = 1 - easeOutCubic(norm(t, 0, 0.55));
+  else if (t > 38.65) fade = easeInOutCubic(norm(t, 38.65, 40.0));
+  fadeOverlay.style.opacity = fade.toFixed(4);
+};
+
+// Initial preview frame
+window.renderFrame(0);
+</script>
+</body>
+</html>

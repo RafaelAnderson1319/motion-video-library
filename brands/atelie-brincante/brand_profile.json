@@ -1,0 +1,31 @@
+{
+  "brand_id": "atelie-brincante",
+  "brand_name": "Ateliê Brincante",
+  "tagline": "atividades que ensinam brincando",
+  "niche": "Educação Infantil e Ensino Fundamental — Atividades em PDF, Calendários de Sala de Aula e Painéis Decorativos para professoras e escolas",
+  "palette": {
+    "burgundy": "#651424",
+    "orange": "#FF5825",
+    "white": "#FFFFFF",
+    "cream": "#FFF4EC",
+    "peach": "#FFC4A3",
+    "proportions": "60% branco/creme · 25% vinho · 15% laranja"
+  },
+  "typography": {
+    "titles": "Serif elegante (estilo Georgia / Playfair Display / Lora)",
+    "highlights": "Manuscrita/Script lúdica em laranja #FF5825",
+    "body": "Sans-serif geométrica/humanista limpa em vinho #651424"
+  },
+  "brand_symbol_description": "Pincel e lápis cruzados em X com estrela de 4 pontas (sparkle) laranja no topo e pequena tesoura vinho à direita",
+  "graphic_elements": ["lápis", "pincel", "tesoura", "folha tracejada de recorte", "estrela de 4 pontas"],
+  "source_kit_dir": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K",
+  "logo_files": {
+    "vertical_color": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Logo-vertical.png",
+    "horizontal_color": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Colorida-sobre-branco.png",
+    "white_on_burgundy": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Branca-sobre-vinho.png",
+    "white_on_orange": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Branca-sobre-laranja.png",
+    "symbol_only": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Simbolo.png",
+    "pattern": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Padrao.png",
+    "brand_board": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\idv\\Kit-4K\\Prancha.png"
+  }
+}

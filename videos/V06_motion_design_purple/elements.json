@@ -1,0 +1,919 @@
+{
+  "video_id": "V06_motion_design_purple",
+  "title": "Web Rank Studio — The Power of Motion Design (Editorial Purple & White)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_sec": 19.07
+  },
+  "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)",
+  "color_palette": {
+    "backgrounds": [
+      "#FFFFFF",
+      "#751AA8",
+      "#F6F0E4",
+      "#F1F0E6",
+      "#0A0418"
+    ],
+    "primary": [
+      "#751AA8",
+      "#751AA7",
+      "#761AA8",
+      "#FFFFFF"
+    ],
+    "accents": [
+      "#B99DC3",
+      "#A260C4",
+      "#8933B3",
+      "#9D6F78",
+      "#97725C",
+      "#EBD9C9",
+      "#8B1E1E",
+      "#F7D13E",
+      "#EBFFFE"
+    ],
+    "text": [
+      "#111111",
+      "#751AA8",
+      "#FFFFFF",
+      "#E0DFE0",
+      "#B99DC3",
+      "#A281B3"
+    ],
+    "effects": [
+      "#E0DFE0",
+      "#9049B7",
+      "#484D6A",
+      "#CBBED4",
+      "#3E2446"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Voz masculina profunda, articulada e autoritária (estilo locução editorial/publicitária high-ticket em inglês), com pausas cirúrgicas que ditam o ritmo de corte entre cada metáfora visual.",
+    "music_genre": "Dark Minimalist Electronic / Modern Editorial Tech (sub-bass pulsante, percussão contida e pads atmosféricos sutis)",
+    "bpm_estimate": 118,
+    "full_transcript": [
+      {
+        "t_start": 0.0,
+        "t_end": 0.85,
+        "text": "Ever wondered",
+        "delivery": "Curiosa e firme, abrindo o gancho com peso vocal"
+      },
+      {
+        "t_start": 0.85,
+        "t_end": 1.55,
+        "text": "why some brands",
+        "delivery": "Cadência crescente acompanhando o zoom-out dos 4 cards"
+      },
+      {
+        "t_start": 1.55,
+        "t_end": 3.05,
+        "text": "just stick in your mind?",
+        "delivery": "Ênfase em 'stick' com inflexão interrogativa limpa"
+      },
+      {
+        "t_start": 3.05,
+        "t_end": 4.3,
+        "text": "It's no accident.",
+        "delivery": "Assertiva, seca e conclusiva"
+      },
+      {
+        "t_start": 4.3,
+        "t_end": 6.05,
+        "text": "It's the power of motion design.",
+        "delivery": "Autoritária e solene, sublinhando 'motion design'"
+      },
+      {
+        "t_start": 6.05,
+        "t_end": 6.7,
+        "text": "Motion brings",
+        "delivery": "Rítmica e preparatória no corte rápido das máscaras"
+      },
+      {
+        "t_start": 6.7,
+        "t_end": 8.4,
+        "text": "feeling to your story.",
+        "delivery": "Mais calorosa e emotiva acompanhando a TV retrô"
+      },
+      {
+        "t_start": 8.4,
+        "t_end": 10.75,
+        "text": "Animated text captures eyes instantly.",
+        "delivery": "Ágil, precisa e com ataque nítido em 'instantly'"
+      },
+      {
+        "t_start": 10.85,
+        "t_end": 14.65,
+        "text": "Visual metaphors make complicated concepts clear silently.",
+        "delivery": "Pausada e didática, com leve silêncio antes de 'silently'"
+      },
+      {
+        "t_start": 14.65,
+        "t_end": 16.1,
+        "text": "This isn't decoration.",
+        "delivery": "Firme em tom de negação retórica"
+      },
+      {
+        "t_start": 16.15,
+        "t_end": 17.85,
+        "text": "It's strategic movement.",
+        "delivery": "Clímax confiante, grave e resolutivo"
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.1,
+        "type": "whoosh_soft",
+        "trigger": "Entrada orbital do cérebro halftone e da faixa EVER WONDERED?"
+      },
+      {
+        "time_sec": 0.98,
+        "type": "pop_whoosh_impact",
+        "trigger": "Zoom-out explosivo do grid 2x2 de cards de marcas"
+      },
+      {
+        "time_sec": 1.65,
+        "type": "whoosh_clean",
+        "trigger": "Entrada em fade/scale do cérebro 3D rosa"
+      },
+      {
+        "time_sec": 3.15,
+        "type": "slip_impact_swoosh",
+        "trigger": "Smash cut para a cena roxa da personagem escorregando"
+      },
+      {
+        "time_sec": 4.3,
+        "type": "whoosh_fast",
+        "trigger": "Entrada dos dois globos oculares 3D e troca de fundo para branco"
+      },
+      {
+        "time_sec": 5.2,
+        "type": "mouse_click",
+        "trigger": "Cursor roxo clicando sobre a palavra 'Design'"
+      },
+      {
+        "time_sec": 6.15,
+        "type": "swish_sharp",
+        "trigger": "Snap-in das máscaras teatrais 3D e texto vertical -90°"
+      },
+      {
+        "time_sec": 6.8,
+        "type": "tv_switch_static_shutter",
+        "trigger": "Ligamento da TV retrô vermelha e cortes rápidos dos clipes internos"
+      },
+      {
+        "time_sec": 8.35,
+        "type": "whoosh_expand_riser",
+        "trigger": "Wipe circular roxo expandindo de dentro da tela da TV para full-screen"
+      },
+      {
+        "time_sec": 9.0,
+        "type": "ui_pop_ticks",
+        "trigger": "Aparição escalonada de 'Animated text Captures Eyes instantly'"
+      },
+      {
+        "time_sec": 10.95,
+        "type": "digital_whoosh_glow",
+        "trigger": "Entrada do card escuro com gráfico luminoso azul neon"
+      },
+      {
+        "time_sec": 14.95,
+        "type": "stone_rise_impact",
+        "trigger": "Subida da coluna grega coríntia sobre a faixa roxa"
+      },
+      {
+        "time_sec": 15.2,
+        "type": "crystal_chime_sparkle",
+        "trigger": "Aparição do diamante 3D facetado no topo da coluna"
+      },
+      {
+        "time_sec": 16.65,
+        "type": "chess_piece_thud",
+        "trigger": "Entrada diagonal e assentamento pesado do Rei de xadrez branco"
+      },
+      {
+        "time_sec": 18.0,
+        "type": "typewriter_keyboard_clatter",
+        "trigger": "Encerramento tipográfico 'Web Rank Studio / all right reserved'"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V06-01",
+      "name": "Estúdio Branco Editorial Puro",
+      "description": "Fundo branco puro minimalista sem grid aparente, criando máxima limpeza visual e respiro de galeria para colagens, cards e logotipos.",
+      "lighting": "Iluminação de estúdio uniforme de altíssima chave (high-key) com sombras projetadas suaves apenas sob objetos 3D ou cards.",
+      "depth_layers": [
+        "Fundo sólido #FFFFFF",
+        "Sombra projetada suave (drop shadow)",
+        "Elementos gráficos / cards / objetos heróis",
+        "Tipografia principal e assinatura @alee.gfx_"
+      ],
+      "colors_hex": [
+        "#FFFFFF",
+        "#751AA8",
+        "#111111"
+      ]
+    },
+    {
+      "id": "ENV-V06-02",
+      "name": "Canvas Branco com Grid Técnico Pontilhado",
+      "description": "Fundo branco puro sobreposto por uma malha cartesiana pontilhada/tracejada muito sutil em cinza-claro, evocando artboard de design e precisão geométrica.",
+      "lighting": "High-key editorial limpo com contraste nítido para objetos 3D e textos fantasma (ghost echo).",
+      "depth_layers": [
+        "Fundo sólido #FFFFFF",
+        "Grid pontilhado fino #E0DFE0",
+        "Ghost echo tipográfico em baixa opacidade",
+        "Objetos 3D heróis e tipografia principal"
+      ],
+      "colors_hex": [
+        "#FFFFFF",
+        "#E0DFE0",
+        "#751AA8",
+        "#111111"
+      ]
+    },
+    {
+      "id": "ENV-V06-03",
+      "name": "Palco Roxo Imperial com Raios Brancos (Canto Superior Direito)",
+      "description": "Fundo roxo saturado #751AA8 de alto impacto energético, decorado com feixe de 3 pontas geométricas brancas no canto superior direito e (na cena 11) grid pontilhado lilás na metade direita.",
+      "lighting": "Alto contraste gráfico plano no fundo contrastando com iluminação especular nos elementos de primeiro plano.",
+      "depth_layers": [
+        "Fundo sólido #751AA8",
+        "Grid pontilhado lilás #9049B7 (opcional)",
+        "Raios geométricos brancos #FFFFFF no canto superior direito",
+        "Texto fantasma lilás translúcido #B99DC3 / #A281B3",
+        "Personagem ou objeto 3D em primeiro plano + texto branco 100%"
+      ],
+      "colors_hex": [
+        "#751AA8",
+        "#761AA8",
+        "#FFFFFF",
+        "#B99DC3",
+        "#9049B7"
+      ]
+    },
+    {
+      "id": "ENV-V06-04",
+      "name": "Sala Creme Vintage Retrô",
+      "description": "Fundo creme off-white quente (#F6F0E4) com painel central ligeiramente mais claro (#EFEDE7) e sombra de piso suave sob os pés da TV retrô, criando contraste nostálgico no meio do vídeo.",
+      "lighting": "Luz difusa quente e suave de editorial retrô, destacando o brilho envernizado vermelho da TV e o calor dos clipes na tela CRT.",
+      "depth_layers": [
+        "Fundo creme #F6F0E4",
+        "Painel retangular suave #EFEDE7 + grid pontilhado no momento do wipe",
+        "Sombra de piso + TV retrô vermelha em mesinha de madeira",
+        "Clipe de vídeo dentro da tela CRT + tipografia superior",
+        "Círculo roxo expansivo (wipe) em primeiro plano"
+      ],
+      "colors_hex": [
+        "#F6F0E4",
+        "#F1F0E6",
+        "#F4F3E8",
+        "#EFEDE7",
+        "#8B1E1E"
+      ]
+    },
+    {
+      "id": "ENV-V06-05",
+      "name": "Palco Roxo Imperial com Raios Duplos Diagonais e Grid Completo",
+      "description": "Fundo roxo saturado #751AA8 com grid pontilhado lilás em toda a área central e dois clusters de raios brancos pontiagudos nos cantos opostos (superior direito e inferior esquerdo).",
+      "lighting": "Fundo plano saturado contrastando com a iluminação esférica monocromática do globo ocular 3D P&B.",
+      "depth_layers": [
+        "Fundo sólido #751AA8",
+        "Grid pontilhado lilás #9049B7",
+        "Raios brancos diagonais (topo-direita e base-esquerda)",
+        "Tipografia branca em múltiplas escalas",
+        "Globo ocular 3D monocromático em primeiro plano"
+      ],
+      "colors_hex": [
+        "#751AA8",
+        "#751AA7",
+        "#9049B7",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "ENV-V06-06",
+      "name": "Galeria Bipartida Branco + Pedestal Roxo",
+      "description": "Cenário dividido horizontalmente em 77% superior branco puro #FFFFFF e uma faixa sólida roxa #751AA8 ocupando os 23% inferiores como base gráfica arquitetônica.",
+      "lighting": "High-key limpo destacando os tons quentes da pedra da coluna coríntia e os reflexos cristalinos do diamante.",
+      "depth_layers": [
+        "Fundo superior #FFFFFF + faixa inferior #751AA8",
+        "Coluna grega coríntia fotorrealista atravessando a faixa roxa",
+        "Diamante 3D facetado flutuando acima do capitel",
+        "Tipografia superior dual-color"
+      ],
+      "colors_hex": [
+        "#FFFFFF",
+        "#751AA8",
+        "#97725C",
+        "#EBD9C9"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V06-01",
+      "name": "Cérebro Halftone P&B",
+      "category": "cutout",
+      "appearance": "Cérebro humano lateral em preto e branco com textura reticulada halftone (estilo gravura editorial/jornal) e leve sombra projetada.",
+      "motion": "Fade/blur-in rápido no centro (0.00s–0.25s) e pop-out abrupto em 0.70s.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V06-02",
+      "name": "Faixa Roxa EVER WONDERED?",
+      "category": "graphic_shape",
+      "appearance": "Retângulo horizontal sólido roxo #751AA8 posicionado atrás do topo do cérebro com texto branco condensado caixa alta.",
+      "motion": "Entra com blur-in junto ao cérebro e desvanece para 25% de opacidade em 0.75s antes do corte.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V06-03",
+      "name": "Órbitas Tracejadas e Planetas Pretos",
+      "category": "graphic_shape",
+      "appearance": "Dois anéis concêntricos de linha tracejada preta (#111111) com 4 círculos pretos sólidos de diâmetros variados atuando como satélites orbitais.",
+      "motion": "Scale-in acelerado vindo de fora do quadro (0.25s–0.50s) combinado com rotação orbital contínua no eixo Z; desaparece em 0.70s.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V06-04",
+      "name": "Círculo Roxo Duotone / Pivô",
+      "category": "graphic_shape",
+      "appearance": "Círculo roxo #751AA8 / #A260C4 inicialmente semi-translúcido (multiply) sobre o quadrante superior direito do cérebro, convertendo-se em círculo roxo sólido centralizado em 0.75s.",
+      "motion": "Move-se para o centro e fica opaco em 0.75s servindo de âncora visual para a transição da cena 2.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V06-05",
+      "name": "Grid 2x2 de Cards Roxos Arredondados",
+      "category": "graphic_shape",
+      "appearance": "Quatro quadrados simétricos de cantos arredondados em roxo sólido #751AA8 funcionando como molduras de catálogo para os 4 produtos.",
+      "motion": "Zoom-out explosivo a partir de escala ultra-ampliada (1.00s) assentando no centro (1.25s) com ease-out forte; dissolve rápido para branco em 1.50s.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V06-06",
+      "name": "Recorte Nike Dunk Low Panda + Caixa",
+      "category": "cutout",
+      "appearance": "Foto recortada de par de tênis Nike Dunk preto e branco sobre caixa vermelha Nike, extravasando as bordas do card superior esquerdo.",
+      "motion": "Acompanha o zoom-out elástico do card Q1 com leve parallax de escala.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V06-07",
+      "name": "Recorte iPhone Pro Apple",
+      "category": "cutout",
+      "appearance": "Foto recortada da traseira cinza-grafite de um iPhone Pro (3 câmeras + logo Apple) inclinado em diagonal, extrapolando as bordas do card superior direito.",
+      "motion": "Acompanha o zoom-out elástico do card Q2.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V06-08",
+      "name": "Recorte Mão com Tampa de Lente Sony",
+      "category": "cutout",
+      "appearance": "Foto recortada de mão segurando tampa de lente fotográfica preta com logo branco SONY, extrapolando o card inferior esquerdo.",
+      "motion": "Acompanha o zoom-out elástico do card Q3.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V06-09",
+      "name": "Recorte Totem McDonald's",
+      "category": "cutout",
+      "appearance": "Foto recortada do totem externo amarelo/vermelho/marrom do McDonald's (Arcos Dourados M + McCafé + 24), extravasando topo e base do card inferior direito.",
+      "motion": "Acompanha o zoom-out elástico do card Q4.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V06-10",
+      "name": "Cérebro 3D Anatômico Rosa",
+      "category": "3d_object",
+      "appearance": "Render 3D fotorrealista de cérebro humano em vista lateral rosa (#9D6F78 / #CAAAB2), com sulcos detalhados, cerebelo texturizado e tronco encefálico sombreado.",
+      "motion": "Entrada em fade-in + leve scale-up (1.55s–2.00s) seguida por micro-flutuação orgânica contínua até a limpeza em 2.95s.",
+      "scenes": [3]
+    },
+    {
+      "id": "OBJ-V06-11",
+      "name": "Ilustração Flat Pessoa Escorregando",
+      "category": "cutout",
+      "appearance": "Ilustração vetorial flat editorial de mulher ruiva de suéter listrado azul-marinho, calça azul-claro e bolsa caramelo voando, congelada no pico de um escorregão sobre uma mancha orgânica branca e elipse de chão.",
+      "motion": "Smash cut já na pose de pico de ação (3.10s) com micro-flutuação/tremor sutil durante a permanência até 4.20s.",
+      "scenes": [4]
+    },
+    {
+      "id": "OBJ-V06-12",
+      "name": "Placa Amarela CAUTION WET FLOOR",
+      "category": "graphic_shape",
+      "appearance": "Cavalete dobrável vetorial amarelo (#F7D13E) com tarja preta 'CAUTION', pictograma de queda e texto 'WET FLOOR' no canto inferior direito.",
+      "motion": "Estática sobre o plano elíptico de chão, ancorando a piada visual da cena 4.",
+      "scenes": [4]
+    },
+    {
+      "id": "OBJ-V06-13",
+      "name": "Raios / Estrela Geométrica Branca de Canto",
+      "category": "graphic_shape",
+      "appearance": "Feixe assimétrico de 3 pontas agudas brancas (#FFFFFF) irradiando do canto superior direito (cenas 4, 8 e 11) e espelhado no canto inferior esquerdo na cena 8.",
+      "motion": "Aparece fixo como moldura gráfica energética nos cenários roxos, fazendo fade-out sutil no final da cena 11.",
+      "scenes": [4, 8, 11]
+    },
+    {
+      "id": "OBJ-V06-14",
+      "name": "Par de Globos Oculares 3D com Íris Roxa",
+      "category": "3d_object",
+      "appearance": "Dois globos oculares 3D hiper-realistas (um pequeno no canto superior esquerdo e um gigante na borda médio-direita) com esclera venosa, íris fibrosa roxa #751AA8, pupila negra, reflexos especulares de estúdio e drop shadow suave.",
+      "motion": "Entram pelas bordas já durante o fim do roxo (4.25s), estabilizam sobre o branco e executam micro-rotações das pupilas acompanhando o texto e o clique do cursor; o olho superior desce levemente na saída em 6.00s.",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V06-15",
+      "name": "Cursor de Mouse Roxo Vetorial",
+      "category": "icon",
+      "appearance": "Ponteiro clássico de mouse em roxo sólido #751AA8 com contorno fino branco.",
+      "motion": "Sobe em fade-in de baixo para o centro da palavra 'Design' (4.75s–5.00s) e executa um clique com leve compressão/pulso de escala em ~5.20s.",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V06-16",
+      "name": "Três Máscaras Teatrais 3D Roxas (Comédia e Tragédia)",
+      "category": "3d_object",
+      "appearance": "Máscaras clássicas gregas esculpidas em 3D com acabamento roxo metalizado/acetinado (#5F4873 / #CBBED4 / #3E2446): 1 máscara de Comédia sorrindo no canto superior esquerdo, e 1 de Comédia (atrás) + 1 de Tragédia triste (frente) sobrepostas no canto inferior direito.",
+      "motion": "Snap-in abrupto pelas diagonais opostas em 6.15s seguido de freeze beat de impacto até 6.65s.",
+      "scenes": [6]
+    },
+    {
+      "id": "OBJ-V06-17",
+      "name": "TV Retrô Vermelha em Mesinha de Madeira",
+      "category": "cutout",
+      "appearance": "Televisor CRT vintage anos 60/70 fotorrealista de gabinete vermelho-bordô, painel metálico direito com dois dials rotativos e alto-falante, apoiado em suporte de madeira marrom de 4 pés palito.",
+      "motion": "Permanece centralizada e estável (6.75s–8.35s) como moldura diegética até ser engolida pelo wipe circular roxo.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V06-18",
+      "name": "Montagem de Clipes Cinematográficos na Tela CRT",
+      "category": "video_clip",
+      "appearance": "Sequência rápida embutida no visor da TV retrô: tela desligada → mão com cartão branco → cena editorial com título 'Born in Rome' → cena sépia/dourada → detalhe líquido vermelho-laranja → cena âmbar quente.",
+      "motion": "Cortes secos rápidos (~0.25s–0.30s cada clipe) simulando zapping emocional; termina com o nascimento de um círculo roxo no centro exato da tela em 8.25s.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V06-19",
+      "name": "Globo Ocular 3D Monocromático (P&B)",
+      "category": "3d_object",
+      "appearance": "Globo ocular 3D hiper-realista totalmente em escala de cinza/P&B, com capilares finos, íris escura detalhada, pupila negra e brilho especular branco.",
+      "motion": "Surge com fade-in abaixo de 'Animated' (8.75s), assenta sobre a base de 'text' (9.00s–9.25s), sobe junto ao bloco superior (9.50s) e gira suavemente a pupila/íris rastreando o texto até o crossfade em 10.75s.",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V06-20",
+      "name": "Card Escuro com Clipe de Gráfico 3D Luminoso Neon",
+      "category": "video_clip",
+      "appearance": "Card retangular vertical azul-noite (#0A0418) com drop shadow pronunciada sobre o branco, exibindo vídeo HUD 3D em perspectiva com grade azul-violeta e linha de pontos azul-ciano neon brilhante (#EBFFFE) em ascensão.",
+      "motion": "Crossfade-in suave (11.00s–11.25s), animação fluida de câmera acompanhando a subida e os picos da linha luminosa (11.25s–14.50s) com leve scale-up/push-in final em 14.25s–14.50s.",
+      "scenes": [9]
+    },
+    {
+      "id": "OBJ-V06-21",
+      "name": "Coluna Grega Coríntia Fotorrealista",
+      "category": "cutout",
+      "appearance": "Coluna clássica coríntia em pedra/mármore dourado-bege (#97725C / #EBD9C9) com fuste canelado e capitel esculpido detalhado, cruzando a faixa roxa inferior.",
+      "motion": "Slide-up vertical firme vindo da borda inferior (14.85s–15.10s) travando no centro.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V06-22",
+      "name": "Diamante 3D Facetado",
+      "category": "3d_object",
+      "appearance": "Diamante lapidação brilhante cristalino prateado/branco com alto contraste de facetas e brilho especular, flutuando acima do capitel da coluna.",
+      "motion": "Pop/fade-in elegante acima da coluna em 15.20s com micro-rotação/flutuação suave até 16.10s.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V06-23",
+      "name": "Peça de Xadrez 3D — Rei Branco",
+      "category": "3d_object",
+      "appearance": "Peça Rei de xadrez 3D em porcelana branca esmaltada brilhante com reflexos limpos de estúdio e cruz superior, inclinada cerca de -14° para a esquerda.",
+      "motion": "Entrada diagonal ascendente vigorosa pelo canto inferior direito (16.50s–16.85s) sobrepondo 'Movement.', leve drift contínuo (16.85s–17.30s) e slide-out rápido para baixo-direita (17.45s–17.75s).",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V06-24",
+      "name": "Assinatura Autoral @alee.gfx_",
+      "category": "logo",
+      "appearance": "Marca d'água tipográfica pequena em serif itálico cinza-claro discreto centralizada na margem inferior.",
+      "motion": "Aparece sutilmente na cena de abertura (0.25s–0.50s) e retorna no card final (18.00s–19.07s).",
+      "scenes": [1, 12]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V06-01",
+      "role": "Gancho Condensado Caixa Alta (Hook & Brands)",
+      "font_style": "Sans-serif condensada extra-bold caixa alta (estilo Anton / Impact / Bebas Bold)",
+      "color_hex": "#FFFFFF (sobre barra #751AA8 na Cena 1) / #751AA8 (sobre #FFFFFF na Cena 2)",
+      "animation_in": "Blur-in + fade-in (Cena 1) / Zoom-out elástico acompanhando o grid (Cena 2)",
+      "animation_out": "Fade-out escalonado para baixa opacidade",
+      "layering": "Text-behind-object na Cena 1 (parcialmente ocluído pelo cérebro halftone); abaixo do grid na Cena 2"
+    },
+    {
+      "id": "TYP-V06-02",
+      "role": "Headline Editorial Dual-Color (Fundo Claro)",
+      "font_style": "Serif itálico editorial clássico de alto contraste (estilo Playfair Display Italic / Instrument Serif Italic)",
+      "color_hex": "#751AA8 (palavra-chave) + #111111 (complemento)",
+      "animation_in": "Fade-in suave com leve blur-in ou revelação escalonada por linha",
+      "animation_out": "Corte seco ou limpeza rápida para o grid",
+      "layering": "Primeiro plano tipográfico acima de ghost echoes ou molduras visuais (Cenas 3, 5, 7, 9, 10, 12)"
+    },
+    {
+      "id": "TYP-V06-03",
+      "role": "Ghost Echo Monumental (Camada de Profundidade)",
+      "font_style": "Serif itálico editorial em escala display gigante (2x–3x o tamanho do título)",
+      "color_hex": "#E0DFE0 (sobre branco nas Cenas 3 e 5) / #B99DC3 e #A281B3 (sobre roxo nas Cenas 4 e 11)",
+      "animation_in": "Fade-in sutil simultâneo ao título principal",
+      "animation_out": "Corte seco ou fade-out",
+      "layering": "Atrás do objeto 3D/ilustração principal (efeito depth-sandwich)"
+    },
+    {
+      "id": "TYP-V06-04",
+      "role": "Headline Vertical Rotacionada -90°",
+      "font_style": "Serif itálico editorial gigante ('Motion') + médio ('bring') rotacionados -90° (leitura de baixo para cima)",
+      "color_hex": "#111111 ('Motion') + #751AA8 ('bring')",
+      "animation_in": "Snap-in abrupto no corte de 6.15s",
+      "animation_out": "Corte seco em 6.65s",
+      "layering": "Eixo vertical central emoldurado pelas 3 máscaras teatrais nos cantos opostos (Cena 6)"
+    },
+    {
+      "id": "TYP-V06-05",
+      "role": "Headline Branca Multiescala (Fundo Roxo)",
+      "font_style": "Serif itálico editorial com variação dramática de escala entre palavras ('Animated' / 'text' / 'Captures' / 'Eyes' / 'instantly'; 'it's' / 'Strategic')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Revelação escalonada palavra por palavra com slide-up e fade-in sincronizados à locução",
+      "animation_out": "Crossfade lavanda (Cena 8) ou fade-out suave (Cena 11)",
+      "layering": "Interage com o globo ocular P&B (Cena 8) e com o Rei de xadrez (Cena 11)"
+    },
+    {
+      "id": "TYP-V06-06",
+      "role": "Legenda Editorial Discreta & Copyright",
+      "font_style": "Serif itálico editorial pequeno, espaçamento limpo ('make complicated concepts clear', 'all right reserved')",
+      "color_hex": "#111111",
+      "animation_in": "Blur-in + fade-in suave",
+      "animation_out": "Corte seco (Cena 9) ou soft blur/fade-out (Cena 12)",
+      "layering": "Margem inferior central equilibrando o peso visual do elemento principal"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V06-01",
+      "subject": "Personagem feminina ilustrada escorregando (Cena 4)",
+      "expression_state": "Susto cômico / choque repentino (boca aberta, cabeça jogada para trás, corpo totalmente desequilibrado no ar)",
+      "expression_motion": "Pose congelada no ápice físico do escorregão (perna esquerda lançada ao alto, calcanhar direito escorregando, braço direito tentando agarrar o vazio, bolsa caramelo voando em gravidade zero) com micro-oscilação de impacto.",
+      "emotional_meaning": "Traduz literalmente 'It's no accident' com humor visual instantâneo — contrapõe o caos acidental ao controle intencional do design.",
+      "time_range": "3.05s – 4.20s"
+    },
+    {
+      "id": "EXP-V06-02",
+      "subject": "Dois globos oculares 3D com íris roxa (Cena 5)",
+      "expression_state": "Atenção hipnótica, foco intenso e vigilância ativa",
+      "expression_motion": "Pupilas e íris roxas executam micro-rotações sutis direcionando o olhar para o bloco tipográfico 'Motion Design' e reagindo ao clique do cursor roxo.",
+      "emotional_meaning": "Simboliza o poder magnético do motion design em capturar e conduzir o olhar do público (efeito psicológico de gaze cueing).",
+      "time_range": "4.20s – 6.10s"
+    },
+    {
+      "id": "EXP-V06-03",
+      "subject": "Três máscaras teatrais 3D roxas de Comédia e Tragédia (Cena 6)",
+      "expression_state": "Dualidade emocional explícita: alegria exuberante (sorriso largo e olhos arqueados felizes) vs. tristeza dramática (sobrancelhas caídas/franzidas e boca curvada para baixo)",
+      "expression_motion": "Entram abruptamente em diagonal pelos cantos opostos (Comédia no topo-esquerda; Comédia e Tragédia sobrepostas na base-direita) emoldurando o verbo 'Motion bring'.",
+      "emotional_meaning": "Representação arquetípica e instantânea de 'brings feelings to your story' — o espectro emocional humano despertado pelo movimento.",
+      "time_range": "6.10s – 6.65s"
+    },
+    {
+      "id": "EXP-V06-04",
+      "subject": "Globo ocular 3D monocromático P&B central (Cena 8)",
+      "expression_state": "Alerta instantâneo, curiosidade ativa e rastreamento ocular",
+      "expression_motion": "Surge sobre a base de 'text' olhando para cima-esquerda e rotaciona suavemente a íris/pupila acompanhando o deslocamento vertical e a entrada de 'Captures Eyes instantly'.",
+      "emotional_meaning": "Prova visceral da frase narrada ('Animated text captures eyes instantly'), prendendo o olhar do espectador por reflexo biológico.",
+      "time_range": "8.75s – 10.75s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V06-01",
+      "name": "Orbital Scale-In & Continuous Rotation",
+      "category": "object",
+      "description": "Duas órbitas tracejadas com 4 planetas pretos encolhem rapidamente de fora da tela para circundar o cérebro halftone enquanto rotacionam continuamente no eixo Z.",
+      "easing": "ease-out cubic (scale) + linear (rotation)",
+      "duration_sec": 0.65,
+      "time_range": "0.10s – 0.75s"
+    },
+    {
+      "id": "MOT-V06-02",
+      "name": "Explosive 2x2 Grid Zoom-Out",
+      "category": "camera",
+      "description": "Os 4 cards roxos de marcas abrem em escala gigantesca (close-up nos cantos) e recuam rapidamente para formar a grade 2x2 centralizada sobre o branco.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.35,
+      "time_range": "0.95s – 1.30s"
+    },
+    {
+      "id": "MOT-V06-03",
+      "name": "White Grid Flash Smash Cut",
+      "category": "transition",
+      "description": "Limpeza total para 1–2 frames de grid branco puro (brightness 254.7) seguido de smash cut seco para o roxo saturado #751AA8.",
+      "easing": "step / hard cut",
+      "duration_sec": 0.15,
+      "time_range": "2.98s – 3.13s"
+    },
+    {
+      "id": "MOT-V06-04",
+      "name": "Cursor Approach & Click Pulse",
+      "category": "object",
+      "description": "Ponteiro vetorial roxo desliza de baixo para cima sobre 'Design' e executa um clique tátil com micro-compressão de escala sincronizado ao SFX de mouse.",
+      "easing": "ease-out quart + snappy click bounce",
+      "duration_sec": 0.85,
+      "time_range": "4.75s – 5.60s"
+    },
+    {
+      "id": "MOT-V06-05",
+      "name": "Diagonal Corner Snap-In (Máscaras)",
+      "category": "transition",
+      "description": "Entrada instantânea de impacto das máscaras teatrais nos cantos opostos com rotação tipográfica -90° mantida em freeze beat curto.",
+      "easing": "ease-out expo / hard snap",
+      "duration_sec": 0.15,
+      "time_range": "6.10s – 6.25s"
+    },
+    {
+      "id": "MOT-V06-06",
+      "name": "Staggered Typography Blur-In",
+      "category": "text",
+      "description": "Revelação em cascata das palavras ('Feelings' → 'to your' → 'Story' com motion blur direcional; 'this isn't' → 'Decoration'; 'Web Rank Studio') combinando opacidade e desfoque.",
+      "easing": "ease-out quad",
+      "duration_sec": 0.65,
+      "time_range": "6.75s – 7.45s"
+    },
+    {
+      "id": "MOT-V06-07",
+      "name": "Diegetic Purple Iris Wipe (TV → Cena 8)",
+      "category": "transition",
+      "description": "Círculo roxo #751AA8 nasce exatamente no centro da tela da TV retrô (8.25s) e expande exponencialmente sobre o fundo creme pontilhado até preencher 100% do quadro.",
+      "easing": "ease-in-out expo",
+      "duration_sec": 0.25,
+      "time_range": "8.25s – 8.50s"
+    },
+    {
+      "id": "MOT-V06-08",
+      "name": "Kinetic Text Lift & Eye Tracking",
+      "category": "text",
+      "description": "'Animated' sobe para abrir espaço ao olho 3D e 'text', depois o conjunto sobe novamente revelando 'Captures Eyes instantly' enquanto a pupila rastreia a composição.",
+      "easing": "ease-out cubic",
+      "duration_sec": 1.65,
+      "time_range": "8.50s – 10.15s"
+    },
+    {
+      "id": "MOT-V06-09",
+      "name": "Lavender Veil Crossfade",
+      "category": "transition",
+      "description": "Dissolve suave passando por lavanda #A260C4 que funde o encerramento da cena roxa do olho com o surgimento do card escuro do gráfico sobre branco.",
+      "easing": "linear / ease-in-out sine",
+      "duration_sec": 0.45,
+      "time_range": "10.65s – 11.10s"
+    },
+    {
+      "id": "MOT-V06-10",
+      "name": "Column Vertical Slide-Up & Diamond Float",
+      "category": "object",
+      "description": "Coluna coríntia sobe firmemente pela base cruzando a faixa roxa, seguida pela aparição e micro-flutuação/rotação do diamante 3D acima do capitel.",
+      "easing": "ease-out cubic (slide) + sine loop (float)",
+      "duration_sec": 1.25,
+      "time_range": "14.85s – 16.10s"
+    },
+    {
+      "id": "MOT-V06-11",
+      "name": "Diagonal Chess King Advance & Retreat",
+      "category": "object",
+      "description": "Rei branco 3D inclinado a -14° desliza em diagonal ascendente pelo canto inferior direito sobrepondo 'Movement.', faz leve drift de assentamento e recua rapidamente para baixo-direita antes do corte final.",
+      "easing": "ease-out cubic (in) + ease-in quad (out)",
+      "duration_sec": 1.35,
+      "time_range": "16.45s – 17.80s"
+    },
+    {
+      "id": "MOT-V06-12",
+      "name": "High-Contrast End Card Cut & Soft Blur Fade-Out",
+      "category": "transition",
+      "description": "Corte seco de maior contraste do vídeo (diff 149.34) do roxo limpo para branco puro revelando 'Web Rank Studio' com blur-in rápido e fade/blur-out delicado no encerramento.",
+      "easing": "hard cut + ease-in-out sine",
+      "duration_sec": 1.12,
+      "time_range": "17.95s – 19.07s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 0.9,
+      "f_start": 0,
+      "f_end": 27,
+      "environment_id": "ENV-V06-01",
+      "narration": "Ever wondered",
+      "on_screen_text": "EVER WONDERED? | @alee.gfx_",
+      "elements": [
+        "OBJ-V06-01",
+        "OBJ-V06-02",
+        "OBJ-V06-03",
+        "OBJ-V06-04",
+        "OBJ-V06-24"
+      ],
+      "movements": "Blur/fade-in do cérebro halftone + faixa roxa; órbitas tracejadas com 4 planetas pretos dão scale-in e rotacionam no eixo Z; em 0.75s cérebro e órbitas saem deixando o círculo roxo sólido centralizado como pivô.",
+      "expressions": "Não aplicável (metáfora cognitiva abstrata).",
+      "transition_out": "Corte pivô circular abrindo em zoom-out explosivo para a Cena 2"
+    },
+    {
+      "scene_no": 2,
+      "t_start": 0.9,
+      "t_end": 1.55,
+      "f_start": 27,
+      "f_end": 47,
+      "environment_id": "ENV-V06-01",
+      "narration": "why some brands",
+      "on_screen_text": "SOME BRANDS",
+      "elements": [
+        "OBJ-V06-05",
+        "OBJ-V06-06",
+        "OBJ-V06-07",
+        "OBJ-V06-08",
+        "OBJ-V06-09"
+      ],
+      "movements": "Zoom-out elástico explosivo do grid 2x2 de cards roxos com produtos recortados extravasando as bordas (Nike, Apple iPhone, Sony, McDonald's); saída em dissolve escalonado em 1.50s.",
+      "expressions": "Não aplicável.",
+      "transition_out": "Dissolve rápido para branco puro"
+    },
+    {
+      "scene_no": 3,
+      "t_start": 1.55,
+      "t_end": 3.05,
+      "f_start": 47,
+      "f_end": 92,
+      "environment_id": "ENV-V06-02",
+      "narration": "just stick in your mind?",
+      "on_screen_text": "stick in your mind? (com ghost echo gigante 'stick / your' atrás)",
+      "elements": [
+        "OBJ-V06-10"
+      ],
+      "movements": "Fade-in + leve scale-up do cérebro 3D rosa realista e da tipografia serif itálico sobre o grid pontilhado; micro-flutuação orgânica até limpeza total em 3.00s (flash branco de 2 frames).",
+      "expressions": "Não aplicável.",
+      "transition_out": "Flash de grid branco limpo seguido de smash cut para fundo roxo saturado"
+    },
+    {
+      "scene_no": 4,
+      "t_start": 3.05,
+      "t_end": 4.2,
+      "f_start": 92,
+      "f_end": 126,
+      "environment_id": "ENV-V06-03",
+      "narration": "It's no accident.",
+      "on_screen_text": "it's no Accident | CAUTION WET FLOOR",
+      "elements": [
+        "OBJ-V06-11",
+        "OBJ-V06-12",
+        "OBJ-V06-13"
+      ],
+      "movements": "Smash cut direto no pico da ação da personagem escorregando sobre o fundo roxo com raios brancos no canto superior direito; micro-oscilação sutil de sustentação.",
+      "expressions": "EXP-V06-01: Expressão de susto/choque cômico e linguagem corporal extrema de queda no ar (braços e pernas lançados, bolsa caramelo voando).",
+      "transition_out": "Entrada dos dois globos oculares 3D já sobre o fundo roxo clareando rapidamente para branco"
+    },
+    {
+      "scene_no": 5,
+      "t_start": 4.2,
+      "t_end": 6.1,
+      "f_start": 126,
+      "f_end": 183,
+      "environment_id": "ENV-V06-02",
+      "narration": "It's the power of motion design.",
+      "on_screen_text": "Motion Design (com ghost echo gigante 'Motion Design' atrás)",
+      "elements": [
+        "OBJ-V06-14",
+        "OBJ-V06-15"
+      ],
+      "movements": "Fundo vira branco com grid pontilhado central enquanto os olhos 3D (pequeno topo-esq e gigante direita) se posicionam; 'Motion Design' entra em blur/fade-in; cursor roxo sobe e clica em 'Design' em ~5.20s.",
+      "expressions": "EXP-V06-02: Olhar hipnótico e atento — as íris roxas rotacionam sutilmente focando no texto e no clique do cursor.",
+      "transition_out": "Corte/deslize rápido para a composição vertical de máscaras"
+    },
+    {
+      "scene_no": 6,
+      "t_start": 6.1,
+      "t_end": 6.65,
+      "f_start": 183,
+      "f_end": 200,
+      "environment_id": "ENV-V06-02",
+      "narration": "Motion brings",
+      "on_screen_text": "Motion bring (vertical rotacionado -90°)",
+      "elements": [
+        "OBJ-V06-16"
+      ],
+      "movements": "Snap-in instantâneo das 3 máscaras teatrais 3D roxas nos cantos opostos e do texto vertical -90° mantidos em freeze beat curto de alto impacto.",
+      "expressions": "EXP-V06-03: Contraste explícito entre máscaras de Comédia (sorriso aberto alegre) e Tragédia (sobrancelhas caídas e boca melancólica).",
+      "transition_out": "Corte seco para o fundo creme vintage da TV retrô"
+    },
+    {
+      "scene_no": 7,
+      "t_start": 6.65,
+      "t_end": 8.45,
+      "f_start": 200,
+      "f_end": 254,
+      "environment_id": "ENV-V06-04",
+      "narration": "feeling to your story.",
+      "on_screen_text": "Feelings to your Story | Born in Rome (na tela da TV)",
+      "elements": [
+        "OBJ-V06-17",
+        "OBJ-V06-18"
+      ],
+      "movements": "Revelação escalonada em 3 tempos ('Feelings' → 'to your' → 'Story' com motion blur); montagem rápida de clipes cinematográficos dentro da TV retrô vermelha; em 8.25s um círculo roxo nasce no centro da tela CRT e expande em wipe circular full-screen.",
+      "expressions": "Storytelling emocional indireto via cinema vintage e cortes quentes na tela CRT.",
+      "transition_out": "Iris wipe circular roxo (#751AA8) expandindo de dentro da TV até cobrir 100% da tela"
+    },
+    {
+      "scene_no": 8,
+      "t_start": 8.45,
+      "t_end": 10.85,
+      "f_start": 254,
+      "f_end": 326,
+      "environment_id": "ENV-V06-05",
+      "narration": "Animated text captures eyes instantly.",
+      "on_screen_text": "Animated text Captures Eyes instantly",
+      "elements": [
+        "OBJ-V06-13",
+        "OBJ-V06-19"
+      ],
+      "movements": "'Animated' surge no centro e sobe; olho 3D P&B faz fade-in e 'text' surge atrás dele; todo o bloco sobe para revelar 'Captures Eyes instantly' em escalas variadas enquanto o olho rotaciona.",
+      "expressions": "EXP-V06-04: Globo ocular 3D P&B alerta, girando a pupila/íris para rastrear o texto animado em tempo real.",
+      "transition_out": "Crossfade suave via véu lavanda (#A260C4) para o fundo branco da Cena 9"
+    },
+    {
+      "scene_no": 9,
+      "t_start": 10.85,
+      "t_end": 14.65,
+      "f_start": 326,
+      "f_end": 440,
+      "environment_id": "ENV-V06-01",
+      "narration": "Visual metaphors make complicated concepts clear silently.",
+      "on_screen_text": "Visual metaphors | make complicated concepts clear",
+      "elements": [
+        "OBJ-V06-20"
+      ],
+      "movements": "Crossfade-in do título e do card vertical escuro com drop shadow; vídeo interno de gráfico 3D neon azul sobe continuamente formando picos luminosos; legenda inferior entra com blur-in em 11.75s; leve push-in do card em 14.25s–14.50s.",
+      "expressions": "Não aplicável (clareza silenciosa e ascensão analítica).",
+      "transition_out": "Corte seco para a composição da coluna coríntia"
+    },
+    {
+      "scene_no": 10,
+      "t_start": 14.65,
+      "t_end": 16.15,
+      "f_start": 440,
+      "f_end": 485,
+      "environment_id": "ENV-V06-06",
+      "narration": "This isn't decoration.",
+      "on_screen_text": "this isn't Decoration",
+      "elements": [
+        "OBJ-V06-21",
+        "OBJ-V06-22"
+      ],
+      "movements": "'this isn't' surge primeiro sobre fundo branco + faixa roxa inferior; coluna grega coríntia desliza de baixo para cima enquanto 'Decoration' entra com blur-in; diamante 3D facetado surge em 15.20s flutuando sobre o capitel.",
+      "expressions": "Não aplicável (metáfora arquitetônica de luxo/ornamento).",
+      "transition_out": "Corte seco para fundo roxo saturado"
+    },
+    {
+      "scene_no": 11,
+      "t_start": 16.15,
+      "t_end": 17.95,
+      "f_start": 485,
+      "f_end": 539,
+      "environment_id": "ENV-V06-03",
+      "narration": "It's strategic movement.",
+      "on_screen_text": "it's Strategic Movement.",
+      "elements": [
+        "OBJ-V06-13",
+        "OBJ-V06-23"
+      ],
+      "movements": "'it's Strategic' entra à esquerda; 'Movement.' surge translúcido enquanto o Rei de xadrez branco 3D entra inclinado (-14°) em diagonal ascendente pelo canto inferior direito sobrepondo 'Movement.'; em 17.50s a peça recua pela base e o texto faz fade-out.",
+      "expressions": "Não aplicável (gesto simbólico de jogada estratégica decisiva).",
+      "transition_out": "Corte seco de contraste máximo (roxo limpo → branco puro, diff 149.34)"
+    },
+    {
+      "scene_no": 12,
+      "t_start": 17.95,
+      "t_end": 19.07,
+      "f_start": 539,
+      "f_end": 571,
+      "environment_id": "ENV-V06-01",
+      "narration": "",
+      "on_screen_text": "Web Rank Studio | all right reserved | @alee.gfx_",
+      "elements": [
+        "OBJ-V06-24"
+      ],
+      "movements": "Entrada suave em blur/fade-in do logotipo tipográfico empilhado 'Web Rank Studio' e 'all right reserved' sincronizado a SFX de teclado/máquina de escrever; pico de nitidez em 18.25s–18.50s seguido de soft blur/fade-out para branco até 19.07s.",
+      "expressions": "Não aplicável.",
+      "transition_out": "Fade-out para branco puro"
+    }
+  ]
+}

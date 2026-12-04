@@ -1,0 +1,445 @@
+[
+  {
+    "video_id": "V01_coding_clave",
+    "title": "Coding Clave Media — People Don't Buy From Strangers (Brand Promo)",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard",
+    "color_palette": {
+      "backgrounds": [
+        "#C6C0C4",
+        "#D6D2D4",
+        "#B6B6B7",
+        "#989898",
+        "#6F6F6F",
+        "#5F5D60",
+        "#4C4549",
+        "#333133",
+        "#0F0B0E",
+        "#000000"
+      ],
+      "primary": [
+        "#522B37",
+        "#523A40",
+        "#441D27",
+        "#92606F",
+        "#785E67"
+      ],
+      "accents": [
+        "#E03A34",
+        "#FC3A35",
+        "#EAD2DA",
+        "#D5CCD0"
+      ],
+      "text": [
+        "#623341",
+        "#63343F",
+        "#4C3B41",
+        "#1A1A1A",
+        "#0A0B0E",
+        "#FFFFFF"
+      ],
+      "effects": [
+        "#FFFFFF",
+        "#F8F8F8",
+        "#2B151D",
+        "#4E3A43"
+      ]
+    }
+  },
+  {
+    "video_id": "V02_visual_vocabulary",
+    "title": "Visual Vocabulary — Design Doesn't Decorate Brands, It Sets Expectations (Web Rank Studio)",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão.",
+    "color_palette": {
+      "backgrounds": [
+        "#F6F6F6",
+        "#EFEFEF",
+        "#EEEEEE",
+        "#EBEBEB",
+        "#E9E9E9",
+        "#E3E3E3",
+        "#DFDFDF",
+        "#DCDCDC",
+        "#DBDBDB"
+      ],
+      "primary": [
+        "#191919",
+        "#272626",
+        "#313131",
+        "#505050",
+        "#686868"
+      ],
+      "accents": [
+        "#328FE5",
+        "#F20909",
+        "#B12541",
+        "#D9A297",
+        "#F5D0C7",
+        "#BC635B",
+        "#1B2B3C",
+        "#456593",
+        "#7689A9",
+        "#D4D927"
+      ],
+      "text": [
+        "#191919",
+        "#686868",
+        "#328FE5",
+        "#FFFFFF",
+        "#DFDFDF"
+      ],
+      "effects": [
+        "#989898",
+        "#A8A8A8",
+        "#CACACA",
+        "#D7D7D7"
+      ]
+    }
+  },
+  {
+    "video_id": "V03_ninety_days_brand",
+    "title": "Build a Personal Brand in 90 Days (Ninety Days Brand)",
+    "style_archetype": "Dark Tech / Cyber-Corporate Editorial 3D + Cyan Glassmorphism Motion Graphics",
+    "color_palette": {
+      "backgrounds": [
+        "#161B20",
+        "#181D22",
+        "#1B1D21",
+        "#1C1E22",
+        "#1E1F24",
+        "#212327"
+      ],
+      "primary": [
+        "#3CD5CD",
+        "#3AD3CB",
+        "#4CD6CC",
+        "#5DDCD3"
+      ],
+      "accents": [
+        "#75DAD5",
+        "#7ED1D5",
+        "#80D7D9",
+        "#7DE5DE",
+        "#9AC7C5",
+        "#AAD0D0",
+        "#87A4C3",
+        "#597395"
+      ],
+      "text": [
+        "#FDFDFC",
+        "#FAFAFA",
+        "#F7F7F8",
+        "#181D22",
+        "#5DDCD3"
+      ],
+      "effects": [
+        "#2E3338",
+        "#354046",
+        "#6F9697",
+        "#91C0C0",
+        "#B7B9BC",
+        "#C7C9C9"
+      ]
+    }
+  },
+  {
+    "video_id": "V04_arianet_speed",
+    "title": "Arianet — Speed Is Life. (Brand Identity & Telecom Product Showcase)",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase",
+    "color_palette": {
+      "backgrounds": [
+        "#FDFDFD",
+        "#FFFFFF",
+        "#F5F5F5",
+        "#000000",
+        "#050202",
+        "#230202",
+        "#450000",
+        "#7C1204",
+        "#B20000",
+        "#D51A01",
+        "#FEEEEE"
+      ],
+      "primary": [
+        "#F11601",
+        "#E7090A",
+        "#D51A01",
+        "#B20000",
+        "#000000",
+        "#FDFDFD"
+      ],
+      "accents": [
+        "#F92015",
+        "#F91700",
+        "#C01C15",
+        "#A20000",
+        "#E63D29",
+        "#ED9090",
+        "#A67D73",
+        "#22C55E"
+      ],
+      "text": [
+        "#000000",
+        "#FFFFFF",
+        "#595959",
+        "#969696",
+        "#645252"
+      ],
+      "effects": [
+        "#FCAC75",
+        "#F18761",
+        "#FCF9F9",
+        "#FBD7D7",
+        "#CACACA",
+        "#656565"
+      ]
+    }
+  },
+  {
+    "video_id": "V05_miracle_studios",
+    "title": "Miracle Studios — Getting Good at Editing (Editorial Brutalist Collage Reel)",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel",
+    "color_palette": {
+      "backgrounds": [
+        "#000000",
+        "#090909",
+        "#EAEAEA",
+        "#D8D6D7",
+        "#BCB7B7",
+        "#8B8282",
+        "#5D595A",
+        "#1E2025"
+      ],
+      "primary": [
+        "#000000",
+        "#FFFFFF",
+        "#D8D6D7",
+        "#4F4F50"
+      ],
+      "accents": [
+        "#D90000",
+        "#7B2223",
+        "#641616",
+        "#7B0A0B",
+        "#4F1213",
+        "#D4E157"
+      ],
+      "text": [
+        "#FFFFFF",
+        "#FEFEFE",
+        "#090909",
+        "#4F4F50",
+        "#767676",
+        "#D7D7D7"
+      ],
+      "effects": [
+        "#F0F0F0",
+        "#7B7373",
+        "#929699",
+        "#0F0F10"
+      ]
+    }
+  },
+  {
+    "video_id": "V06_motion_design_purple",
+    "title": "Web Rank Studio — The Power of Motion Design (Editorial Purple & White)",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)",
+    "color_palette": {
+      "backgrounds": [
+        "#FFFFFF",
+        "#751AA8",
+        "#F6F0E4",
+        "#F1F0E6",
+        "#0A0418"
+      ],
+      "primary": [
+        "#751AA8",
+        "#751AA7",
+        "#761AA8",
+        "#FFFFFF"
+      ],
+      "accents": [
+        "#B99DC3",
+        "#A260C4",
+        "#8933B3",
+        "#9D6F78",
+        "#97725C",
+        "#EBD9C9",
+        "#8B1E1E",
+        "#F7D13E",
+        "#EBFFFE"
+      ],
+      "text": [
+        "#111111",
+        "#751AA8",
+        "#FFFFFF",
+        "#E0DFE0",
+        "#B99DC3",
+        "#A281B3"
+      ],
+      "effects": [
+        "#E0DFE0",
+        "#9049B7",
+        "#484D6A",
+        "#CBBED4",
+        "#3E2446"
+      ]
+    }
+  },
+  {
+    "video_id": "V07_brands_tailer",
+    "title": "BrandsTailer — Tired of Poor Marketing? (High-Pace Corporate 3D Motion Promo)",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel",
+    "color_palette": {
+      "backgrounds": [
+        "#FC4C1C",
+        "#FEFCFD",
+        "#FBFBFB",
+        "#0F4A9F",
+        "#FFFFFF"
+      ],
+      "primary": [
+        "#0F4A9F",
+        "#FC4C1C",
+        "#FFFFFF",
+        "#01409E"
+      ],
+      "accents": [
+        "#FF5E34",
+        "#F04B23",
+        "#333333",
+        "#00D4FF",
+        "#FF2E93",
+        "#FFD23F",
+        "#D99279"
+      ],
+      "text": [
+        "#FFFFFF",
+        "#0F4A9F",
+        "#01409E",
+        "#F04B23",
+        "#9BAAC7"
+      ],
+      "effects": [
+        "#4873B5",
+        "#94AED2",
+        "#DAE1ED",
+        "#B3C1D9",
+        "#5B79AB",
+        "#0B397C",
+        "#FEC6B8"
+      ]
+    }
+  },
+  {
+    "video_id": "V08_cynosure_designs",
+    "title": "Cynosure Designs — Every Brand Starts as a Blank Space (Fluid Crimson & Editorial White Brand Motion Reel)",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)",
+    "color_palette": {
+      "backgrounds": [
+        "#FFFFFF",
+        "#630000",
+        "#720001",
+        "#570001",
+        "#3A0000",
+        "#1D0000",
+        "#060000",
+        "#0A2339",
+        "#125D69",
+        "#EDEBEC",
+        "#000000"
+      ],
+      "primary": [
+        "#FFFFFF",
+        "#8E0001",
+        "#B40002",
+        "#C20003",
+        "#630000"
+      ],
+      "accents": [
+        "#F7A614",
+        "#F3A314",
+        "#407D8A",
+        "#8BB3C9",
+        "#E53935",
+        "#B63846",
+        "#C69899",
+        "#125D6A"
+      ],
+      "text": [
+        "#FFFFFF",
+        "#910000",
+        "#940E10",
+        "#9C2226",
+        "#1A1A1A",
+        "#484848",
+        "#9F9FA0",
+        "#454546",
+        "#000000"
+      ],
+      "effects": [
+        "#B63846",
+        "#904049",
+        "#C2A2A5",
+        "#CEA2A3",
+        "#E53935",
+        "#D4C0C2"
+      ]
+    }
+  },
+  {
+    "video_id": "V09_social_heaven",
+    "title": "Social Heaven — Why Your Instagram Ads Fail (5 Profile Fixes Before Running Ads)",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)",
+    "color_palette": {
+      "backgrounds": [
+        "#111111",
+        "#121212",
+        "#131313",
+        "#101010",
+        "#0A0A0A",
+        "#000000",
+        "#FFFFFF",
+        "#FDFDFD",
+        "#EDEDED",
+        "#EEEEEE",
+        "#EBE6E6"
+      ],
+      "primary": [
+        "#E40202",
+        "#DF0202",
+        "#E30101",
+        "#111111",
+        "#FFFFFF"
+      ],
+      "accents": [
+        "#B85253",
+        "#D44445",
+        "#7F0F10",
+        "#250607",
+        "#9A0B0D",
+        "#F8D4D4",
+        "#25D366",
+        "#F5C542",
+        "#3897F0",
+        "#EADECB"
+      ],
+      "text": [
+        "#FFFFFF",
+        "#E40202",
+        "#111111",
+        "#222222",
+        "#C7C6C4",
+        "#CCCCCC"
+      ],
+      "effects": [
+        "#2D0B0D",
+        "#300C0D",
+        "#F9E5E5",
+        "#FDEFEF",
+        "#D6D6D6",
+        "#1E1E1E",
+        "#FF3B47"
+      ]
+    }
+  }
+]

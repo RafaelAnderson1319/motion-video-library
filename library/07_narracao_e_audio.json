@@ -1,0 +1,2916 @@
+{
+  "by_video": [
+    {
+      "video_id": "V01_coding_clave",
+      "title": "Coding Clave Media — People Don't Buy From Strangers (Brand Promo)",
+      "audio_profile": {
+        "narration_style": "Deep, authoritative American English male commercial voiceover; measured, persuasive cadence with deliberate pauses between hook statements and rhythmic triad enumeration.",
+        "music_genre": "Dark Cinematic Trap / Hip-Hop Instrumental (filtered/ducked under voiceover 0.4s-12.7s, full heavy 808 bass drop on endcard 12.9s-17.9s)",
+        "bpm_estimate": 86,
+        "full_transcript": [
+          {
+            "t_start": 0.15,
+            "t_end": 1.05,
+            "text": "People don't buy",
+            "delivery": "Firm, provocative opening hook"
+          },
+          {
+            "t_start": 1.05,
+            "t_end": 2.0,
+            "text": "from strangers.",
+            "delivery": "Downward conclusive inflection emphasizing rejection"
+          },
+          {
+            "t_start": 2.25,
+            "t_end": 2.85,
+            "text": "They buy",
+            "delivery": "Crisp energetic pivot after short pause"
+          },
+          {
+            "t_start": 2.85,
+            "t_end": 4.45,
+            "text": "from faces they recognize.",
+            "delivery": "Measured, building emphasis on 'faces' and 'recognize'"
+          },
+          {
+            "t_start": 4.65,
+            "t_end": 6.45,
+            "text": "Coding Clave Media turns brands",
+            "delivery": "Clear, institutional, articulate brand introduction"
+          },
+          {
+            "t_start": 6.45,
+            "t_end": 8.35,
+            "text": "into recognizable identities.",
+            "delivery": "Deep, resonant, dramatic weight on 'identities'"
+          },
+          {
+            "t_start": 8.7,
+            "t_end": 9.55,
+            "text": "Through strategy,",
+            "delivery": "Ascending rhythmic triad cadence (pillar 1)"
+          },
+          {
+            "t_start": 9.65,
+            "t_end": 10.45,
+            "text": "through vision,",
+            "delivery": "Steady, focused triad continuation (pillar 2)"
+          },
+          {
+            "t_start": 10.6,
+            "t_end": 11.8,
+            "text": "and through content.",
+            "delivery": "Assertive closing punch before pre-drop silence"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.25,
+            "type": "digital_shatter_texture",
+            "trigger": "Mask right side disintegrating into particles in Scene 1"
+          },
+          {
+            "time_sec": 1.1,
+            "type": "heavy_whip_whoosh",
+            "trigger": "Horizontal whip-pan camera sweep from Scene 1 to Scene 2"
+          },
+          {
+            "time_sec": 1.65,
+            "type": "bass_thud_and_click",
+            "trigger": "'From STRANGERS' text lock-in on businessman cutout"
+          },
+          {
+            "time_sec": 2.3,
+            "type": "hard_kick_impact",
+            "trigger": "Hard cut into hand holding 3D mask (Scene 3)"
+          },
+          {
+            "time_sec": 3.0,
+            "type": "whip_pan_whoosh",
+            "trigger": "Horizontal whip-pan from Scene 3 to Scene 4"
+          },
+          {
+            "time_sec": 3.25,
+            "type": "metallic_glass_shimmer",
+            "trigger": "Chrome shards erupting from 3D mask in Scene 4A"
+          },
+          {
+            "time_sec": 3.9,
+            "type": "bass_punch_impact",
+            "trigger": "Jump-cut morph to front-facing mask (Scene 4C)"
+          },
+          {
+            "time_sec": 4.45,
+            "type": "electric_flare_hit",
+            "trigger": "White glowing geometric prism lines illuminating mask eye (Scene 4D)"
+          },
+          {
+            "time_sec": 4.63,
+            "type": "transition_impact_swoosh",
+            "trigger": "Hard cut and slide-in of dark digital female profile (Scene 5)"
+          },
+          {
+            "time_sec": 6.47,
+            "type": "sub_punch",
+            "trigger": "Jump-cut punch-in to extreme close-up of digital profile (Scene 6)"
+          },
+          {
+            "time_sec": 8.7,
+            "type": "flash_impact_hit",
+            "trigger": "High-contrast cut and motion-blur snap of chess King (Scene 7)"
+          },
+          {
+            "time_sec": 9.73,
+            "type": "camera_sweep_whoosh",
+            "trigger": "Rotational camera transition into 3D eyeballs composition (Scene 8)"
+          },
+          {
+            "time_sec": 10.7,
+            "type": "ui_pop_thud",
+            "trigger": "Pop-in of mauve container and 3 Reels cards (Scene 9)"
+          },
+          {
+            "time_sec": 12.9,
+            "type": "massive_808_bass_drop",
+            "trigger": "Abrupt hard cut to pure black endcard and logo whip-slide (Scene 10)"
+          },
+          {
+            "time_sec": 14.65,
+            "type": "optical_flare_hit",
+            "trigger": "Heavy 808 kick synced with horizontal light-streak reveal of phone number"
+          },
+          {
+            "time_sec": 15.7,
+            "type": "optical_flare_hit",
+            "trigger": "808 kick synced with horizontal light-streak reveal of website URL"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V02_visual_vocabulary",
+      "title": "Visual Vocabulary — Design Doesn't Decorate Brands, It Sets Expectations (Web Rank Studio)",
+      "audio_profile": {
+        "narration_style": "Voz masculina calma, registro médio-grave, tom editorial didático e autoritativo, com pausas rítmicas precisas acompanhando os beats visuais.",
+        "music_genre": "Ambient editorial minimalista / lo-fi corporativo discreto em baixo volume",
+        "bpm_estimate": 94,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 1.5,
+            "text": "Let's suppose you're not feeling well",
+            "delivery": "Calma, convidativa e cadenciada, abrindo o cenário hipotético."
+          },
+          {
+            "t_start": 1.5,
+            "t_end": 2.65,
+            "text": "and need a doctor.",
+            "delivery": "Leve ênfase tonal na palavra 'doctor'."
+          },
+          {
+            "t_start": 2.65,
+            "t_end": 3.85,
+            "text": "You see two clinics.",
+            "delivery": "Objetiva e neutra, preparando a comparação."
+          },
+          {
+            "t_start": 3.85,
+            "t_end": 5.95,
+            "text": "One is bright red with playful fonts.",
+            "delivery": "Descritiva com leve contraste irônico em 'playful fonts'."
+          },
+          {
+            "t_start": 5.95,
+            "t_end": 8.65,
+            "text": "The other is clean white with calm blue text.",
+            "delivery": "Tom sereno, estável e confiante em 'calm blue text'."
+          },
+          {
+            "t_start": 8.65,
+            "t_end": 10.15,
+            "text": "You trust one instantly—",
+            "delivery": "Assertiva com pausa dramática no travessão."
+          },
+          {
+            "t_start": 10.15,
+            "t_end": 11.55,
+            "text": "without a word spoken.",
+            "delivery": "Seca, limpa e conclusiva."
+          },
+          {
+            "t_start": 11.55,
+            "t_end": 14.35,
+            "text": "Because your brain reads visuals before logic kicks in.",
+            "delivery": "Explicativa e fluida com destaque em 'brain' e 'visuals'."
+          },
+          {
+            "t_start": 14.35,
+            "t_end": 15.95,
+            "text": "That's visual vocabulary.",
+            "delivery": "Revelação conceitual pausada definindo a tese central."
+          },
+          {
+            "t_start": 15.95,
+            "t_end": 17.65,
+            "text": "Design doesn't decorate brands.",
+            "delivery": "Afirmativa com contraste enfático em 'doesn't decorate'."
+          },
+          {
+            "t_start": 17.65,
+            "t_end": 20.85,
+            "text": "It sets expectations before a single word is spoken.",
+            "delivery": "Tom sofisticado e elevado acompanhando a cena de luxo do Rolls-Royce."
+          },
+          {
+            "t_start": 20.85,
+            "t_end": 23.25,
+            "text": "For more branding tips, follow Web Rank Studio.",
+            "delivery": "CTA final limpo, claro e acolhedor."
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.0,
+            "type": "soft_whoosh",
+            "trigger": "Entrada inicial das estrelas 3D metálicas e blur-in de 'Let's suppose'"
+          },
+          {
+            "time_sec": 1.5,
+            "type": "soft_swoosh",
+            "trigger": "Transição de dissolve para a cena do médico"
+          },
+          {
+            "time_sec": 2.15,
+            "type": "subtle_thud",
+            "trigger": "Assentamento visual do ícone minimalista de médico"
+          },
+          {
+            "time_sec": 2.85,
+            "type": "soft_pop",
+            "trigger": "Aparição do primeiro ícone de clínica"
+          },
+          {
+            "time_sec": 3.05,
+            "type": "soft_pop",
+            "trigger": "Separação e entrada do segundo ícone de clínica"
+          },
+          {
+            "time_sec": 4.25,
+            "type": "air_swoosh",
+            "trigger": "Entrada do Card fotográfico do Hospital 1 (vermelho)"
+          },
+          {
+            "time_sec": 4.8,
+            "type": "light_pop",
+            "trigger": "Blur-in da tipografia manuscrita 'Playful Fonts'"
+          },
+          {
+            "time_sec": 6.5,
+            "type": "slide_whoosh",
+            "trigger": "Slide ascendente do Card fotográfico do Hospital 2 (Lréte Hospital)"
+          },
+          {
+            "time_sec": 7.05,
+            "type": "soft_chime",
+            "trigger": "Entrada da tipografia azul 'Calm Blue text'"
+          },
+          {
+            "time_sec": 9.2,
+            "type": "stamp_pop",
+            "trigger": "Pop-in elástico com overshoot do selo vermelho 'TRUSTED'"
+          },
+          {
+            "time_sec": 10.25,
+            "type": "crisp_cut_whoosh",
+            "trigger": "Corte seco para 'Without a word' e retorno das estrelas 3D"
+          },
+          {
+            "time_sec": 11.65,
+            "type": "organic_swell",
+            "trigger": "Aparição suave do cérebro 3D anatômico realista"
+          },
+          {
+            "time_sec": 14.55,
+            "type": "conceptual_chime",
+            "trigger": "Revelação da tese 'that's Visual Vocabulary.'"
+          },
+          {
+            "time_sec": 16.0,
+            "type": "swipe_whoosh",
+            "trigger": "Troca de cena para 'Design doesn't decorate Brands'"
+          },
+          {
+            "time_sec": 16.75,
+            "type": "pen_stroke",
+            "trigger": "Animação draw-on da seta curva desenhada à mão apontando para 'Brands'"
+          },
+          {
+            "time_sec": 17.75,
+            "type": "cinematic_slide_whoosh",
+            "trigger": "Slide lateral rápido do card de vídeo Rolls-Royce Spirit of Ecstasy"
+          },
+          {
+            "time_sec": 19.0,
+            "type": "typewriter_ticks",
+            "trigger": "Digitação progressiva de 'Without single word Spoken.' (19.00s-20.50s)"
+          },
+          {
+            "time_sec": 20.85,
+            "type": "crisp_transition_whoosh",
+            "trigger": "Transição para o endcard amarelo-limão Web Rank Studio"
+          },
+          {
+            "time_sec": 21.25,
+            "type": "pen_stroke",
+            "trigger": "Animação draw-on da seta curva apontando para 'Web Rank Studio'"
+          },
+          {
+            "time_sec": 21.75,
+            "type": "closing_chime",
+            "trigger": "Entrada final da assinatura 'Web Rank Studio'"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V03_ninety_days_brand",
+      "title": "Build a Personal Brand in 90 Days (Ninety Days Brand)",
+      "audio_profile": {
+        "narration_style": "Confident, articulate British male voiceover (modern RP), calm authoritative educational tone with rhythmic pacing and deliberate emphasis on key frameworks and transitions",
+        "music_genre": "Modern corporate motivational electronic (plucky synth arpeggios, soft steady kick, atmospheric pads building energy through execution phase and resolving warmly at finale)",
+        "bpm_estimate": 112,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 3.25,
+            "text": "You think a personal brand takes years to build.",
+            "delivery": "Provocative opening hook, confident emphasis on 'years'"
+          },
+          {
+            "t_start": 3.3,
+            "t_end": 6.65,
+            "text": "90 days is enough, if you follow the right order.",
+            "delivery": "Assertive counter-claim with crisp pause before 'if you follow'"
+          },
+          {
+            "t_start": 6.8,
+            "t_end": 10.5,
+            "text": "Most people start posting before they know who they help...",
+            "delivery": "Analytical, clear diagnostic cadence"
+          },
+          {
+            "t_start": 10.6,
+            "t_end": 13.5,
+            "text": "...so nobody knows what they're famous for.",
+            "delivery": "Conclusive downward inflection on 'famous for'"
+          },
+          {
+            "t_start": 13.8,
+            "t_end": 19.0,
+            "text": "First, say it. 'I help this person with this thing, this way.'",
+            "delivery": "Directive and rhythmic in three clear beats matching the three UI buttons"
+          },
+          {
+            "t_start": 19.2,
+            "t_end": 24.8,
+            "text": "Then build your niche like a bullseye: one tight center, wider rings outside.",
+            "delivery": "Visual and didactic, contrasting crisp 'tight center' with expansive 'wider rings'"
+          },
+          {
+            "t_start": 25.0,
+            "t_end": 29.3,
+            "text": "Pick one contrarian belief and one repeatable visual style.",
+            "delivery": "Firm, strategic emphasis on 'contrarian' and 'repeatable'"
+          },
+          {
+            "t_start": 29.5,
+            "t_end": 34.0,
+            "text": "From day 4 to 60, you publish and test relentlessly.",
+            "delivery": "Building momentum and urgency, strong weight on 'relentlessly'"
+          },
+          {
+            "t_start": 34.1,
+            "t_end": 38.9,
+            "text": "Aim for about 50 videos, mixing topics, formats, and layouts.",
+            "delivery": "Fluid enumerative rhythm across the three creative variables"
+          },
+          {
+            "t_start": 39.2,
+            "t_end": 42.6,
+            "text": "From day 61, you find the three to five winners.",
+            "delivery": "Focused, rewarding emphasis on 'winners'"
+          },
+          {
+            "t_start": 42.8,
+            "t_end": 47.6,
+            "text": "Keep what performs, attracts your audience, and you enjoy making.",
+            "delivery": "Warm, balanced tripartite cadence aligning with the Venn diagram"
+          },
+          {
+            "t_start": 47.7,
+            "t_end": 51.8,
+            "text": "Cut everything else, then repeat the winners every week.",
+            "delivery": "Decisive and sharp on 'Cut everything else', steady resolve on 'every week'"
+          },
+          {
+            "t_start": 52.0,
+            "t_end": 54.6,
+            "text": "Your brand isn't what you plan...",
+            "delivery": "Reflective slowdown creating philosophical suspense"
+          },
+          {
+            "t_start": 54.8,
+            "t_end": 57.8,
+            "text": "...it's what people remember you for.",
+            "delivery": "Inspirational, calm, authoritative closing payoff"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.1,
+            "type": "soft_riser_whoosh",
+            "trigger": "Opening fade-in of hourglass and headline"
+          },
+          {
+            "time_sec": 0.7,
+            "type": "clock_tick_tock",
+            "trigger": "Alarm icon draw-on and cyan sand flow"
+          },
+          {
+            "time_sec": 3.3,
+            "type": "scanline_whoosh",
+            "trigger": "Transition from tilting hourglass to 3D calendar"
+          },
+          {
+            "time_sec": 3.7,
+            "type": "rapid_paper_page_flips",
+            "trigger": "3D calendar pages flipping rapidly"
+          },
+          {
+            "time_sec": 4.1,
+            "type": "ui_confirm_chime",
+            "trigger": "Progress bar filling and twin cyan checkmark pop-ins"
+          },
+          {
+            "time_sec": 6.67,
+            "type": "sharp_wipe_whoosh",
+            "trigger": "Diagonal solid cyan wipe into Scene 3"
+          },
+          {
+            "time_sec": 7.3,
+            "type": "radar_sonar_ping",
+            "trigger": "Concentric cyan radar pulse on smartphone screen"
+          },
+          {
+            "time_sec": 7.5,
+            "type": "ui_pop_notification",
+            "trigger": "Floating glass post card emerging from phone"
+          },
+          {
+            "time_sec": 10.4,
+            "type": "reverse_whoosh",
+            "trigger": "Smartphone scale-out dissolve into Scene 4"
+          },
+          {
+            "time_sec": 11.0,
+            "type": "soft_low_thud_hum",
+            "trigger": "Faceless PNG silhouette reveal and glowing blank badge"
+          },
+          {
+            "time_sec": 13.67,
+            "type": "horizontal_slide_whoosh",
+            "trigger": "Leftward push wipe into Scene 5 glassmorphism badge"
+          },
+          {
+            "time_sec": 14.2,
+            "type": "glass_spin_swoosh",
+            "trigger": "3D acrylic glass badge rotating on Y-axis"
+          },
+          {
+            "time_sec": 15.6,
+            "type": "crisp_mouse_click",
+            "trigger": "Cyan cursor clicking top slot with radial burst"
+          },
+          {
+            "time_sec": 15.8,
+            "type": "triple_ui_pop_ascending",
+            "trigger": "Sequential pop-in of three 'I HELP' neon buttons"
+          },
+          {
+            "time_sec": 19.0,
+            "type": "kinetic_glitch_whoosh",
+            "trigger": "White kinetic flash text sweeping into bullseye scene"
+          },
+          {
+            "time_sec": 19.7,
+            "type": "dart_impact_thud",
+            "trigger": "3D metallic dart hitting bullseye center"
+          },
+          {
+            "time_sec": 21.8,
+            "type": "electric_energy_hum",
+            "trigger": "Turbulent cyan shockwave rings vibrating around target"
+          },
+          {
+            "time_sec": 24.4,
+            "type": "ring_iris_zoom_whoosh",
+            "trigger": "Expanding white concentric rings wiping into Scene 7"
+          },
+          {
+            "time_sec": 26.0,
+            "type": "chess_leap_whoosh",
+            "trigger": "Cyan glass knight jumping off-frame and arcing up"
+          },
+          {
+            "time_sec": 27.1,
+            "type": "crystal_stone_thud",
+            "trigger": "Cyan glass knight landing firmly in front of white pieces"
+          },
+          {
+            "time_sec": 29.3,
+            "type": "soft_blur_whoosh",
+            "trigger": "Transition into Scene 8 metallic stopwatch"
+          },
+          {
+            "time_sec": 30.5,
+            "type": "mouse_click_play",
+            "trigger": "White cursor clicking cyan Play button"
+          },
+          {
+            "time_sec": 30.6,
+            "type": "fast_stopwatch_ticking",
+            "trigger": "Rapid second-hand sweep and orbiting video cards"
+          },
+          {
+            "time_sec": 31.4,
+            "type": "lab_flask_bubble_sparkle",
+            "trigger": "Erlenmeyer flask bubbling above TEST highlight box"
+          },
+          {
+            "time_sec": 33.7,
+            "type": "camera_flythrough_whoosh",
+            "trigger": "Zoom-in through stopwatch scattering videos into Scene 9"
+          },
+          {
+            "time_sec": 34.7,
+            "type": "domino_card_shuffle_flips",
+            "trigger": "Cascading 50-video stack flipping rapidly in 3D"
+          },
+          {
+            "time_sec": 36.0,
+            "type": "digital_counter_ticks",
+            "trigger": "Circular metric counter cycling numbers rapidly"
+          },
+          {
+            "time_sec": 38.7,
+            "type": "radial_vortex_whoosh",
+            "trigger": "Video stack exploding radially to reveal Scene 10 podium"
+          },
+          {
+            "time_sec": 39.5,
+            "type": "spring_bounce_pop",
+            "trigger": "Isometric podium blocks bouncing on glowing cyan springs"
+          },
+          {
+            "time_sec": 41.0,
+            "type": "trophy_sparkle_chime",
+            "trigger": "Bright star lens flare flashing on top of metallic trophy"
+          },
+          {
+            "time_sec": 42.2,
+            "type": "downward_drop_whoosh",
+            "trigger": "Entire podium dropping out of frame"
+          },
+          {
+            "time_sec": 43.6,
+            "type": "glass_convergence_swoosh",
+            "trigger": "Three glass Venn circles gliding together"
+          },
+          {
+            "time_sec": 44.0,
+            "type": "checkmark_confirm_chime",
+            "trigger": "Central cyan intersection lighting up with black checkmark"
+          },
+          {
+            "time_sec": 45.0,
+            "type": "metallic_coin_sparkle",
+            "trigger": "3D heart badge spinning 360 degrees with micro-sparkles"
+          },
+          {
+            "time_sec": 46.3,
+            "type": "glass_light_sweep_shimmer",
+            "trigger": "Diagonal specular sheen sweeping across Venn circles"
+          },
+          {
+            "time_sec": 48.2,
+            "type": "metallic_scissors_snip",
+            "trigger": "3D scissors slicing grayscale video clips off timeline"
+          },
+          {
+            "time_sec": 50.8,
+            "type": "loop_cycle_whoosh",
+            "trigger": "Winning cyan folder moving right with rotating repeat icon"
+          },
+          {
+            "time_sec": 51.7,
+            "type": "vertical_slit_wipe",
+            "trigger": "Vertical dark curtain wiping into Scene 13"
+          },
+          {
+            "time_sec": 52.2,
+            "type": "crisp_paper_unfold",
+            "trigger": "Folded white blueprint unfolding into architectural blue sheet"
+          },
+          {
+            "time_sec": 54.2,
+            "type": "paper_flyaway_whoosh",
+            "trigger": "Blueprint flying upward off screen"
+          },
+          {
+            "time_sec": 55.3,
+            "type": "ethereal_mind_pulse_chime",
+            "trigger": "Cyan sunburst rays condensing into glowing brain sphere"
+          },
+          {
+            "time_sec": 56.9,
+            "type": "deep_cinematic_zoom_riser",
+            "trigger": "Exponential zoom-in filling screen with cyan brain sphere"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V04_arianet_speed",
+      "title": "Arianet — Speed Is Life. (Brand Identity & Telecom Product Showcase)",
+      "audio_profile": {
+        "narration_style": "none (music-driven)",
+        "music_genre": "Minimal Electronic / Lo-Fi UK Garage / Future Garage",
+        "bpm_estimate": 130,
+        "full_transcript": [],
+        "sfx_list": [
+          {
+            "time_sec": 0.4,
+            "type": "percussive_pulse",
+            "trigger": "Aparição staccato da palavra 'Speed'"
+          },
+          {
+            "time_sec": 0.8,
+            "type": "percussive_pulse",
+            "trigger": "Troca seca para 'Is'"
+          },
+          {
+            "time_sec": 1.4,
+            "type": "percussive_pulse",
+            "trigger": "Troca seca para 'Life.'"
+          },
+          {
+            "time_sec": 2.2,
+            "type": "kick_accent",
+            "trigger": "Consolidação do lockup 'Speed Is Life.'"
+          },
+          {
+            "time_sec": 3.0,
+            "type": "beat_drop_whoosh",
+            "trigger": "Split horizontal de 'Speed' e 'Life.' + abertura do Brand Guidelines Card"
+          },
+          {
+            "time_sec": 5.8,
+            "type": "riser_zoom_impact",
+            "trigger": "Zoom-in match-cut do Poster 3D glossy empurrando o texto lateral"
+          },
+          {
+            "time_sec": 6.6,
+            "type": "hard_kick_hit",
+            "trigger": "Corte explosivo para campanha humana 5G + abertura de notificação glassmorphism"
+          },
+          {
+            "time_sec": 7.4,
+            "type": "snare_cut_hit",
+            "trigger": "Corte seco para split-screen com light trails de velocidade"
+          },
+          {
+            "time_sec": 8.2,
+            "type": "kick_cut_ui_chime",
+            "trigger": "Corte para cascata de 3 iPhones e expansão da Dynamic Island"
+          },
+          {
+            "time_sec": 9.2,
+            "type": "beat_cut_hit",
+            "trigger": "Corte seco para mão humana segurando smartphone"
+          },
+          {
+            "time_sec": 10.0,
+            "type": "sub_bass_hit",
+            "trigger": "Corte seco para cartões SIM 3D sobre fundo preto"
+          },
+          {
+            "time_sec": 11.0,
+            "type": "beat_cut_ui_pop",
+            "trigger": "Corte seco para feed Instagram + explosão de corações no botão de like"
+          },
+          {
+            "time_sec": 12.0,
+            "type": "flash_sweep_transition",
+            "trigger": "Flash cut laranja-branco retornando ao canvas branco e carrossel"
+          },
+          {
+            "time_sec": 16.2,
+            "type": "outro_resolve",
+            "trigger": "Retração simétrica das palavras fechando novamente em 'Speed Is Life.'"
+          },
+          {
+            "time_sec": 17.2,
+            "type": "music_fade_out",
+            "trigger": "Fade-out suave da trilha acompanhando escurecimento global da tela"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V05_miracle_studios",
+      "title": "Miracle Studios — Getting Good at Editing (Editorial Brutalist Collage Reel)",
+      "audio_profile": {
+        "narration_style": "Deep cinematic male baritone voiceover, deliberate philosophical cadence, close-mic warmth with subtle compression and rhetorical pauses",
+        "music_genre": "Cinematic Emotional / Neoclassical Ambient Crescendo (piano, warm pads, swelling orchestral strings and epic synths)",
+        "bpm_estimate": 92,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 1.35,
+            "text": "Getting good at editing",
+            "delivery": "Firm, grounded opening tone"
+          },
+          {
+            "t_start": 1.4,
+            "t_end": 2.95,
+            "text": "is not just about the skills.",
+            "delivery": "Reflective downward inflection emphasizing 'skills'"
+          },
+          {
+            "t_start": 3.05,
+            "t_end": 4.35,
+            "text": "It's about how you absorb",
+            "delivery": "Intimate, introspective delivery over dark void"
+          },
+          {
+            "t_start": 4.4,
+            "t_end": 5.75,
+            "text": "the things you see,",
+            "delivery": "Contemplative cadence paired with slow dolly-in"
+          },
+          {
+            "t_start": 5.8,
+            "t_end": 7.1,
+            "text": "either in movies",
+            "delivery": "Authoritative cinematic emphasis on 'movies'"
+          },
+          {
+            "t_start": 7.15,
+            "t_end": 8.75,
+            "text": "or in animated films.",
+            "delivery": "Slightly lighter, open phrasing on 'animated films'"
+          },
+          {
+            "t_start": 8.8,
+            "t_end": 10.55,
+            "text": "Studying the work of other people",
+            "delivery": "Building intensity matching orchestral crescendo"
+          },
+          {
+            "t_start": 10.6,
+            "t_end": 12.95,
+            "text": "and implementing it in your own ideas.",
+            "delivery": "Climactic, resonant, and inspiring resolution on 'your own ideas'"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.0,
+            "type": "soft_sub_hit",
+            "trigger": "Opening reveal zoom-out on boulder and man"
+          },
+          {
+            "time_sec": 1.35,
+            "type": "editorial_whip_whoosh",
+            "trigger": "Continuous horizontal pan from Scene 1 poster to Scene 2 poster"
+          },
+          {
+            "time_sec": 2.98,
+            "type": "hard_bass_cut_impact",
+            "trigger": "Abrupt hard cut from light paper poster to black space void"
+          },
+          {
+            "time_sec": 4.38,
+            "type": "clean_shutter_hit",
+            "trigger": "High-contrast cut back to bright spotlight monolith scene"
+          },
+          {
+            "time_sec": 5.78,
+            "type": "short_transition_whoosh",
+            "trigger": "Cut into Breaking Bad dark-gray editorial poster"
+          },
+          {
+            "time_sec": 7.1,
+            "type": "fluid_pan_whoosh",
+            "trigger": "Continuous horizontal pan from Walter & Jesse to Nick & Judy"
+          },
+          {
+            "time_sec": 8.78,
+            "type": "electronic_shutter_impact",
+            "trigger": "Hard cut from light poster to black CCTV surveillance void"
+          },
+          {
+            "time_sec": 9.4,
+            "type": "mechanical_click_shutter",
+            "trigger": "Internal cut from CCTV tower to close-up diagonal CCTV cameras"
+          },
+          {
+            "time_sec": 10.58,
+            "type": "scifi_synth_whoosh",
+            "trigger": "Cut into futuristic cyborg profile scene"
+          },
+          {
+            "time_sec": 11.4,
+            "type": "micro_zoom_whoosh",
+            "trigger": "Dynamic lateral pan and zoom-in on cyborg visor profile"
+          },
+          {
+            "time_sec": 13.0,
+            "type": "cinematic_boom_reverb",
+            "trigger": "Hard cut to 'miracle studios' end card with musical resolution"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V06_motion_design_purple",
+      "title": "Web Rank Studio — The Power of Motion Design (Editorial Purple & White)",
+      "audio_profile": {
+        "narration_style": "Voz masculina profunda, articulada e autoritária (estilo locução editorial/publicitária high-ticket em inglês), com pausas cirúrgicas que ditam o ritmo de corte entre cada metáfora visual.",
+        "music_genre": "Dark Minimalist Electronic / Modern Editorial Tech (sub-bass pulsante, percussão contida e pads atmosféricos sutis)",
+        "bpm_estimate": 118,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 0.85,
+            "text": "Ever wondered",
+            "delivery": "Curiosa e firme, abrindo o gancho com peso vocal"
+          },
+          {
+            "t_start": 0.85,
+            "t_end": 1.55,
+            "text": "why some brands",
+            "delivery": "Cadência crescente acompanhando o zoom-out dos 4 cards"
+          },
+          {
+            "t_start": 1.55,
+            "t_end": 3.05,
+            "text": "just stick in your mind?",
+            "delivery": "Ênfase em 'stick' com inflexão interrogativa limpa"
+          },
+          {
+            "t_start": 3.05,
+            "t_end": 4.3,
+            "text": "It's no accident.",
+            "delivery": "Assertiva, seca e conclusiva"
+          },
+          {
+            "t_start": 4.3,
+            "t_end": 6.05,
+            "text": "It's the power of motion design.",
+            "delivery": "Autoritária e solene, sublinhando 'motion design'"
+          },
+          {
+            "t_start": 6.05,
+            "t_end": 6.7,
+            "text": "Motion brings",
+            "delivery": "Rítmica e preparatória no corte rápido das máscaras"
+          },
+          {
+            "t_start": 6.7,
+            "t_end": 8.4,
+            "text": "feeling to your story.",
+            "delivery": "Mais calorosa e emotiva acompanhando a TV retrô"
+          },
+          {
+            "t_start": 8.4,
+            "t_end": 10.75,
+            "text": "Animated text captures eyes instantly.",
+            "delivery": "Ágil, precisa e com ataque nítido em 'instantly'"
+          },
+          {
+            "t_start": 10.85,
+            "t_end": 14.65,
+            "text": "Visual metaphors make complicated concepts clear silently.",
+            "delivery": "Pausada e didática, com leve silêncio antes de 'silently'"
+          },
+          {
+            "t_start": 14.65,
+            "t_end": 16.1,
+            "text": "This isn't decoration.",
+            "delivery": "Firme em tom de negação retórica"
+          },
+          {
+            "t_start": 16.15,
+            "t_end": 17.85,
+            "text": "It's strategic movement.",
+            "delivery": "Clímax confiante, grave e resolutivo"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.1,
+            "type": "whoosh_soft",
+            "trigger": "Entrada orbital do cérebro halftone e da faixa EVER WONDERED?"
+          },
+          {
+            "time_sec": 0.98,
+            "type": "pop_whoosh_impact",
+            "trigger": "Zoom-out explosivo do grid 2x2 de cards de marcas"
+          },
+          {
+            "time_sec": 1.65,
+            "type": "whoosh_clean",
+            "trigger": "Entrada em fade/scale do cérebro 3D rosa"
+          },
+          {
+            "time_sec": 3.15,
+            "type": "slip_impact_swoosh",
+            "trigger": "Smash cut para a cena roxa da personagem escorregando"
+          },
+          {
+            "time_sec": 4.3,
+            "type": "whoosh_fast",
+            "trigger": "Entrada dos dois globos oculares 3D e troca de fundo para branco"
+          },
+          {
+            "time_sec": 5.2,
+            "type": "mouse_click",
+            "trigger": "Cursor roxo clicando sobre a palavra 'Design'"
+          },
+          {
+            "time_sec": 6.15,
+            "type": "swish_sharp",
+            "trigger": "Snap-in das máscaras teatrais 3D e texto vertical -90°"
+          },
+          {
+            "time_sec": 6.8,
+            "type": "tv_switch_static_shutter",
+            "trigger": "Ligamento da TV retrô vermelha e cortes rápidos dos clipes internos"
+          },
+          {
+            "time_sec": 8.35,
+            "type": "whoosh_expand_riser",
+            "trigger": "Wipe circular roxo expandindo de dentro da tela da TV para full-screen"
+          },
+          {
+            "time_sec": 9.0,
+            "type": "ui_pop_ticks",
+            "trigger": "Aparição escalonada de 'Animated text Captures Eyes instantly'"
+          },
+          {
+            "time_sec": 10.95,
+            "type": "digital_whoosh_glow",
+            "trigger": "Entrada do card escuro com gráfico luminoso azul neon"
+          },
+          {
+            "time_sec": 14.95,
+            "type": "stone_rise_impact",
+            "trigger": "Subida da coluna grega coríntia sobre a faixa roxa"
+          },
+          {
+            "time_sec": 15.2,
+            "type": "crystal_chime_sparkle",
+            "trigger": "Aparição do diamante 3D facetado no topo da coluna"
+          },
+          {
+            "time_sec": 16.65,
+            "type": "chess_piece_thud",
+            "trigger": "Entrada diagonal e assentamento pesado do Rei de xadrez branco"
+          },
+          {
+            "time_sec": 18.0,
+            "type": "typewriter_keyboard_clatter",
+            "trigger": "Encerramento tipográfico 'Web Rank Studio / all right reserved'"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V07_brands_tailer",
+      "title": "BrandsTailer — Tired of Poor Marketing? (High-Pace Corporate 3D Motion Promo)",
+      "audio_profile": {
+        "narration_style": "Confident, authoritative commercial male baritone voiceover with crisp studio compression, punchy agency-pitch rhythm, rhetorical hook questions shifting into bold declarative statements and an urgent CTA",
+        "music_genre": "Upbeat Corporate Electronic / Tech-Trap Percussive Motion Beat (crisp electronic kick, driving sub-bass, rhythmic synth plucks and transition risers)",
+        "bpm_estimate": 126,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 2.15,
+            "text": "Tired of poor marketing?",
+            "delivery": "Punchy, provocative rhetorical hook emphasizing 'poor marketing?'"
+          },
+          {
+            "t_start": 2.2,
+            "t_end": 3.5,
+            "text": "Tons of strategies,",
+            "delivery": "Brisk, escalating cadence building frustration momentum"
+          },
+          {
+            "t_start": 3.55,
+            "t_end": 4.7,
+            "text": "zero results?",
+            "delivery": "Sharp, emphatic punch landing hard on 'zero' and rising on 'results?'"
+          },
+          {
+            "t_start": 4.75,
+            "t_end": 5.65,
+            "text": "Got a vision?",
+            "delivery": "Crisp aspirational pivot with intrigued upward inflection"
+          },
+          {
+            "t_start": 5.7,
+            "t_end": 7.4,
+            "text": "We shape brands,",
+            "delivery": "Confident, grounded declarative authority emphasizing 'brands'"
+          },
+          {
+            "t_start": 7.45,
+            "t_end": 8.55,
+            "text": "we craft impact.",
+            "delivery": "Decisive, percussive emphasis landing solidly on 'impact'"
+          },
+          {
+            "t_start": 8.6,
+            "t_end": 10.1,
+            "text": "We manage your social media,",
+            "delivery": "Smooth, energetic service-listing flow"
+          },
+          {
+            "t_start": 10.15,
+            "t_end": 10.75,
+            "text": "ads,",
+            "delivery": "Ultra-fast staccato accent synchronized to the eagle flash"
+          },
+          {
+            "t_start": 10.8,
+            "t_end": 12.9,
+            "text": "and brand presence end-to-end.",
+            "delivery": "Expansive, assured phrasing stretching smoothly across 'end-to-end'"
+          },
+          {
+            "t_start": 12.95,
+            "t_end": 14.7,
+            "text": "And make your brand unforgettable.",
+            "delivery": "Climactic, resonant baritone authority spotlighting 'unforgettable'"
+          },
+          {
+            "t_start": 14.75,
+            "t_end": 17.6,
+            "text": "DM us to grow your brand today.",
+            "delivery": "Direct, welcoming yet urgent call-to-action closing cleanly on 'today'"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.45,
+            "type": "double_whoosh",
+            "trigger": "Two 3D ₹500 cash bundles swooping in from opposite corners with directional motion blur"
+          },
+          {
+            "time_sec": 2.25,
+            "type": "hard_cut_bass_hit",
+            "trigger": "High-contrast chromatic hard cut from vibrant orange to white dot-grid studio"
+          },
+          {
+            "time_sec": 2.45,
+            "type": "arrow_zip_impact",
+            "trigger": "3D blue arrow zipping horizontally past clipboard and striking target bullseye"
+          },
+          {
+            "time_sec": 3.25,
+            "type": "camera_flypast_whoosh",
+            "trigger": "Rapid 3D camera push-through accelerating past clipboard, target and spinning gear"
+          },
+          {
+            "time_sec": 3.75,
+            "type": "heavy_pop_thud",
+            "trigger": "Monumental 3D royal-blue numeral '0' popping into center with soft drop shadow"
+          },
+          {
+            "time_sec": 4.5,
+            "type": "portal_zoom_whoosh",
+            "trigger": "Exponential camera fly-through diving straight through the hollow center of '0'"
+          },
+          {
+            "time_sec": 5.75,
+            "type": "glass_glide_whoosh",
+            "trigger": "Giant 3D glass lightbulb gliding across frame over 'got a vision?'"
+          },
+          {
+            "time_sec": 7.5,
+            "type": "panel_wipe_whoosh",
+            "trigger": "Royal-blue panel wipe sweeping across lightbulb scene into 'We craft impact'"
+          },
+          {
+            "time_sec": 7.8,
+            "type": "bullseye_impact_hit",
+            "trigger": "Punchy low-end hit synced with 'impact' text and dart-pierced 3D target"
+          },
+          {
+            "time_sec": 8.4,
+            "type": "horizontal_whip_whoosh",
+            "trigger": "High-speed horizontal whip-pan from blue target scene to white social media smartphone scene"
+          },
+          {
+            "time_sec": 8.85,
+            "type": "bubble_pop_burst",
+            "trigger": "Playful glossy pop-swoosh accenting 3D social icons and glowing neon ribbons"
+          },
+          {
+            "time_sec": 10.05,
+            "type": "vertical_whip_whoosh",
+            "trigger": "High-speed vertical whip-pan shooting smartphone out top and pulling bald eagle up from bottom"
+          },
+          {
+            "time_sec": 10.4,
+            "type": "staccato_flash_hit",
+            "trigger": "Sharp percussive hit on 'Ads' flash with eagle clutching 3D Meta infinity symbol"
+          },
+          {
+            "time_sec": 13.0,
+            "type": "deep_bass_drop",
+            "trigger": "High-contrast hard cut from white 'brand presence' to royal-blue brain-in-open-cage climax"
+          },
+          {
+            "time_sec": 14.75,
+            "type": "clean_flash_cut_chime",
+            "trigger": "Abrupt hard cut to pure white end card as orange vertical logo cursor appears"
+          },
+          {
+            "time_sec": 15.75,
+            "type": "ui_card_pop_cascade",
+            "trigger": "Staggered expansion and pop-in of blue hero card, charcoal CTA button and orange contact pills"
+          },
+          {
+            "time_sec": 17.0,
+            "type": "logo_pop_typewriter",
+            "trigger": "BrandsTailer 'B' emblem pop-in and typewriter cursor revealing 'DIGITAL MARKETING COMPANY'"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V08_cynosure_designs",
+      "title": "Cynosure Designs — Every Brand Starts as a Blank Space (Fluid Crimson & Editorial White Brand Motion Reel)",
+      "audio_profile": {
+        "narration_style": "Voz masculina britânica/neutra limpa, confiante e articulada (estilo locução comercial moderna de agência criativa). Cadência assertiva e bem ritmada nos atos 1, 4 e 5, com silêncio estratégico de 13.3s no bloco central de portfólio e métricas para valorizar o groove musical.",
+        "music_genre": "Upbeat Funk-Pop / Modern Creative Nu-Disco (baixo elétrico slap sincopado, guitarra funk abafada, bateria pop vibrante com hi-hats estalados e stabs de synth/metais, encerrando com impacto grave cinematográfico no logo)",
+        "bpm_estimate": 116,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 1.45,
+            "text": "Every brand starts",
+            "delivery": "Direta e envolvente, pontuando o clique da caixa 'Starts'"
+          },
+          {
+            "t_start": 1.45,
+            "t_end": 2.75,
+            "text": "as a blank space.",
+            "delivery": "Pausa breve e contraste tonal limpo acompanhando a entrada do branco"
+          },
+          {
+            "t_start": 3.5,
+            "t_end": 4.55,
+            "text": "Unclear message,",
+            "delivery": "Diagnóstico objetivo abrindo a lista de problemas"
+          },
+          {
+            "t_start": 4.65,
+            "t_end": 5.75,
+            "text": "inconsistent visuals,",
+            "delivery": "Cadência crescente acumulando tensão na segunda pílula"
+          },
+          {
+            "t_start": 5.85,
+            "t_end": 7.15,
+            "text": "low engagement.",
+            "delivery": "Queda vocal conclusiva selando o acúmulo de dores"
+          },
+          {
+            "t_start": 7.95,
+            "t_end": 9.35,
+            "text": "Then clarity enters.",
+            "delivery": "Virada luminosa e incisiva sincronizada à caixa de seleção vermelha"
+          },
+          {
+            "t_start": 10.2,
+            "t_end": 11.15,
+            "text": "Identity,",
+            "delivery": "Nítida e pontuada, acompanhando o primeiro desvio do olhar"
+          },
+          {
+            "t_start": 11.65,
+            "t_end": 12.45,
+            "text": "movement,",
+            "delivery": "Dinâmica, acompanhando o olhar para o quadrante superior esquerdo"
+          },
+          {
+            "t_start": 12.75,
+            "t_end": 13.55,
+            "text": "story,",
+            "delivery": "Mais calorosa, acompanhando o ícone do livro aberto"
+          },
+          {
+            "t_start": 13.8,
+            "t_end": 14.95,
+            "text": "recognition.",
+            "delivery": "Firme e conclusiva fechando os quatro pilares"
+          },
+          {
+            "t_start": 15.65,
+            "t_end": 18.45,
+            "text": "This is where brands come alive.",
+            "delivery": "Crescendo inspirador que lança a entrada da trilha funk-pop plena"
+          },
+          {
+            "t_start": 32.25,
+            "t_end": 33.1,
+            "text": "More reach,",
+            "delivery": "Retorno vocal assertivo no tempo forte após o bloco instrumental"
+          },
+          {
+            "t_start": 33.2,
+            "t_end": 34.15,
+            "text": "more retention,",
+            "delivery": "Ênfase ampliada acompanhando o texto em escala gigante"
+          },
+          {
+            "t_start": 34.25,
+            "t_end": 35.15,
+            "text": "more trust.",
+            "delivery": "Segura e confiável fechando a tríade de benefícios"
+          },
+          {
+            "t_start": 35.35,
+            "t_end": 36.85,
+            "text": "Trusted by brands",
+            "delivery": "Autoritária sobre a rotação do anel de 8 logos"
+          },
+          {
+            "t_start": 37.25,
+            "t_end": 38.6,
+            "text": "worldwide.",
+            "delivery": "Expansiva e grandiosa acompanhando o globo terrestre no 'O'"
+          },
+          {
+            "t_start": 39.35,
+            "t_end": 41.25,
+            "text": "If you want to grow in 2026,",
+            "delivery": "Chamada direta ao espectador com senso de oportunidade"
+          },
+          {
+            "t_start": 41.55,
+            "t_end": 43.65,
+            "text": "make your brand move.",
+            "delivery": "Imperativa com punch vocal em 'move' sincronizado à extrusão cinética"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.98,
+            "type": "ui_mouse_click_ripple",
+            "trigger": "Cursor clica na palavra 'Starts', ativando a pílula branca e a onda de choque luminosa"
+          },
+          {
+            "time_sec": 2.0,
+            "type": "whoosh_impact_pop",
+            "trigger": "Corte para fundo branco puro com zoom-out elástico de 'Blank Space'"
+          },
+          {
+            "time_sec": 3.0,
+            "type": "card_drop_swish",
+            "trigger": "Fundo branco vira cartão arredondado e despenca para a cena da lixeira"
+          },
+          {
+            "time_sec": 3.65,
+            "type": "ui_pill_pop",
+            "trigger": "Abertura da tampa da lixeira e entrada da pílula 'Unclear Message'"
+          },
+          {
+            "time_sec": 4.95,
+            "type": "ui_pill_stack_pop",
+            "trigger": "Entrada e empilhamento da pílula 'Inconsistent visuals'"
+          },
+          {
+            "time_sec": 6.25,
+            "type": "ui_pill_stack_pop",
+            "trigger": "Entrada e empilhamento da pílula 'Low engagement'"
+          },
+          {
+            "time_sec": 7.65,
+            "type": "curtain_pull_swish",
+            "trigger": "Cursor puxa a cortina branca ondulada do topo varrendo a lixeira"
+          },
+          {
+            "time_sec": 8.3,
+            "type": "ui_marquee_drag_click",
+            "trigger": "Cursor arrasta a caixa de seleção vermelha tracejada 'Clarity'"
+          },
+          {
+            "time_sec": 10.35,
+            "type": "soft_badge_pop",
+            "trigger": "Aparição do badge 'Identity' no quadrante superior direito"
+          },
+          {
+            "time_sec": 11.95,
+            "type": "soft_badge_pop",
+            "trigger": "Aparição do badge 'Movement' no quadrante superior esquerdo"
+          },
+          {
+            "time_sec": 13.0,
+            "type": "soft_badge_pop",
+            "trigger": "Aparição do badge 'Story' no quadrante inferior esquerdo"
+          },
+          {
+            "time_sec": 14.1,
+            "type": "soft_badge_pop",
+            "trigger": "Aparição do badge 'Recognition' no quadrante inferior direito"
+          },
+          {
+            "time_sec": 18.85,
+            "type": "music_drop_funk_groove",
+            "trigger": "Abertura plena do groove funk-pop iniciando o portfólio com o logo NMC"
+          },
+          {
+            "time_sec": 22.25,
+            "type": "slide_wipe_whoosh",
+            "trigger": "Slide-up wipe da OTHM para a AES"
+          },
+          {
+            "time_sec": 23.3,
+            "type": "slide_wipe_whoosh",
+            "trigger": "Slide-up wipe da AES para a Continental"
+          },
+          {
+            "time_sec": 25.3,
+            "type": "wave_enter_whoosh",
+            "trigger": "Entrada da faixa ondulada branca e esfera rolante de métricas"
+          },
+          {
+            "time_sec": 28.33,
+            "type": "camera_zoom_swoosh",
+            "trigger": "Zoom-in lateral sobre 'CTR upto 3.3x' e a faixa de métricas"
+          },
+          {
+            "time_sec": 32.0,
+            "type": "liquid_wipe_swish",
+            "trigger": "Wipe orgânico branco varrendo a cena de métricas da direita para esquerda"
+          },
+          {
+            "time_sec": 37.3,
+            "type": "whip_pan_whoosh",
+            "trigger": "Passagem rápida em close de 'WORLD WIDE' com globo giratório"
+          },
+          {
+            "time_sec": 41.33,
+            "type": "horizontal_whip_blur_whoosh",
+            "trigger": "Whip-slide com motion blur trocando 'Grow in 2026' por 'Make Your Brand'"
+          },
+          {
+            "time_sec": 42.95,
+            "type": "kinetic_punch_impact",
+            "trigger": "Explosão elástica das letras 'MO / VE' com extrusão coral"
+          },
+          {
+            "time_sec": 45.2,
+            "type": "ui_drag_drop_click",
+            "trigger": "Cursor arrasta e solta o logotipo 'CYNO SURE Designs' no centro"
+          },
+          {
+            "time_sec": 45.65,
+            "type": "cinematic_sub_bass_boom",
+            "trigger": "Impacto grave cinematográfico com cauda reverberante selando o logotipo final"
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "V09_social_heaven",
+      "title": "Social Heaven — Why Your Instagram Ads Fail (5 Profile Fixes Before Running Ads)",
+      "audio_profile": {
+        "narration_style": "Voz masculina jovem-adulta em inglês americano neutro, direta, consultiva e didática (estrategista de marketing de performance), com ataques nítidos sincronizados sílaba a sílaba à tipografia cinética, pausa seca dramática em 'Wrong.' e marcação cadenciada nos cinco itens da lista.",
+        "music_genre": "Lo-Fi Hip-Hop / Modern Corporate Chill-Trap Instrumental (caixa seca marcada, sub-bass quente e progressão minimalista de piano elétrico/pad ao fundo)",
+        "bpm_estimate": 96,
+        "full_transcript": [
+          {
+            "t_start": 0.0,
+            "t_end": 1.25,
+            "text": "You're about to waste",
+            "delivery": "Gancho direto de alerta com ataque imediato"
+          },
+          {
+            "t_start": 1.25,
+            "t_end": 3.0,
+            "text": "thousands of dollars on ads.",
+            "delivery": "Ênfase grave em 'thousands' acompanhando o contador financeiro"
+          },
+          {
+            "t_start": 3.0,
+            "t_end": 4.9,
+            "text": "Not because ads don't work,",
+            "delivery": "Tom racional de quebra de objeção"
+          },
+          {
+            "t_start": 4.9,
+            "t_end": 7.4,
+            "text": "but because your Instagram profile isn't ready.",
+            "delivery": "Tese firme com peso conclusivo em 'isn't ready'"
+          },
+          {
+            "t_start": 7.4,
+            "t_end": 8.9,
+            "text": "Here's what actually happens.",
+            "delivery": "Narrativa investigativa convidando à atenção"
+          },
+          {
+            "t_start": 8.9,
+            "t_end": 10.9,
+            "text": "You run ads, people click,",
+            "delivery": "Cadência ágil de sequência causa-efeito"
+          },
+          {
+            "t_start": 10.9,
+            "t_end": 15.1,
+            "text": "they land on your profile. No clear bio, random posts,",
+            "delivery": "Staccato diagnóstico enumerando falhas do perfil"
+          },
+          {
+            "t_start": 15.1,
+            "t_end": 16.95,
+            "text": "last upload? Weeks ago.",
+            "delivery": "Inflexão interrogativa seguida de desdém seco em 'Weeks ago'"
+          },
+          {
+            "t_start": 16.95,
+            "t_end": 19.4,
+            "text": "They leave in four seconds.",
+            "delivery": "Assertiva e seca sublinhando 'four seconds'"
+          },
+          {
+            "t_start": 19.4,
+            "t_end": 20.95,
+            "text": "Your money? Gone.",
+            "delivery": "Pergunta curta seguida de golpe vocal seco em 'Gone'"
+          },
+          {
+            "t_start": 20.95,
+            "t_end": 23.9,
+            "text": "This is the mistake 8 out of 10 businesses make.",
+            "delivery": "Autoritária e estatística com foco em '8 out of 10'"
+          },
+          {
+            "t_start": 23.9,
+            "t_end": 25.95,
+            "text": "They think ads bring sales.",
+            "delivery": "Tom crítico expondo a crença equivocada"
+          },
+          {
+            "t_start": 25.95,
+            "t_end": 26.95,
+            "text": "Wrong.",
+            "delivery": "Monossilábica, seca e definitiva"
+          },
+          {
+            "t_start": 26.95,
+            "t_end": 28.95,
+            "text": "Ads bring attention.",
+            "delivery": "Reenquadramento claro com ênfase em 'attention'"
+          },
+          {
+            "t_start": 28.95,
+            "t_end": 30.45,
+            "text": "Your profile makes the sale.",
+            "delivery": "Afirmativa resoluta contrastando diretamente com a frase anterior"
+          },
+          {
+            "t_start": 30.45,
+            "t_end": 33.15,
+            "text": "Before we run a single ad,",
+            "delivery": "Preparatória elevando expectativa para o método"
+          },
+          {
+            "t_start": 33.15,
+            "t_end": 34.75,
+            "text": "we fix five things.",
+            "delivery": "Firme e conclusiva antes do blackout da lista"
+          },
+          {
+            "t_start": 34.75,
+            "t_end": 38.9,
+            "text": "One. A bio that clearly says what you do in ten words.",
+            "delivery": "Didática com micro-pausa limpa após 'One'"
+          },
+          {
+            "t_start": 38.9,
+            "t_end": 43.4,
+            "text": "Two. Highlight covers that answer common questions instantly.",
+            "delivery": "Clara e fluida com ataque final em 'instantly'"
+          },
+          {
+            "t_start": 43.4,
+            "t_end": 48.4,
+            "text": "Three. Your last nine posts show proof, results, testimonials.",
+            "delivery": "Enumeração ternária rítmica em 'proof, results, testimonials'"
+          },
+          {
+            "t_start": 48.4,
+            "t_end": 54.4,
+            "text": "Four. A clear call to action. WhatsApp link, booking link, something people can actually click.",
+            "delivery": "Prática e envolvente marcando cada exemplo de link clicável"
+          },
+          {
+            "t_start": 54.4,
+            "t_end": 60.4,
+            "text": "Five. Consistent branding. Same colors, same fonts, same vibe.",
+            "delivery": "Cadência paralela ternária em 'same colors, same fonts, same vibe'"
+          },
+          {
+            "t_start": 60.4,
+            "t_end": 63.35,
+            "text": "Your Instagram profile is your storefront.",
+            "delivery": "Metafórica, aberta e convincente"
+          },
+          {
+            "t_start": 63.35,
+            "t_end": 65.9,
+            "text": "Would you invite customers into a messy shop?",
+            "delivery": "Pergunta retórica provocativa"
+          },
+          {
+            "t_start": 65.9,
+            "t_end": 68.45,
+            "text": "If you're running ads, or planning to,",
+            "delivery": "Qualificação direta do espectador ideal"
+          },
+          {
+            "t_start": 68.45,
+            "t_end": 72.35,
+            "text": "comment or DM 'PROFILE', and we'll audit your Instagram for free.",
+            "delivery": "CTA nítido destacando 'PROFILE' e o benefício 'for free'"
+          },
+          {
+            "t_start": 72.35,
+            "t_end": 76.2,
+            "text": "Follow Social Heaven for marketing that actually works.",
+            "delivery": "Fechamento confiante e memorável com peso em 'actually works'"
+          }
+        ],
+        "sfx_list": [
+          {
+            "time_sec": 0.1,
+            "type": "whoosh + paper flutter",
+            "trigger": "Entrada da tipografia cinética e nota de 1 dólar girando"
+          },
+          {
+            "time_sec": 1.3,
+            "type": "digital counter ticker",
+            "trigger": "Rolagem rápida de $151 até $1,000 e desenho da linha de queda"
+          },
+          {
+            "time_sec": 3.0,
+            "type": "soft swipe whoosh",
+            "trigger": "Abertura em leque dos 3 cards de anúncio atrás do iPhone"
+          },
+          {
+            "time_sec": 4.95,
+            "type": "sharp transition whoosh",
+            "trigger": "Corte polar Preto para Branco Off-White (diff 180.38)"
+          },
+          {
+            "time_sec": 7.45,
+            "type": "camera shutter + light sweep",
+            "trigger": "Entrada da Polaroid inclinada e reflexo diagonal branco"
+          },
+          {
+            "time_sec": 10.45,
+            "type": "mouse / screen tap click",
+            "trigger": "Cursor de mão clicando no botão Learn More do anúncio"
+          },
+          {
+            "time_sec": 12.8,
+            "type": "ui pop / draw tick",
+            "trigger": "Traçado da seta pontilhada curva branca apontando para a bio"
+          },
+          {
+            "time_sec": 14.1,
+            "type": "ui pop / draw tick",
+            "trigger": "Traçado da segunda seta pontilhada branca apontando para o grid"
+          },
+          {
+            "time_sec": 15.85,
+            "type": "zoom punch whoosh",
+            "trigger": "Punch-in rápido no post antigo de June 7, 2021"
+          },
+          {
+            "time_sec": 17.0,
+            "type": "bright cut whoosh + clock tick",
+            "trigger": "Corte para grid claro com estátua 3D vermelha de Davi e 4s"
+          },
+          {
+            "time_sec": 19.45,
+            "type": "wind cash flutter + bass hit",
+            "trigger": "Notas voando e golpe 'Your money? Gone.'"
+          },
+          {
+            "time_sec": 22.0,
+            "type": "double pop impact",
+            "trigger": "Entrada elástica de 8 e \\10 sobre lente de vidro fosco"
+          },
+          {
+            "time_sec": 24.2,
+            "type": "paper rip / slide",
+            "trigger": "Entrada lateral da colagem de papel rasgado vermelha"
+          },
+          {
+            "time_sec": 25.95,
+            "type": "error buzzer / dry bass thud",
+            "trigger": "Corte seco para preto puro com emoji 'pare' e WRONG"
+          },
+          {
+            "time_sec": 27.3,
+            "type": "triple ui pop",
+            "trigger": "Pop-in sequencial dos 3 ícones vermelhos (Click, Like, Eye)"
+          },
+          {
+            "time_sec": 29.8,
+            "type": "chime / confirmation pop",
+            "trigger": "Destaque da caixa 'the sale.' com selo estrela vermelha"
+          },
+          {
+            "time_sec": 32.4,
+            "type": "mouse click",
+            "trigger": "Cursor branco clicando no wireframe de criação de anúncio"
+          },
+          {
+            "time_sec": 34.2,
+            "type": "sub-bass drop + iris whoosh",
+            "trigger": "Fechamento elíptico da íris preta para blackout total"
+          },
+          {
+            "time_sec": 34.85,
+            "type": "metallic chime ping",
+            "trigger": "Entrada do numeral prateado #1"
+          },
+          {
+            "time_sec": 39.0,
+            "type": "metallic chime ping",
+            "trigger": "Entrada do numeral prateado #2"
+          },
+          {
+            "time_sec": 41.0,
+            "type": "dashed line tick",
+            "trigger": "Traçado da seta pontilhada curva vermelha até os highlights"
+          },
+          {
+            "time_sec": 43.5,
+            "type": "metallic chime ping",
+            "trigger": "Entrada do numeral prateado #3"
+          },
+          {
+            "time_sec": 46.0,
+            "type": "triple rhythmic pop",
+            "trigger": "Cascata vertical show proof -> Results -> Testimonials"
+          },
+          {
+            "time_sec": 48.5,
+            "type": "metallic chime ping",
+            "trigger": "Entrada do numeral prateado #4 e subida da estátua vermelha"
+          },
+          {
+            "time_sec": 50.8,
+            "type": "tap click",
+            "trigger": "Mão clicando no ícone verde do WhatsApp"
+          },
+          {
+            "time_sec": 52.0,
+            "type": "tap click",
+            "trigger": "Mão clicando no ícone BOOKING"
+          },
+          {
+            "time_sec": 54.0,
+            "type": "radial wipe whoosh",
+            "trigger": "Wipe circular vermelho-escuro transicionando para #5"
+          },
+          {
+            "time_sec": 54.5,
+            "type": "metallic chime ping",
+            "trigger": "Entrada do numeral prateado #5"
+          },
+          {
+            "time_sec": 57.2,
+            "type": "triple branch pop",
+            "trigger": "Brotamento das 3 setas pontilhadas vermelhas (same colors/fonts/vibe)"
+          },
+          {
+            "time_sec": 60.5,
+            "type": "bright flash whoosh",
+            "trigger": "Corte polar Preto para Branco Luminoso com vitrine 3D"
+          },
+          {
+            "time_sec": 64.0,
+            "type": "emoji bounce pop",
+            "trigger": "Pop-in do emoji vermelho raivoso ao lado de 'Would you'"
+          },
+          {
+            "time_sec": 66.0,
+            "type": "upward card whoosh",
+            "trigger": "Expansão vertical do bloco vermelho puro com escultura branca"
+          },
+          {
+            "time_sec": 69.5,
+            "type": "notification chime",
+            "trigger": "Destaque da palavra-chave 'PROFILE' na onda rosa"
+          },
+          {
+            "time_sec": 73.5,
+            "type": "logo impact + ripple ping",
+            "trigger": "Trava do logo Social Heaven com onda circular rosa"
+          },
+          {
+            "time_sec": 76.2,
+            "type": "closing iris whoosh + music fade",
+            "trigger": "Fechamento final da vinheta elíptica preta"
+          }
+        ]
+      }
+    }
+  ],
+  "all_sfx": [
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 0.25,
+      "type": "digital_shatter_texture",
+      "trigger": "Mask right side disintegrating into particles in Scene 1"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 1.1,
+      "type": "heavy_whip_whoosh",
+      "trigger": "Horizontal whip-pan camera sweep from Scene 1 to Scene 2"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 1.65,
+      "type": "bass_thud_and_click",
+      "trigger": "'From STRANGERS' text lock-in on businessman cutout"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 2.3,
+      "type": "hard_kick_impact",
+      "trigger": "Hard cut into hand holding 3D mask (Scene 3)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 3.0,
+      "type": "whip_pan_whoosh",
+      "trigger": "Horizontal whip-pan from Scene 3 to Scene 4"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 3.25,
+      "type": "metallic_glass_shimmer",
+      "trigger": "Chrome shards erupting from 3D mask in Scene 4A"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 3.9,
+      "type": "bass_punch_impact",
+      "trigger": "Jump-cut morph to front-facing mask (Scene 4C)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 4.45,
+      "type": "electric_flare_hit",
+      "trigger": "White glowing geometric prism lines illuminating mask eye (Scene 4D)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 4.63,
+      "type": "transition_impact_swoosh",
+      "trigger": "Hard cut and slide-in of dark digital female profile (Scene 5)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 6.47,
+      "type": "sub_punch",
+      "trigger": "Jump-cut punch-in to extreme close-up of digital profile (Scene 6)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 8.7,
+      "type": "flash_impact_hit",
+      "trigger": "High-contrast cut and motion-blur snap of chess King (Scene 7)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 9.73,
+      "type": "camera_sweep_whoosh",
+      "trigger": "Rotational camera transition into 3D eyeballs composition (Scene 8)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 10.7,
+      "type": "ui_pop_thud",
+      "trigger": "Pop-in of mauve container and 3 Reels cards (Scene 9)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 12.9,
+      "type": "massive_808_bass_drop",
+      "trigger": "Abrupt hard cut to pure black endcard and logo whip-slide (Scene 10)"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 14.65,
+      "type": "optical_flare_hit",
+      "trigger": "Heavy 808 kick synced with horizontal light-streak reveal of phone number"
+    },
+    {
+      "source_video": "V01_coding_clave",
+      "time_sec": 15.7,
+      "type": "optical_flare_hit",
+      "trigger": "808 kick synced with horizontal light-streak reveal of website URL"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 0.0,
+      "type": "soft_whoosh",
+      "trigger": "Entrada inicial das estrelas 3D metálicas e blur-in de 'Let's suppose'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 1.5,
+      "type": "soft_swoosh",
+      "trigger": "Transição de dissolve para a cena do médico"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 2.15,
+      "type": "subtle_thud",
+      "trigger": "Assentamento visual do ícone minimalista de médico"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 2.85,
+      "type": "soft_pop",
+      "trigger": "Aparição do primeiro ícone de clínica"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 3.05,
+      "type": "soft_pop",
+      "trigger": "Separação e entrada do segundo ícone de clínica"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 4.25,
+      "type": "air_swoosh",
+      "trigger": "Entrada do Card fotográfico do Hospital 1 (vermelho)"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 4.8,
+      "type": "light_pop",
+      "trigger": "Blur-in da tipografia manuscrita 'Playful Fonts'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 6.5,
+      "type": "slide_whoosh",
+      "trigger": "Slide ascendente do Card fotográfico do Hospital 2 (Lréte Hospital)"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 7.05,
+      "type": "soft_chime",
+      "trigger": "Entrada da tipografia azul 'Calm Blue text'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 9.2,
+      "type": "stamp_pop",
+      "trigger": "Pop-in elástico com overshoot do selo vermelho 'TRUSTED'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 10.25,
+      "type": "crisp_cut_whoosh",
+      "trigger": "Corte seco para 'Without a word' e retorno das estrelas 3D"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 11.65,
+      "type": "organic_swell",
+      "trigger": "Aparição suave do cérebro 3D anatômico realista"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 14.55,
+      "type": "conceptual_chime",
+      "trigger": "Revelação da tese 'that's Visual Vocabulary.'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 16.0,
+      "type": "swipe_whoosh",
+      "trigger": "Troca de cena para 'Design doesn't decorate Brands'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 16.75,
+      "type": "pen_stroke",
+      "trigger": "Animação draw-on da seta curva desenhada à mão apontando para 'Brands'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 17.75,
+      "type": "cinematic_slide_whoosh",
+      "trigger": "Slide lateral rápido do card de vídeo Rolls-Royce Spirit of Ecstasy"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 19.0,
+      "type": "typewriter_ticks",
+      "trigger": "Digitação progressiva de 'Without single word Spoken.' (19.00s-20.50s)"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 20.85,
+      "type": "crisp_transition_whoosh",
+      "trigger": "Transição para o endcard amarelo-limão Web Rank Studio"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 21.25,
+      "type": "pen_stroke",
+      "trigger": "Animação draw-on da seta curva apontando para 'Web Rank Studio'"
+    },
+    {
+      "source_video": "V02_visual_vocabulary",
+      "time_sec": 21.75,
+      "type": "closing_chime",
+      "trigger": "Entrada final da assinatura 'Web Rank Studio'"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 0.1,
+      "type": "soft_riser_whoosh",
+      "trigger": "Opening fade-in of hourglass and headline"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 0.7,
+      "type": "clock_tick_tock",
+      "trigger": "Alarm icon draw-on and cyan sand flow"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 3.3,
+      "type": "scanline_whoosh",
+      "trigger": "Transition from tilting hourglass to 3D calendar"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 3.7,
+      "type": "rapid_paper_page_flips",
+      "trigger": "3D calendar pages flipping rapidly"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 4.1,
+      "type": "ui_confirm_chime",
+      "trigger": "Progress bar filling and twin cyan checkmark pop-ins"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 6.67,
+      "type": "sharp_wipe_whoosh",
+      "trigger": "Diagonal solid cyan wipe into Scene 3"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 7.3,
+      "type": "radar_sonar_ping",
+      "trigger": "Concentric cyan radar pulse on smartphone screen"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 7.5,
+      "type": "ui_pop_notification",
+      "trigger": "Floating glass post card emerging from phone"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 10.4,
+      "type": "reverse_whoosh",
+      "trigger": "Smartphone scale-out dissolve into Scene 4"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 11.0,
+      "type": "soft_low_thud_hum",
+      "trigger": "Faceless PNG silhouette reveal and glowing blank badge"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 13.67,
+      "type": "horizontal_slide_whoosh",
+      "trigger": "Leftward push wipe into Scene 5 glassmorphism badge"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 14.2,
+      "type": "glass_spin_swoosh",
+      "trigger": "3D acrylic glass badge rotating on Y-axis"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 15.6,
+      "type": "crisp_mouse_click",
+      "trigger": "Cyan cursor clicking top slot with radial burst"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 15.8,
+      "type": "triple_ui_pop_ascending",
+      "trigger": "Sequential pop-in of three 'I HELP' neon buttons"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 19.0,
+      "type": "kinetic_glitch_whoosh",
+      "trigger": "White kinetic flash text sweeping into bullseye scene"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 19.7,
+      "type": "dart_impact_thud",
+      "trigger": "3D metallic dart hitting bullseye center"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 21.8,
+      "type": "electric_energy_hum",
+      "trigger": "Turbulent cyan shockwave rings vibrating around target"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 24.4,
+      "type": "ring_iris_zoom_whoosh",
+      "trigger": "Expanding white concentric rings wiping into Scene 7"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 26.0,
+      "type": "chess_leap_whoosh",
+      "trigger": "Cyan glass knight jumping off-frame and arcing up"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 27.1,
+      "type": "crystal_stone_thud",
+      "trigger": "Cyan glass knight landing firmly in front of white pieces"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 29.3,
+      "type": "soft_blur_whoosh",
+      "trigger": "Transition into Scene 8 metallic stopwatch"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 30.5,
+      "type": "mouse_click_play",
+      "trigger": "White cursor clicking cyan Play button"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 30.6,
+      "type": "fast_stopwatch_ticking",
+      "trigger": "Rapid second-hand sweep and orbiting video cards"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 31.4,
+      "type": "lab_flask_bubble_sparkle",
+      "trigger": "Erlenmeyer flask bubbling above TEST highlight box"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 33.7,
+      "type": "camera_flythrough_whoosh",
+      "trigger": "Zoom-in through stopwatch scattering videos into Scene 9"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 34.7,
+      "type": "domino_card_shuffle_flips",
+      "trigger": "Cascading 50-video stack flipping rapidly in 3D"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 36.0,
+      "type": "digital_counter_ticks",
+      "trigger": "Circular metric counter cycling numbers rapidly"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 38.7,
+      "type": "radial_vortex_whoosh",
+      "trigger": "Video stack exploding radially to reveal Scene 10 podium"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 39.5,
+      "type": "spring_bounce_pop",
+      "trigger": "Isometric podium blocks bouncing on glowing cyan springs"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 41.0,
+      "type": "trophy_sparkle_chime",
+      "trigger": "Bright star lens flare flashing on top of metallic trophy"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 42.2,
+      "type": "downward_drop_whoosh",
+      "trigger": "Entire podium dropping out of frame"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 43.6,
+      "type": "glass_convergence_swoosh",
+      "trigger": "Three glass Venn circles gliding together"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 44.0,
+      "type": "checkmark_confirm_chime",
+      "trigger": "Central cyan intersection lighting up with black checkmark"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 45.0,
+      "type": "metallic_coin_sparkle",
+      "trigger": "3D heart badge spinning 360 degrees with micro-sparkles"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 46.3,
+      "type": "glass_light_sweep_shimmer",
+      "trigger": "Diagonal specular sheen sweeping across Venn circles"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 48.2,
+      "type": "metallic_scissors_snip",
+      "trigger": "3D scissors slicing grayscale video clips off timeline"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 50.8,
+      "type": "loop_cycle_whoosh",
+      "trigger": "Winning cyan folder moving right with rotating repeat icon"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 51.7,
+      "type": "vertical_slit_wipe",
+      "trigger": "Vertical dark curtain wiping into Scene 13"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 52.2,
+      "type": "crisp_paper_unfold",
+      "trigger": "Folded white blueprint unfolding into architectural blue sheet"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 54.2,
+      "type": "paper_flyaway_whoosh",
+      "trigger": "Blueprint flying upward off screen"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 55.3,
+      "type": "ethereal_mind_pulse_chime",
+      "trigger": "Cyan sunburst rays condensing into glowing brain sphere"
+    },
+    {
+      "source_video": "V03_ninety_days_brand",
+      "time_sec": 56.9,
+      "type": "deep_cinematic_zoom_riser",
+      "trigger": "Exponential zoom-in filling screen with cyan brain sphere"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 0.4,
+      "type": "percussive_pulse",
+      "trigger": "Aparição staccato da palavra 'Speed'"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 0.8,
+      "type": "percussive_pulse",
+      "trigger": "Troca seca para 'Is'"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 1.4,
+      "type": "percussive_pulse",
+      "trigger": "Troca seca para 'Life.'"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 2.2,
+      "type": "kick_accent",
+      "trigger": "Consolidação do lockup 'Speed Is Life.'"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 3.0,
+      "type": "beat_drop_whoosh",
+      "trigger": "Split horizontal de 'Speed' e 'Life.' + abertura do Brand Guidelines Card"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 5.8,
+      "type": "riser_zoom_impact",
+      "trigger": "Zoom-in match-cut do Poster 3D glossy empurrando o texto lateral"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 6.6,
+      "type": "hard_kick_hit",
+      "trigger": "Corte explosivo para campanha humana 5G + abertura de notificação glassmorphism"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 7.4,
+      "type": "snare_cut_hit",
+      "trigger": "Corte seco para split-screen com light trails de velocidade"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 8.2,
+      "type": "kick_cut_ui_chime",
+      "trigger": "Corte para cascata de 3 iPhones e expansão da Dynamic Island"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 9.2,
+      "type": "beat_cut_hit",
+      "trigger": "Corte seco para mão humana segurando smartphone"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 10.0,
+      "type": "sub_bass_hit",
+      "trigger": "Corte seco para cartões SIM 3D sobre fundo preto"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 11.0,
+      "type": "beat_cut_ui_pop",
+      "trigger": "Corte seco para feed Instagram + explosão de corações no botão de like"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 12.0,
+      "type": "flash_sweep_transition",
+      "trigger": "Flash cut laranja-branco retornando ao canvas branco e carrossel"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 16.2,
+      "type": "outro_resolve",
+      "trigger": "Retração simétrica das palavras fechando novamente em 'Speed Is Life.'"
+    },
+    {
+      "source_video": "V04_arianet_speed",
+      "time_sec": 17.2,
+      "type": "music_fade_out",
+      "trigger": "Fade-out suave da trilha acompanhando escurecimento global da tela"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 0.0,
+      "type": "soft_sub_hit",
+      "trigger": "Opening reveal zoom-out on boulder and man"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 1.35,
+      "type": "editorial_whip_whoosh",
+      "trigger": "Continuous horizontal pan from Scene 1 poster to Scene 2 poster"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 2.98,
+      "type": "hard_bass_cut_impact",
+      "trigger": "Abrupt hard cut from light paper poster to black space void"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 4.38,
+      "type": "clean_shutter_hit",
+      "trigger": "High-contrast cut back to bright spotlight monolith scene"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 5.78,
+      "type": "short_transition_whoosh",
+      "trigger": "Cut into Breaking Bad dark-gray editorial poster"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 7.1,
+      "type": "fluid_pan_whoosh",
+      "trigger": "Continuous horizontal pan from Walter & Jesse to Nick & Judy"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 8.78,
+      "type": "electronic_shutter_impact",
+      "trigger": "Hard cut from light poster to black CCTV surveillance void"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 9.4,
+      "type": "mechanical_click_shutter",
+      "trigger": "Internal cut from CCTV tower to close-up diagonal CCTV cameras"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 10.58,
+      "type": "scifi_synth_whoosh",
+      "trigger": "Cut into futuristic cyborg profile scene"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 11.4,
+      "type": "micro_zoom_whoosh",
+      "trigger": "Dynamic lateral pan and zoom-in on cyborg visor profile"
+    },
+    {
+      "source_video": "V05_miracle_studios",
+      "time_sec": 13.0,
+      "type": "cinematic_boom_reverb",
+      "trigger": "Hard cut to 'miracle studios' end card with musical resolution"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 0.1,
+      "type": "whoosh_soft",
+      "trigger": "Entrada orbital do cérebro halftone e da faixa EVER WONDERED?"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 0.98,
+      "type": "pop_whoosh_impact",
+      "trigger": "Zoom-out explosivo do grid 2x2 de cards de marcas"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 1.65,
+      "type": "whoosh_clean",
+      "trigger": "Entrada em fade/scale do cérebro 3D rosa"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 3.15,
+      "type": "slip_impact_swoosh",
+      "trigger": "Smash cut para a cena roxa da personagem escorregando"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 4.3,
+      "type": "whoosh_fast",
+      "trigger": "Entrada dos dois globos oculares 3D e troca de fundo para branco"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 5.2,
+      "type": "mouse_click",
+      "trigger": "Cursor roxo clicando sobre a palavra 'Design'"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 6.15,
+      "type": "swish_sharp",
+      "trigger": "Snap-in das máscaras teatrais 3D e texto vertical -90°"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 6.8,
+      "type": "tv_switch_static_shutter",
+      "trigger": "Ligamento da TV retrô vermelha e cortes rápidos dos clipes internos"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 8.35,
+      "type": "whoosh_expand_riser",
+      "trigger": "Wipe circular roxo expandindo de dentro da tela da TV para full-screen"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 9.0,
+      "type": "ui_pop_ticks",
+      "trigger": "Aparição escalonada de 'Animated text Captures Eyes instantly'"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 10.95,
+      "type": "digital_whoosh_glow",
+      "trigger": "Entrada do card escuro com gráfico luminoso azul neon"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 14.95,
+      "type": "stone_rise_impact",
+      "trigger": "Subida da coluna grega coríntia sobre a faixa roxa"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 15.2,
+      "type": "crystal_chime_sparkle",
+      "trigger": "Aparição do diamante 3D facetado no topo da coluna"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 16.65,
+      "type": "chess_piece_thud",
+      "trigger": "Entrada diagonal e assentamento pesado do Rei de xadrez branco"
+    },
+    {
+      "source_video": "V06_motion_design_purple",
+      "time_sec": 18.0,
+      "type": "typewriter_keyboard_clatter",
+      "trigger": "Encerramento tipográfico 'Web Rank Studio / all right reserved'"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 0.45,
+      "type": "double_whoosh",
+      "trigger": "Two 3D ₹500 cash bundles swooping in from opposite corners with directional motion blur"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 2.25,
+      "type": "hard_cut_bass_hit",
+      "trigger": "High-contrast chromatic hard cut from vibrant orange to white dot-grid studio"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 2.45,
+      "type": "arrow_zip_impact",
+      "trigger": "3D blue arrow zipping horizontally past clipboard and striking target bullseye"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 3.25,
+      "type": "camera_flypast_whoosh",
+      "trigger": "Rapid 3D camera push-through accelerating past clipboard, target and spinning gear"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 3.75,
+      "type": "heavy_pop_thud",
+      "trigger": "Monumental 3D royal-blue numeral '0' popping into center with soft drop shadow"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 4.5,
+      "type": "portal_zoom_whoosh",
+      "trigger": "Exponential camera fly-through diving straight through the hollow center of '0'"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 5.75,
+      "type": "glass_glide_whoosh",
+      "trigger": "Giant 3D glass lightbulb gliding across frame over 'got a vision?'"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 7.5,
+      "type": "panel_wipe_whoosh",
+      "trigger": "Royal-blue panel wipe sweeping across lightbulb scene into 'We craft impact'"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 7.8,
+      "type": "bullseye_impact_hit",
+      "trigger": "Punchy low-end hit synced with 'impact' text and dart-pierced 3D target"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 8.4,
+      "type": "horizontal_whip_whoosh",
+      "trigger": "High-speed horizontal whip-pan from blue target scene to white social media smartphone scene"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 8.85,
+      "type": "bubble_pop_burst",
+      "trigger": "Playful glossy pop-swoosh accenting 3D social icons and glowing neon ribbons"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 10.05,
+      "type": "vertical_whip_whoosh",
+      "trigger": "High-speed vertical whip-pan shooting smartphone out top and pulling bald eagle up from bottom"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 10.4,
+      "type": "staccato_flash_hit",
+      "trigger": "Sharp percussive hit on 'Ads' flash with eagle clutching 3D Meta infinity symbol"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 13.0,
+      "type": "deep_bass_drop",
+      "trigger": "High-contrast hard cut from white 'brand presence' to royal-blue brain-in-open-cage climax"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 14.75,
+      "type": "clean_flash_cut_chime",
+      "trigger": "Abrupt hard cut to pure white end card as orange vertical logo cursor appears"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 15.75,
+      "type": "ui_card_pop_cascade",
+      "trigger": "Staggered expansion and pop-in of blue hero card, charcoal CTA button and orange contact pills"
+    },
+    {
+      "source_video": "V07_brands_tailer",
+      "time_sec": 17.0,
+      "type": "logo_pop_typewriter",
+      "trigger": "BrandsTailer 'B' emblem pop-in and typewriter cursor revealing 'DIGITAL MARKETING COMPANY'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 0.98,
+      "type": "ui_mouse_click_ripple",
+      "trigger": "Cursor clica na palavra 'Starts', ativando a pílula branca e a onda de choque luminosa"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 2.0,
+      "type": "whoosh_impact_pop",
+      "trigger": "Corte para fundo branco puro com zoom-out elástico de 'Blank Space'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 3.0,
+      "type": "card_drop_swish",
+      "trigger": "Fundo branco vira cartão arredondado e despenca para a cena da lixeira"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 3.65,
+      "type": "ui_pill_pop",
+      "trigger": "Abertura da tampa da lixeira e entrada da pílula 'Unclear Message'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 4.95,
+      "type": "ui_pill_stack_pop",
+      "trigger": "Entrada e empilhamento da pílula 'Inconsistent visuals'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 6.25,
+      "type": "ui_pill_stack_pop",
+      "trigger": "Entrada e empilhamento da pílula 'Low engagement'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 7.65,
+      "type": "curtain_pull_swish",
+      "trigger": "Cursor puxa a cortina branca ondulada do topo varrendo a lixeira"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 8.3,
+      "type": "ui_marquee_drag_click",
+      "trigger": "Cursor arrasta a caixa de seleção vermelha tracejada 'Clarity'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 10.35,
+      "type": "soft_badge_pop",
+      "trigger": "Aparição do badge 'Identity' no quadrante superior direito"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 11.95,
+      "type": "soft_badge_pop",
+      "trigger": "Aparição do badge 'Movement' no quadrante superior esquerdo"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 13.0,
+      "type": "soft_badge_pop",
+      "trigger": "Aparição do badge 'Story' no quadrante inferior esquerdo"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 14.1,
+      "type": "soft_badge_pop",
+      "trigger": "Aparição do badge 'Recognition' no quadrante inferior direito"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 18.85,
+      "type": "music_drop_funk_groove",
+      "trigger": "Abertura plena do groove funk-pop iniciando o portfólio com o logo NMC"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 22.25,
+      "type": "slide_wipe_whoosh",
+      "trigger": "Slide-up wipe da OTHM para a AES"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 23.3,
+      "type": "slide_wipe_whoosh",
+      "trigger": "Slide-up wipe da AES para a Continental"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 25.3,
+      "type": "wave_enter_whoosh",
+      "trigger": "Entrada da faixa ondulada branca e esfera rolante de métricas"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 28.33,
+      "type": "camera_zoom_swoosh",
+      "trigger": "Zoom-in lateral sobre 'CTR upto 3.3x' e a faixa de métricas"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 32.0,
+      "type": "liquid_wipe_swish",
+      "trigger": "Wipe orgânico branco varrendo a cena de métricas da direita para esquerda"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 37.3,
+      "type": "whip_pan_whoosh",
+      "trigger": "Passagem rápida em close de 'WORLD WIDE' com globo giratório"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 41.33,
+      "type": "horizontal_whip_blur_whoosh",
+      "trigger": "Whip-slide com motion blur trocando 'Grow in 2026' por 'Make Your Brand'"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 42.95,
+      "type": "kinetic_punch_impact",
+      "trigger": "Explosão elástica das letras 'MO / VE' com extrusão coral"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 45.2,
+      "type": "ui_drag_drop_click",
+      "trigger": "Cursor arrasta e solta o logotipo 'CYNO SURE Designs' no centro"
+    },
+    {
+      "source_video": "V08_cynosure_designs",
+      "time_sec": 45.65,
+      "type": "cinematic_sub_bass_boom",
+      "trigger": "Impacto grave cinematográfico com cauda reverberante selando o logotipo final"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 0.1,
+      "type": "whoosh + paper flutter",
+      "trigger": "Entrada da tipografia cinética e nota de 1 dólar girando"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 1.3,
+      "type": "digital counter ticker",
+      "trigger": "Rolagem rápida de $151 até $1,000 e desenho da linha de queda"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 3.0,
+      "type": "soft swipe whoosh",
+      "trigger": "Abertura em leque dos 3 cards de anúncio atrás do iPhone"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 4.95,
+      "type": "sharp transition whoosh",
+      "trigger": "Corte polar Preto para Branco Off-White (diff 180.38)"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 7.45,
+      "type": "camera shutter + light sweep",
+      "trigger": "Entrada da Polaroid inclinada e reflexo diagonal branco"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 10.45,
+      "type": "mouse / screen tap click",
+      "trigger": "Cursor de mão clicando no botão Learn More do anúncio"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 12.8,
+      "type": "ui pop / draw tick",
+      "trigger": "Traçado da seta pontilhada curva branca apontando para a bio"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 14.1,
+      "type": "ui pop / draw tick",
+      "trigger": "Traçado da segunda seta pontilhada branca apontando para o grid"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 15.85,
+      "type": "zoom punch whoosh",
+      "trigger": "Punch-in rápido no post antigo de June 7, 2021"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 17.0,
+      "type": "bright cut whoosh + clock tick",
+      "trigger": "Corte para grid claro com estátua 3D vermelha de Davi e 4s"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 19.45,
+      "type": "wind cash flutter + bass hit",
+      "trigger": "Notas voando e golpe 'Your money? Gone.'"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 22.0,
+      "type": "double pop impact",
+      "trigger": "Entrada elástica de 8 e \\10 sobre lente de vidro fosco"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 24.2,
+      "type": "paper rip / slide",
+      "trigger": "Entrada lateral da colagem de papel rasgado vermelha"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 25.95,
+      "type": "error buzzer / dry bass thud",
+      "trigger": "Corte seco para preto puro com emoji 'pare' e WRONG"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 27.3,
+      "type": "triple ui pop",
+      "trigger": "Pop-in sequencial dos 3 ícones vermelhos (Click, Like, Eye)"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 29.8,
+      "type": "chime / confirmation pop",
+      "trigger": "Destaque da caixa 'the sale.' com selo estrela vermelha"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 32.4,
+      "type": "mouse click",
+      "trigger": "Cursor branco clicando no wireframe de criação de anúncio"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 34.2,
+      "type": "sub-bass drop + iris whoosh",
+      "trigger": "Fechamento elíptico da íris preta para blackout total"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 34.85,
+      "type": "metallic chime ping",
+      "trigger": "Entrada do numeral prateado #1"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 39.0,
+      "type": "metallic chime ping",
+      "trigger": "Entrada do numeral prateado #2"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 41.0,
+      "type": "dashed line tick",
+      "trigger": "Traçado da seta pontilhada curva vermelha até os highlights"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 43.5,
+      "type": "metallic chime ping",
+      "trigger": "Entrada do numeral prateado #3"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 46.0,
+      "type": "triple rhythmic pop",
+      "trigger": "Cascata vertical show proof -> Results -> Testimonials"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 48.5,
+      "type": "metallic chime ping",
+      "trigger": "Entrada do numeral prateado #4 e subida da estátua vermelha"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 50.8,
+      "type": "tap click",
+      "trigger": "Mão clicando no ícone verde do WhatsApp"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 52.0,
+      "type": "tap click",
+      "trigger": "Mão clicando no ícone BOOKING"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 54.0,
+      "type": "radial wipe whoosh",
+      "trigger": "Wipe circular vermelho-escuro transicionando para #5"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 54.5,
+      "type": "metallic chime ping",
+      "trigger": "Entrada do numeral prateado #5"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 57.2,
+      "type": "triple branch pop",
+      "trigger": "Brotamento das 3 setas pontilhadas vermelhas (same colors/fonts/vibe)"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 60.5,
+      "type": "bright flash whoosh",
+      "trigger": "Corte polar Preto para Branco Luminoso com vitrine 3D"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 64.0,
+      "type": "emoji bounce pop",
+      "trigger": "Pop-in do emoji vermelho raivoso ao lado de 'Would you'"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 66.0,
+      "type": "upward card whoosh",
+      "trigger": "Expansão vertical do bloco vermelho puro com escultura branca"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 69.5,
+      "type": "notification chime",
+      "trigger": "Destaque da palavra-chave 'PROFILE' na onda rosa"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 73.5,
+      "type": "logo impact + ripple ping",
+      "trigger": "Trava do logo Social Heaven com onda circular rosa"
+    },
+    {
+      "source_video": "V09_social_heaven",
+      "time_sec": 76.2,
+      "type": "closing iris whoosh + music fade",
+      "trigger": "Fechamento final da vinheta elíptica preta"
+    }
+  ]
+}

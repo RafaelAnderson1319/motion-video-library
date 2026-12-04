@@ -1,0 +1,862 @@
+{
+  "video_id": "V02_visual_vocabulary",
+  "title": "Visual Vocabulary — Design Doesn't Decorate Brands, It Sets Expectations (Web Rank Studio)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_sec": 23.63
+  },
+  "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão.",
+  "color_palette": {
+    "backgrounds": [
+      "#F6F6F6",
+      "#EFEFEF",
+      "#EEEEEE",
+      "#EBEBEB",
+      "#E9E9E9",
+      "#E3E3E3",
+      "#DFDFDF",
+      "#DCDCDC",
+      "#DBDBDB"
+    ],
+    "primary": [
+      "#191919",
+      "#272626",
+      "#313131",
+      "#505050",
+      "#686868"
+    ],
+    "accents": [
+      "#328FE5",
+      "#F20909",
+      "#B12541",
+      "#D9A297",
+      "#F5D0C7",
+      "#BC635B",
+      "#1B2B3C",
+      "#456593",
+      "#7689A9",
+      "#D4D927"
+    ],
+    "text": [
+      "#191919",
+      "#686868",
+      "#328FE5",
+      "#FFFFFF",
+      "#DFDFDF"
+    ],
+    "effects": [
+      "#989898",
+      "#A8A8A8",
+      "#CACACA",
+      "#D7D7D7"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Voz masculina calma, registro médio-grave, tom editorial didático e autoritativo, com pausas rítmicas precisas acompanhando os beats visuais.",
+    "music_genre": "Ambient editorial minimalista / lo-fi corporativo discreto em baixo volume",
+    "bpm_estimate": 94,
+    "full_transcript": [
+      {
+        "t_start": 0.0,
+        "t_end": 1.5,
+        "text": "Let's suppose you're not feeling well",
+        "delivery": "Calma, convidativa e cadenciada, abrindo o cenário hipotético."
+      },
+      {
+        "t_start": 1.5,
+        "t_end": 2.65,
+        "text": "and need a doctor.",
+        "delivery": "Leve ênfase tonal na palavra 'doctor'."
+      },
+      {
+        "t_start": 2.65,
+        "t_end": 3.85,
+        "text": "You see two clinics.",
+        "delivery": "Objetiva e neutra, preparando a comparação."
+      },
+      {
+        "t_start": 3.85,
+        "t_end": 5.95,
+        "text": "One is bright red with playful fonts.",
+        "delivery": "Descritiva com leve contraste irônico em 'playful fonts'."
+      },
+      {
+        "t_start": 5.95,
+        "t_end": 8.65,
+        "text": "The other is clean white with calm blue text.",
+        "delivery": "Tom sereno, estável e confiante em 'calm blue text'."
+      },
+      {
+        "t_start": 8.65,
+        "t_end": 10.15,
+        "text": "You trust one instantly—",
+        "delivery": "Assertiva com pausa dramática no travessão."
+      },
+      {
+        "t_start": 10.15,
+        "t_end": 11.55,
+        "text": "without a word spoken.",
+        "delivery": "Seca, limpa e conclusiva."
+      },
+      {
+        "t_start": 11.55,
+        "t_end": 14.35,
+        "text": "Because your brain reads visuals before logic kicks in.",
+        "delivery": "Explicativa e fluida com destaque em 'brain' e 'visuals'."
+      },
+      {
+        "t_start": 14.35,
+        "t_end": 15.95,
+        "text": "That's visual vocabulary.",
+        "delivery": "Revelação conceitual pausada definindo a tese central."
+      },
+      {
+        "t_start": 15.95,
+        "t_end": 17.65,
+        "text": "Design doesn't decorate brands.",
+        "delivery": "Afirmativa com contraste enfático em 'doesn't decorate'."
+      },
+      {
+        "t_start": 17.65,
+        "t_end": 20.85,
+        "text": "It sets expectations before a single word is spoken.",
+        "delivery": "Tom sofisticado e elevado acompanhando a cena de luxo do Rolls-Royce."
+      },
+      {
+        "t_start": 20.85,
+        "t_end": 23.25,
+        "text": "For more branding tips, follow Web Rank Studio.",
+        "delivery": "CTA final limpo, claro e acolhedor."
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.0,
+        "type": "soft_whoosh",
+        "trigger": "Entrada inicial das estrelas 3D metálicas e blur-in de 'Let's suppose'"
+      },
+      {
+        "time_sec": 1.5,
+        "type": "soft_swoosh",
+        "trigger": "Transição de dissolve para a cena do médico"
+      },
+      {
+        "time_sec": 2.15,
+        "type": "subtle_thud",
+        "trigger": "Assentamento visual do ícone minimalista de médico"
+      },
+      {
+        "time_sec": 2.85,
+        "type": "soft_pop",
+        "trigger": "Aparição do primeiro ícone de clínica"
+      },
+      {
+        "time_sec": 3.05,
+        "type": "soft_pop",
+        "trigger": "Separação e entrada do segundo ícone de clínica"
+      },
+      {
+        "time_sec": 4.25,
+        "type": "air_swoosh",
+        "trigger": "Entrada do Card fotográfico do Hospital 1 (vermelho)"
+      },
+      {
+        "time_sec": 4.8,
+        "type": "light_pop",
+        "trigger": "Blur-in da tipografia manuscrita 'Playful Fonts'"
+      },
+      {
+        "time_sec": 6.5,
+        "type": "slide_whoosh",
+        "trigger": "Slide ascendente do Card fotográfico do Hospital 2 (Lréte Hospital)"
+      },
+      {
+        "time_sec": 7.05,
+        "type": "soft_chime",
+        "trigger": "Entrada da tipografia azul 'Calm Blue text'"
+      },
+      {
+        "time_sec": 9.2,
+        "type": "stamp_pop",
+        "trigger": "Pop-in elástico com overshoot do selo vermelho 'TRUSTED'"
+      },
+      {
+        "time_sec": 10.25,
+        "type": "crisp_cut_whoosh",
+        "trigger": "Corte seco para 'Without a word' e retorno das estrelas 3D"
+      },
+      {
+        "time_sec": 11.65,
+        "type": "organic_swell",
+        "trigger": "Aparição suave do cérebro 3D anatômico realista"
+      },
+      {
+        "time_sec": 14.55,
+        "type": "conceptual_chime",
+        "trigger": "Revelação da tese 'that's Visual Vocabulary.'"
+      },
+      {
+        "time_sec": 16.0,
+        "type": "swipe_whoosh",
+        "trigger": "Troca de cena para 'Design doesn't decorate Brands'"
+      },
+      {
+        "time_sec": 16.75,
+        "type": "pen_stroke",
+        "trigger": "Animação draw-on da seta curva desenhada à mão apontando para 'Brands'"
+      },
+      {
+        "time_sec": 17.75,
+        "type": "cinematic_slide_whoosh",
+        "trigger": "Slide lateral rápido do card de vídeo Rolls-Royce Spirit of Ecstasy"
+      },
+      {
+        "time_sec": 19.0,
+        "type": "typewriter_ticks",
+        "trigger": "Digitação progressiva de 'Without single word Spoken.' (19.00s-20.50s)"
+      },
+      {
+        "time_sec": 20.85,
+        "type": "crisp_transition_whoosh",
+        "trigger": "Transição para o endcard amarelo-limão Web Rank Studio"
+      },
+      {
+        "time_sec": 21.25,
+        "type": "pen_stroke",
+        "trigger": "Animação draw-on da seta curva apontando para 'Web Rank Studio'"
+      },
+      {
+        "time_sec": 21.75,
+        "type": "closing_chime",
+        "trigger": "Entrada final da assinatura 'Web Rank Studio'"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V02-01",
+      "name": "Estúdio Editorial High-Key com Estrelas 3D Metálicas",
+      "description": "Plano de fundo off-white/cinza claro minimalista com vinheta radial suave e moldura diagonal de estrelas 3D metálicas facetadas escuras nos cantos (duplas nas cenas 1 e 6; simples no topo direito na cena 8). Inclui marca d'água sutil '@alee.gfx_' na cena 1.",
+      "lighting": "Iluminação difusa de estúdio (hotspot central #F6F6F6 irradiando para #DCDCDC nas bordas), sombras suaves projetadas pelas estrelas 3D.",
+      "depth_layers": [
+        "Z0: Fundo radial off-white com vinheta suave",
+        "Z1: Marca d'água geométrica zig-zag (presente nas cenas 6 e 8)",
+        "Z2: Tipografia editorial principal",
+        "Z3: Estrelas 3D metálicas nos cantos com rack focus e drop shadow"
+      ],
+      "colors_hex": [
+        "#F6F6F6",
+        "#EBEBEB",
+        "#DFDFDF",
+        "#DCDCDC",
+        "#313131",
+        "#505050"
+      ]
+    },
+    {
+      "id": "ENV-V02-02",
+      "name": "Estúdio Editorial Assimétrico (Estrela Inferior Direita)",
+      "description": "Palco estúdio off-white com iluminação difusa e apenas uma estrela 3D metálica ancorada no canto inferior direito, combinada com texto eco/fantasma 'Doctor' (cena 2) ou marca d'água zig-zag (cenas 5 e 9).",
+      "lighting": "Luz difusa uniforme high-key com drop shadows direcionadas para baixo-esquerda nos objetos centrais.",
+      "depth_layers": [
+        "Z0: Fundo radial off-white",
+        "Z1: Texto eco fantasma 'Doctor' ou marca d'água zig-zag",
+        "Z2: Objeto principal / card / seta desenhada",
+        "Z3: Tipografia editorial e estrela 3D no canto inferior direito"
+      ],
+      "colors_hex": [
+        "#F1F1F1",
+        "#E6E6E6",
+        "#DEDEDE",
+        "#313131",
+        "#191919"
+      ]
+    },
+    {
+      "id": "ENV-V02-03",
+      "name": "Estúdio Limpo com Marca d'Água Zig-Zag",
+      "description": "Palco aberto sem estrelas nos cantos, exibindo ao fundo uma grande linha geométrica em zig-zag em baixíssimo contraste sobre o gradiente off-white, maximizando área útil para comparações verticais e o cérebro 3D central.",
+      "lighting": "Iluminação neutra de estúdio com brilho médio ~212-230, realçando as cores semânticas dos cards e do cérebro anatômico.",
+      "depth_layers": [
+        "Z0: Gradiente radial off-white",
+        "Z1: Marca d'água geométrica zig-zag",
+        "Z2: Cards fotográficos / ícones / cérebro 3D com drop shadow",
+        "Z3: Tipografia comparativa e legendas"
+      ],
+      "colors_hex": [
+        "#F3F3F3",
+        "#ECECEC",
+        "#E2E2E2",
+        "#DFDFDF",
+        "#D8D8D8"
+      ]
+    },
+    {
+      "id": "ENV-V02-04",
+      "name": "Estúdio Editorial + Janela de Vídeo Cinematográfica Azul-Aço",
+      "description": "Fundo estúdio off-white com zig-zag fortemente contrastado por um grande card vertical arredondado contendo filmagem cinematográfica escura e fria de um Rolls-Royce, reduzindo a luminosidade média global do quadro para ~145-151.",
+      "lighting": "Contraste híbrido: luz difusa clara externa ao card + iluminação especular fria metálica sobre cromo dentro do vídeo embutido.",
+      "depth_layers": [
+        "Z0: Fundo radial off-white com zig-zag",
+        "Z1: Drop shadow densa do card de vídeo",
+        "Z2: Card vertical arredondado com vídeo Spirit of Ecstasy",
+        "Z3: Tipografia editorial e legenda typewriter no topo"
+      ],
+      "colors_hex": [
+        "#E3E3E3",
+        "#DBDBDB",
+        "#1B2B3C",
+        "#456593",
+        "#7689A9"
+      ]
+    },
+    {
+      "id": "ENV-V02-05",
+      "name": "Endcard Limpo de Identidade Visual (Amarelo-Limão)",
+      "description": "Fundo estúdio off-white puro sem zig-zag e sem estrelas metálicas, emoldurado no canto inferior direito por blobs orgânicos (metaballs) em amarelo-limão vibrante e assinatura '@alee.gfx_' discreta no canto inferior esquerdo.",
+      "lighting": "Iluminação high-key limpa (#F6F6F6 no centro), sem sombras pesadas, valorizando o flat design moderno da marca.",
+      "depth_layers": [
+        "Z0: Fundo radial off-white limpo",
+        "Z1: Blobs orgânicos amarelo-limão no canto inferior direito",
+        "Z2: Logo W, tipografia CTA e seta desenhada à mão",
+        "Z3: Assinatura 'Web Rank Studio'"
+      ],
+      "colors_hex": [
+        "#F6F6F6",
+        "#EBEBEB",
+        "#DFDFDA",
+        "#D4D927",
+        "#191919"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V02-01",
+      "name": "Estrelas 3D Metálicas Facetadas de Canto",
+      "category": "3d_object",
+      "appearance": "Estrelas geométricas pontiagudas em 3D com acabamento metálico grafite escuro (#272626 a #505050), facetas chanfradas que refletem luz suave e drop shadow difusa projetada sobre o fundo claro.",
+      "motion": "Rotação axial lenta e contínua acompanhada de rack focus (blur-in na entrada e blur-out na saída) nos cantos do quadro.",
+      "scenes": [1, 2, 5, 6, 8, 9]
+    },
+    {
+      "id": "OBJ-V02-02",
+      "name": "Ícone Minimalista de Médico com Estetoscópio",
+      "category": "icon",
+      "appearance": "Pictograma vetorial estilizado em preto carvão (#191919): cabeça circular acima de ombros arredondados com estetoscópio desenhado em linhas finas vazadas claras e sombra projetada suave.",
+      "motion": "Entrada em blur-in + fade-in com leve scale-in; permanece estático no clímax e sai em blur-out.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V02-03",
+      "name": "Marca d'Água Geométrica Zig-Zag",
+      "category": "graphic_shape",
+      "appearance": "Grande linha poligonal espessa em padrão zig-zag/M-W ocupando toda a altura do quadro em cinza ultra-claro (#DFDFDF / #E2E2E2) com baixíssimo contraste sobre o fundo.",
+      "motion": "Estática na maioria das cenas, com breve deslocamento/intensificação de contraste na transição entre as cenas 8 e 9 (t=16.00s).",
+      "scenes": [3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": "OBJ-V02-04",
+      "name": "Par de Ícones de Clínica (Squircle Hospital)",
+      "category": "icon",
+      "appearance": "Dois quadrados de cantos arredondados cinza-carvão (#2E2E2E) com drop shadow macia, contendo ilustração vetorial branca (#FFFFFF) de prédio hospitalar com cruz médica circular no topo.",
+      "motion": "Primeiro ícone surge centralizado e desliza para cima enquanto o segundo aparece em stagger abaixo dele; ambos saem juntos em blur-out.",
+      "scenes": [3]
+    },
+    {
+      "id": "OBJ-V02-05",
+      "name": "Card Fotográfico — Hospital Vermelho ('HOSPITAL EMERGENCY')",
+      "category": "ui_mockup",
+      "appearance": "Card quadrado arredondado com drop shadow suave contendo fotografia da fachada de um hospital moderno com faixas vermelhas carmim (#B12541), cruz vermelha no topo e letreiro vermelho 'HOSPITAL / EMERGENCY'.",
+      "motion": "Entrada em fade-in/scale-in suave na metade superior da tela; permanece fixo para comparação até o blur-out conjunto em t=8.50s.",
+      "scenes": [4]
+    },
+    {
+      "id": "OBJ-V02-06",
+      "name": "Card Fotográfico — Hospital Branco ('Lréte Hospital')",
+      "category": "ui_mockup",
+      "appearance": "Card quadrado arredondado com drop shadow suave exibindo foto em ângulo contrapicado de fachada branca minimalista limpa com texto azul sóbrio 'Lréte Hospital / HOSPITAL'.",
+      "motion": "Na Cena 4 entra com slide vertical ascendente + fade-in na metade inferior; na Cena 5 retorna ampliado (~1.35x) no centro como foco principal.",
+      "scenes": [4, 5]
+    },
+    {
+      "id": "OBJ-V02-07",
+      "name": "Selo Vermelho Escalopado 'TRUSTED'",
+      "category": "graphic_shape",
+      "appearance": "Badge circular de bordas onduladas em vermelho saturado (#F20909), aro interno fino branco, três estrelas brancas em arco e texto caixa alta bold 'TRUSTED' em branco (#FFFFFF).",
+      "motion": "Pop-in dinâmico com overshoot elástico (~112% -> 100%) no canto inferior direito do card do hospital (t=9.20s), fixando-se com efeito de carimbo.",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V02-08",
+      "name": "Cérebro Humano 3D Anatômico Realista",
+      "category": "3d_object",
+      "appearance": "Renderização fotorrealista de cérebro humano em vista frontal 3/4, hemisférios rosados texturizados (#D9A297 base, #F5D0C7 brilho úmido, #BC635B sombras nos sulcos), cerebelo estriado inferior e drop shadow difusa.",
+      "motion": "Fade-in suave seguido de zoom-in contínuo lentíssimo (~92% a ~106%) durante toda a Cena 7, sobrepondo-se levemente ao topo de 'read visual', saindo em blur-out.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V02-09",
+      "name": "Seta Curva Desenhada à Mão (Hand-Drawn Curly Arrow)",
+      "category": "graphic_shape",
+      "appearance": "Traço fino orgânico estilo caneta nanquim (#191919) formando um laço/espiral curto seguido de curva descendente com ponta de seta em V.",
+      "motion": "Animação draw-on progressiva (trim paths) do início até a ponta da seta nas Cenas 9 (16.75s-17.00s) e 11 (21.25s-21.50s); na saída final é o último elemento a desaparecer (23.50s).",
+      "scenes": [9, 11]
+    },
+    {
+      "id": "OBJ-V02-10",
+      "name": "Card de Vídeo — Rolls-Royce Spirit of Ecstasy",
+      "category": "video_clip",
+      "appearance": "Card vertical de cantos arredondados com drop shadow densa embutindo filmagem cinematográfica close-up da escultura cromada Spirit of Ecstasy no capô azul-prateado de um Rolls-Royce (tons #1B2B3C, #456593, #7689A9).",
+      "motion": "Slide horizontal rápido da direita para o centro (17.75s-18.00s, strong ease-out); internamente a câmera executa movimento orbital lento com leve zoom-in sobre a estatueta; sai deslizando em 20.75s-21.00s.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V02-11",
+      "name": "Logotipo Geométrico 'W' — Web Rank Studio",
+      "category": "logo",
+      "appearance": "Símbolo minimalista em formato de 'W' composto por pontos/nós arredondados conectados em amarelo-limão vibrante (#D4D927), posicionado acima do CTA final.",
+      "motion": "Surge na transição de 20.75s-21.00s, permanece estático durante o CTA e executa blur-out + fade-out a partir de 23.00s.",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V02-12",
+      "name": "Blobs Orgânicos Amarelo-Limão (Metaballs)",
+      "category": "graphic_shape",
+      "appearance": "Composição flat em amarelo-limão vibrante (#D4D927) no canto inferior direito formada por um círculo perfeito ao lado de uma forma orgânica fluida tipo gota/metaball cortada pela borda.",
+      "motion": "Entram na transição energética em 20.75s-21.00s, permanecem estáticos como moldura de marca e desvanecem em fade-out suave a partir de 23.00s.",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V02-13",
+      "name": "Marca d'Água de Crédito '@alee.gfx_'",
+      "category": "logo",
+      "appearance": "Assinatura tipográfica minúscula em cinza claro translúcido (#A8A8A8) exibida no canto inferior direito na abertura (Cena 1) e no canto inferior esquerdo no encerramento (Cena 11).",
+      "motion": "Estática, acompanhando o fade-in e fade-out das cenas extremas.",
+      "scenes": [1, 11]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V02-01",
+      "role": "Conectivo / Subtítulo Editorial",
+      "font_style": "Serif clássica itálica regular (alto contraste de hastes, estilo Playfair Display / Bodoni / Cormorant Italic), corpo pequeno-médio.",
+      "color_hex": "#191919",
+      "animation_in": "Blur-in + Fade-in suave (0.25s-0.35s)",
+      "animation_out": "Blur-out + Fade-out suave (0.25s-0.35s)",
+      "layering": "Primeiro plano (Z3), alinhada à esquerda ou centralizada acima da palavra-chave."
+    },
+    {
+      "id": "TYP-V02-02",
+      "role": "Palavra-Chave de Destaque Primário",
+      "font_style": "Serif editorial Bold Italic grande (estilo Playfair Display Bold Italic / Didot Bold Italic).",
+      "color_hex": "#191919",
+      "animation_in": "Blur-in + Fade-in com leve atraso (stagger) após o conectivo",
+      "animation_out": "Blur-out + Fade-out ou corte seco (Cena 5)",
+      "layering": "Primeiro plano (Z3), âncora visual da frase ('you're', 'Doctor', 'Clinics', 'Spoken', 'Brian', 'Visual', 'Design', 'Web Rank Studio')."
+    },
+    {
+      "id": "TYP-V02-03",
+      "role": "Palavra-Chave de Destaque Secundário (Cinza Editorial)",
+      "font_style": "Serif editorial Bold Italic grande, mesmo desenho de TYP-V02-02 em tom cinza grafite para criar hierarquia tonal.",
+      "color_hex": "#686868",
+      "animation_in": "Blur-in + Fade-in suave",
+      "animation_out": "Blur-out + Fade-out suave",
+      "layering": "Primeiro plano (Z3) em 'Vocabulary.', 'Brands' e 'Expectations'; plano intermediário (Z2, parcialmente atrás do cerebelo) em 'read visual'."
+    },
+    {
+      "id": "TYP-V02-04",
+      "role": "Texto Eco / Fantasma de Background",
+      "font_style": "Serif Bold Italic extra-grande repetida em duas fileiras horizontais ('Doctor Doctor').",
+      "color_hex": "#DFDFDF",
+      "animation_in": "Fade-in suave sincronizado com a Cena 2",
+      "animation_out": "Fade-out suave",
+      "layering": "Plano de fundo intermediário (Z1), atrás do ícone médico."
+    },
+    {
+      "id": "TYP-V02-05",
+      "role": "Demonstração Metalinguística — 'Playful Fonts'",
+      "font_style": "Fonte manuscrita / cartoon casual irregular (traço espontâneo, bordas orgânicas, tom lúdico/informal).",
+      "color_hex": "#191919",
+      "animation_in": "Blur-in + Fade-in (4.75s-5.25s)",
+      "animation_out": "Blur-out + Fade-out (8.50s-8.85s)",
+      "layering": "Primeiro plano (Z3), centralizada logo acima do Card do Hospital Vermelho."
+    },
+    {
+      "id": "TYP-V02-06",
+      "role": "Demonstração Metalinguística — 'Calm Blue text'",
+      "font_style": "Sans-serif geométrica Bold Italic limpa e moderna (estilo Montserrat / Poppins Bold Italic).",
+      "color_hex": "#328FE5",
+      "animation_in": "Blur-in + Fade-in (7.00s-7.50s)",
+      "animation_out": "Blur-out + Fade-out (8.50s-8.85s)",
+      "layering": "Primeiro plano (Z3), centralizada logo acima do Card do Lréte Hospital."
+    },
+    {
+      "id": "TYP-V02-07",
+      "role": "Legenda Typewriter de Apoio",
+      "font_style": "Serif itálica corpo pequeno ('Without single word Spoken.').",
+      "color_hex": "#191919",
+      "animation_in": "Typewriter progressivo caractere por caractere (19.00s-20.50s)",
+      "animation_out": "Corte/slide rápido na transição do endcard (20.75s)",
+      "layering": "Primeiro plano (Z3), posicionada logo acima da borda superior do card do Rolls-Royce."
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V02-01",
+      "subject": "Bloco tipográfico e estrelas 3D (Cena 1)",
+      "expression_state": "Foco suave emergindo da névoa visual",
+      "expression_motion": "Rack focus (Gaussian blur-in -> nitidez -> blur-out) combinado à rotação lenta das estrelas",
+      "emotional_meaning": "Emula sutilmente a vulnerabilidade e leve desorientação de 'not feeling well' dentro de uma moldura elegante.",
+      "time_range": "0.00s - 1.50s"
+    },
+    {
+      "id": "EXP-V02-02",
+      "subject": "Ícone minimalista do médico + eco 'Doctor'",
+      "expression_state": "Autoridade clínica neutra e silenciosa",
+      "expression_motion": "Entrada firme com sombra projetada + reverberação estática da palavra 'Doctor' ao fundo",
+      "emotional_meaning": "O estetoscópio aciona instantaneamente o arquétipo de cuidado e necessidade médica sem precisar de rosto humano.",
+      "time_range": "1.50s - 2.65s"
+    },
+    {
+      "id": "EXP-V02-03",
+      "subject": "Par de ícones idênticos de clínica",
+      "expression_state": "Equivalência neutra / simetria fria",
+      "expression_motion": "Duplicação vertical escalonada de dois símbolos rigorosamente iguais",
+      "emotional_meaning": "Estabelece que, antes do design, ambas as opções têm valor percebido idêntico.",
+      "time_range": "2.65s - 3.90s"
+    },
+    {
+      "id": "EXP-V02-04",
+      "subject": "Tipografia 'Playful Fonts' + Hospital Vermelho",
+      "expression_state": "Informalidade dissonante e ruído visual",
+      "expression_motion": "Blur-in de fonte manuscrita irregular sobre fachada saturada de vermelho carmim",
+      "emotional_meaning": "Gera desconforto subconsciente e baixa percepção de rigor profissional em contexto de saúde.",
+      "time_range": "3.90s - 8.85s"
+    },
+    {
+      "id": "EXP-V02-05",
+      "subject": "Tipografia 'Calm Blue text' + Lréte Hospital",
+      "expression_state": "Serenidade clínica, higiene e credibilidade",
+      "expression_motion": "Slide vertical ascendente do prédio branco em contrapicado + blur-in da sans-serif azul #328FE5",
+      "emotional_meaning": "Reduz tensão cognitiva e comunica competência, calma e confiança imediata.",
+      "time_range": "6.00s - 8.85s"
+    },
+    {
+      "id": "EXP-V02-06",
+      "subject": "Selo vermelho 'TRUSTED'",
+      "expression_state": "Validação instantânea e decisiva",
+      "expression_motion": "Pop-in elástico com overshoot (~112% -> 100%) agindo como um carimbo",
+      "emotional_meaning": "Traduz cineticamente a velocidade inconsciente da palavra 'Instantly'.",
+      "time_range": "9.20s - 10.25s"
+    },
+    {
+      "id": "EXP-V02-07",
+      "subject": "Palavra 'Spoken' em saída escalonada",
+      "expression_state": "Silêncio solene e ausência verbal",
+      "expression_motion": "Resto da tela desfoca primeiro deixando 'Spoken' ecoando sozinho por ~0.25s antes de sumir",
+      "emotional_meaning": "Dramatiza que a decisão foi tomada sem nenhuma palavra falada.",
+      "time_range": "10.25s - 11.65s"
+    },
+    {
+      "id": "EXP-V02-08",
+      "subject": "Cérebro humano 3D anatômico",
+      "expression_state": "Presença orgânica ativa e processamento instintivo",
+      "expression_motion": "Zoom-in contínuo lentíssimo (pulsação/aproximação sutil) sobrepondo parcialmente 'read visual'",
+      "emotional_meaning": "Representa fisicamente o sistema visual do cérebro agindo antes do pensamento lógico.",
+      "time_range": "11.65s - 14.55s"
+    },
+    {
+      "id": "EXP-V02-09",
+      "subject": "Seta curva desenhada à mão (Cenas 9 e 11)",
+      "expression_state": "Gesto humano explicativo / direcionamento de olhar",
+      "expression_motion": "Traçado progressivo (draw-on) em loop fluido apontando para 'Brands' (Cena 9) e 'Web Rank Studio' (Cena 11)",
+      "emotional_meaning": "Quebra a frieza editorial com um gesto de mentor/diretor de arte sublinhando a conclusão e o CTA.",
+      "time_range": "16.75s - 17.70s / 21.25s - 23.50s"
+    },
+    {
+      "id": "EXP-V02-10",
+      "subject": "Escultura Spirit of Ecstasy (Rolls-Royce)",
+      "expression_state": "Elegância aerodinâmica inclinada para frente com asas abertas",
+      "expression_motion": "Travelling orbital lento + zoom-in suave capturando reflexos líquidos sobre o cromo escuro",
+      "emotional_meaning": "Prova simbólica-corporal definitiva: transmite luxo extremo, prestígio e silêncio poderoso sem uma única palavra.",
+      "time_range": "17.75s - 20.85s"
+    },
+    {
+      "id": "EXP-V02-11",
+      "subject": "Blobs orgânicos amarelo-limão + logo 'W'",
+      "expression_state": "Energia criativa moderna e convite amigável",
+      "expression_motion": "Entrada limpa de alto contraste cromático (#D4D927) seguida de fade-out escalonado gentil",
+      "emotional_meaning": "Muda o clima de análise séria para identidade de estúdio memorável e abertura ao follow.",
+      "time_range": "20.85s - 23.63s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V02-01",
+      "name": "Rack Focus Tipográfico (Blur-In / Blur-Out)",
+      "category": "text",
+      "description": "Animação assinatura do vídeo: letras entram reduzindo Gaussian Blur de ~18px para 0px enquanto a opacidade sobe de 0% para 100%, repetindo o inverso na saída.",
+      "easing": "Cubic Ease-Out na entrada / Cubic Ease-In na saída",
+      "duration_sec": 0.35,
+      "time_range": "0.00s - 23.50s"
+    },
+    {
+      "id": "MOT-V02-02",
+      "name": "Rotação Orbital Lenta das Estrelas 3D",
+      "category": "object",
+      "description": "Rotação contínua em baixa velocidade angular (~12-18 deg/s) das estrelas 3D metálicas nos cantos, acompanhada de rack focus de entrada/saída.",
+      "easing": "Linear contínuo (rotação) + Ease-In-Out (foco)",
+      "duration_sec": 1.5,
+      "time_range": "0.00s - 17.70s"
+    },
+    {
+      "id": "MOT-V02-03",
+      "name": "Empilhamento Vertical Escalonado (Clinics Stagger)",
+      "category": "object",
+      "description": "Primeiro ícone de clínica sobe suavemente para abrir espaço enquanto o segundo surge abaixo com atraso de ~0.20s.",
+      "easing": "Quart Ease-Out",
+      "duration_sec": 0.45,
+      "time_range": "2.75s - 3.25s"
+    },
+    {
+      "id": "MOT-V02-04",
+      "name": "Slide Vertical Ascendente do Card Hospital 2",
+      "category": "object",
+      "description": "Card fotográfico do Lréte Hospital desliza de baixo para cima em ~40-60px acompanhado de fade-in até travar sob 'Calm Blue text'.",
+      "easing": "Cubic Ease-Out",
+      "duration_sec": 0.45,
+      "time_range": "6.45s - 6.90s"
+    },
+    {
+      "id": "MOT-V02-05",
+      "name": "Pop-In Elástico com Overshoot (Selo TRUSTED)",
+      "category": "object",
+      "description": "Selo vermelho escala rapidamente de 0% a ~112% e retorna para 100%, criando sensação tátil de carimbo.",
+      "easing": "Back Ease-Out (overshoot suave)",
+      "duration_sec": 0.3,
+      "time_range": "9.15s - 9.45s"
+    },
+    {
+      "id": "MOT-V02-06",
+      "name": "Corte Seco de Impacto (Cena 5 -> Cena 6)",
+      "category": "transition",
+      "description": "Corte direto (diff=41.03 na telemetria em f=308) encerrando o em-dash de 'Instantly —' e abrindo 'Without a word' com retorno das estrelas duplas.",
+      "easing": "Step (hard cut)",
+      "duration_sec": 0.03,
+      "time_range": "10.25s - 10.28s"
+    },
+    {
+      "id": "MOT-V02-07",
+      "name": "Slow Push-In Orgânico no Cérebro 3D",
+      "category": "camera",
+      "description": "Escala contínua lenta de ~92% até ~106% no cérebro 3D durante toda a explicação neurocognitiva, mantendo a imagem viva sem distrair da leitura.",
+      "easing": "Linear suave",
+      "duration_sec": 2.6,
+      "time_range": "11.75s - 14.35s"
+    },
+    {
+      "id": "MOT-V02-08",
+      "name": "Draw-On de Seta Curva (Trim Paths)",
+      "category": "object",
+      "description": "Animação progressiva de contorno (0% a 100% do comprimento do caminho) desenhando o loop e a ponta da seta à mão livre.",
+      "easing": "Sine Ease-In-Out",
+      "duration_sec": 0.35,
+      "time_range": "16.70s - 17.05s / 21.20s - 21.55s"
+    },
+    {
+      "id": "MOT-V02-09",
+      "name": "Slide Horizontal Cinematográfico do Card de Vídeo",
+      "category": "transition",
+      "description": "Card vertical do Rolls-Royce entra rapidamente da direita para o centro (diff=58.03 e 60.40 em f=532-540) com desaceleração firme.",
+      "easing": "Expo Ease-Out",
+      "duration_sec": 0.3,
+      "time_range": "17.70s - 18.00s"
+    },
+    {
+      "id": "MOT-V02-10",
+      "name": "Travelling Orbital Lento (Spirit of Ecstasy)",
+      "category": "camera",
+      "description": "Movimento de câmera suave dentro do clipe embutido orbitando lateralmente e aproximando-se levemente da estatueta cromada.",
+      "easing": "Linear cinematográfico",
+      "duration_sec": 3.0,
+      "time_range": "17.75s - 20.75s"
+    },
+    {
+      "id": "MOT-V02-11",
+      "name": "Typewriter Caractere-a-Caractere",
+      "category": "text",
+      "description": "Revelação sequencial letra por letra de 'Without single word Spoken.' sincronizada à locução.",
+      "easing": "Linear por caractere",
+      "duration_sec": 1.5,
+      "time_range": "19.00s - 20.50s"
+    },
+    {
+      "id": "MOT-V02-12",
+      "name": "Transição Dinâmica para Endcard + Staggered Fade-Out",
+      "category": "transition",
+      "description": "Troca rápida em sobreposição (f=622-630, diff=40.95 -> 90.22) onde o card do Rolls-Royce cede lugar ao endcard amarelo-limão, encerrando em blur-out escalonado (23.00s-23.63s).",
+      "easing": "Quart Ease-Out na entrada / Cubic Ease-In na saída",
+      "duration_sec": 0.27,
+      "time_range": "20.75s - 21.02s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 1.5,
+      "f_start": 0,
+      "f_end": 45,
+      "environment_id": "ENV-V02-01",
+      "narration": "Let's suppose you're not feeling well",
+      "on_screen_text": "Let's suppose / you're / not feeling well",
+      "elements": ["OBJ-V02-01", "OBJ-V02-13"],
+      "movements": "Estrelas 3D nos cantos superior direito e inferior esquerdo entram em rack focus e rotação lenta contínua; texto surge em 3 tempos com blur-in/fade-in escalonado e sai em blur-out conjunto.",
+      "expressions": "Rack focus cinematográfico evoca sensação leve de mal-estar/tontura em moldura editorial serena.",
+      "transition_out": "Blur-out + fade-out suave (0.25s)."
+    },
+    {
+      "scene_no": 2,
+      "t_start": 1.5,
+      "t_end": 2.65,
+      "f_start": 45,
+      "f_end": 80,
+      "environment_id": "ENV-V02-02",
+      "narration": "and need a doctor.",
+      "on_screen_text": "and need a / Doctor (+ texto fantasma 'Doctor Doctor' ao fundo)",
+      "elements": ["OBJ-V02-01", "OBJ-V02-02"],
+      "movements": "Blur-in/fade-in sincronizado do ícone minimalista de médico (com leve scale-in), tipografia frontal e eco fantasma ao fundo; estrela 3D gira lentamente no canto inferior direito.",
+      "expressions": "Silhueta anônima com estetoscópio aciona autoridade médica instantânea; eco tipográfico ao fundo amplifica a urgência.",
+      "transition_out": "Blur-out + fade-out rápido (0.25s)."
+    },
+    {
+      "scene_no": 3,
+      "t_start": 2.65,
+      "t_end": 3.9,
+      "f_start": 80,
+      "f_end": 117,
+      "environment_id": "ENV-V02-03",
+      "narration": "You see two clinics.",
+      "on_screen_text": "you see two / Clinics",
+      "elements": ["OBJ-V02-03", "OBJ-V02-04"],
+      "movements": "Estreia da marca d'água zig-zag ao fundo; primeiro ícone de clínica surge centralizado e sobe suavemente enquanto o segundo surge abaixo em stagger; 'Clinics' entra em blur-in.",
+      "expressions": "Dois ícones idênticos comunicam neutralidade funcional antes da intervenção do design.",
+      "transition_out": "Blur-out + fade-out para estúdio claro (0.25s)."
+    },
+    {
+      "scene_no": 4,
+      "t_start": 3.9,
+      "t_end": 8.85,
+      "f_start": 117,
+      "f_end": 266,
+      "environment_id": "ENV-V02-03",
+      "narration": "One is bright red with playful fonts. The other is clean white with calm blue text.",
+      "on_screen_text": "one is bright red with / Playful Fonts / the other is clean white with / Calm Blue text",
+      "elements": ["OBJ-V02-03", "OBJ-V02-05", "OBJ-V02-06"],
+      "movements": "Card 1 (hospital vermelho) entra em fade/scale-in no topo seguido de blur-in em 'Playful Fonts'; aos 6.00s, texto inferior surge, Card 2 (Lréte Hospital) sobe em slide vertical e 'Calm Blue text' entra em blur-in; ambos ficam empilhados para comparação até 8.50s.",
+      "expressions": "Contraste metalinguístico máximo: fonte manuscrita irregular + vermelho gera ruído e informalidade vs. sans-serif azul #328FE5 + branco minimalista que induz calma e confiança.",
+      "transition_out": "Blur-out + fade-out rápido (0.30s)."
+    },
+    {
+      "scene_no": 5,
+      "t_start": 8.85,
+      "t_end": 10.25,
+      "f_start": 266,
+      "f_end": 308,
+      "environment_id": "ENV-V02-02",
+      "narration": "You trust one instantly—",
+      "on_screen_text": "you trust one / Instantly — / TRUSTED",
+      "elements": ["OBJ-V02-01", "OBJ-V02-03", "OBJ-V02-06", "OBJ-V02-07"],
+      "movements": "Card do Lréte Hospital retorna ampliado no centro; 'Instantly —' surge em blur-in; selo vermelho 'TRUSTED' irrompe com pop-in elástico com overshoot (~112% -> 100%) no canto inferior direito do card; estrela 3D gira no canto inferior direito.",
+      "expressions": "Impacto de carimbo do selo materializa a rapidez inconsciente da confiança; travessão cria tensão para o corte.",
+      "transition_out": "Corte seco / Hard cut (f=308, diff=41.03)."
+    },
+    {
+      "scene_no": 6,
+      "t_start": 10.25,
+      "t_end": 11.65,
+      "f_start": 308,
+      "f_end": 350,
+      "environment_id": "ENV-V02-01",
+      "narration": "without a word spoken.",
+      "on_screen_text": "Without a word / Spoken",
+      "elements": ["OBJ-V02-01", "OBJ-V02-03"],
+      "movements": "'Without a word' entra seco no corte com par de estrelas 3D metálicas girando nos cantos opostos; 'Spoken' surge em blur-in (10.75s); saída escalonada desfoca estrelas e texto superior antes de 'Spoken'.",
+      "expressions": "Minimalismo absoluto sem imagens reforça o impacto do silêncio verbal.",
+      "transition_out": "Staggered blur-out + fade-out (0.25s)."
+    },
+    {
+      "scene_no": 7,
+      "t_start": 11.65,
+      "t_end": 14.55,
+      "f_start": 350,
+      "f_end": 437,
+      "environment_id": "ENV-V02-03",
+      "narration": "Because your brain reads visuals before logic kicks in.",
+      "on_screen_text": "Because Your / Brian [sic] / read visual [sic] / before logic kicks in.",
+      "elements": ["OBJ-V02-03", "OBJ-V02-08"],
+      "movements": "Cérebro 3D realista entra em fade-in e executa zoom-in contínuo lentíssimo (~92% -> ~106%) sobrepondo-se levemente ao topo de 'read visual'; textos entram sequencialmente em blur-in de cima para baixo e saem juntos em blur-out até tela off-white limpa.",
+      "expressions": "Aproximação suave cria presença orgânica pulsante; sobreposição física do cérebro sobre o texto ilustra o processamento visual pré-lógico.",
+      "transition_out": "Fade-out suave para estúdio claro (0.35s)."
+    },
+    {
+      "scene_no": 8,
+      "t_start": 14.55,
+      "t_end": 16.05,
+      "f_start": 437,
+      "f_end": 482,
+      "environment_id": "ENV-V02-01",
+      "narration": "That's visual vocabulary.",
+      "on_screen_text": "that's / Visual / Vocabulary.",
+      "elements": ["OBJ-V02-01", "OBJ-V02-03"],
+      "movements": "'that's', 'Visual' e 'Vocabulary.' entram em cascata blur-in com estrela 3D no canto superior direito entrando em foco; hold estável para fixação do conceito.",
+      "expressions": "Hierarquia preto/cinza com ponto final definitivo consagra a tese central do vídeo.",
+      "transition_out": "Wipe/dissolve limpo rápido com breve destaque do zig-zag (f=480)."
+    },
+    {
+      "scene_no": 9,
+      "t_start": 16.05,
+      "t_end": 17.7,
+      "f_start": 482,
+      "f_end": 531,
+      "environment_id": "ENV-V02-02",
+      "narration": "Design doesn't decorate brands.",
+      "on_screen_text": "Design / doesn't decorate / Brands",
+      "elements": ["OBJ-V02-01", "OBJ-V02-03", "OBJ-V02-09"],
+      "movements": "'Design' entra firme no topo esquerdo; 'doesn't decorate' entra em blur-in; seta curva desenhada à mão realiza animação draw-on (16.75s-17.00s) apontando para 'Brands' que surge em fade-in; estrela 3D gira no canto inferior direito.",
+      "expressions": "Seta manuscrita acrescenta gesto humano direcional conectando a negação ('doesn't decorate') ao sujeito ('Brands').",
+      "transition_out": "Corte/slide rápido (f=532, diff=58.03)."
+    },
+    {
+      "scene_no": 10,
+      "t_start": 17.7,
+      "t_end": 20.85,
+      "f_start": 531,
+      "f_end": 626,
+      "environment_id": "ENV-V02-04",
+      "narration": "It sets expectations before a single word is spoken.",
+      "on_screen_text": "it's set [sic] / Expectations / Without single word Spoken. [sic]",
+      "elements": ["OBJ-V02-03", "OBJ-V02-10"],
+      "movements": "Card de vídeo do Rolls-Royce desliza rapidamente da direita para o centro (17.75s-18.00s); 'Expectations' entra em blur-in; câmera interna orbita lentamente a Spirit of Ecstasy enquanto 'Without single word Spoken.' digita caractere por caractere (19.00s-20.50s).",
+      "expressions": "Estatueta cromada inclinada para frente com asas abertas expressa luxo, fluidez aerodinâmica e prestígio silencioso no pico dramático de contraste do vídeo.",
+      "transition_out": "Slide/cross-cut energético sobreposto pelos blobs amarelo-limão (f=622-630, diff=90.22)."
+    },
+    {
+      "scene_no": 11,
+      "t_start": 20.85,
+      "t_end": 23.63,
+      "f_start": 626,
+      "f_end": 708,
+      "environment_id": "ENV-V02-05",
+      "narration": "For more branding tips, follow Web Rank Studio.",
+      "on_screen_text": "For more / Branding tips / Follow / Web Rank Studio",
+      "elements": ["OBJ-V02-09", "OBJ-V02-11", "OBJ-V02-12", "OBJ-V02-13"],
+      "movements": "Logo 'W', texto de CTA e blobs amarelo-limão entram em 21.00s; seta curva à mão livre faz draw-on (21.25s-21.50s) apontando para 'Web Rank Studio' que surge em blur-in (21.75s-22.25s); hold estático até 22.75s seguido de fade/blur-out escalonado encerrando na seta translúcida em 23.50s.",
+      "expressions": "Virada cromática para o amarelo-limão vibrante (#D4D927) transforma o tom analítico em energia criativa de marca, com a seta gestual convidando ao follow.",
+      "transition_out": "Staggered blur-out / fade-out para fundo off-white limpo (0.63s)."
+    }
+  ]
+}

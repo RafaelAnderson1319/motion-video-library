@@ -1,0 +1,62 @@
+[
+  {
+    "id": "s1_vo",
+    "start_sec": 0.35,
+    "rate": "+6%",
+    "pitch": "-2Hz",
+    "text": "Olha pra essa parede vazia na sua sala. Toda professora conhece esse silêncio... antes de tudo começar.",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s1_vo.mp3",
+    "duration_sec": 6.7,
+    "end_sec": 7.05
+  },
+  {
+    "id": "s2_vo",
+    "start_sec": 8.35,
+    "rate": "+4%",
+    "pitch": "-1Hz",
+    "text": "Mas e se cada painel e cada calendário ganhasse vida em minutos... sem virar a madrugada recortando?",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s2_vo.mp3",
+    "duration_sec": 6.58,
+    "end_sec": 14.93
+  },
+  {
+    "id": "s3_vo",
+    "start_sec": 16.45,
+    "rate": "+2%",
+    "pitch": "+0Hz",
+    "text": "Os meses já estão correndo. E algo totalmente novo está nascendo nos bastidores da educação.",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s3_vo.mp3",
+    "duration_sec": 6.36,
+    "end_sec": 22.81
+  },
+  {
+    "id": "s4a_vo",
+    "start_sec": 24.45,
+    "rate": "-4%",
+    "pitch": "-2Hz",
+    "text": "Quase dá pra ver quem é...",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s4a_vo.mp3",
+    "duration_sec": 2.45,
+    "end_sec": 26.9
+  },
+  {
+    "id": "s4b_vo",
+    "start_sec": 27.8,
+    "rate": "+5%",
+    "pitch": "-2Hz",
+    "text": "Calma. Ainda não. Só marca no calendário.",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s4b_vo.mp3",
+    "duration_sec": 3.91,
+    "end_sec": 31.71
+  },
+  {
+    "id": "s5_vo",
+    "start_sec": 32.95,
+    "rate": "+2%",
+    "pitch": "-1Hz",
+    "text": "Primeiro de janeiro de dois mil e vinte e sete. A sua sala nunca mais vai ser a mesma.",
+    "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027\\audio\\s5_vo.mp3",
+    "duration_sec": 5.74,
+    "end_sec": 38.69
+  }
+]

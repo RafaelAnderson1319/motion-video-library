@@ -1,0 +1,9 @@
+# Temporary & heavy intermediates
+.chrome_tmp/
+.chrome_tmp_v2/
+**/__pycache__/
+*.pyc
+*.wav
+*.tmp
+.DS_Store
+Thumbs.db

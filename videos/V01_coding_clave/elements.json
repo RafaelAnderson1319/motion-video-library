@@ -1,0 +1,809 @@
+{
+  "video_id": "V01_coding_clave",
+  "title": "Coding Clave Media — People Don't Buy From Strangers (Brand Promo)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_sec": 17.9
+  },
+  "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard",
+  "color_palette": {
+    "backgrounds": [
+      "#C6C0C4",
+      "#D6D2D4",
+      "#B6B6B7",
+      "#989898",
+      "#6F6F6F",
+      "#5F5D60",
+      "#4C4549",
+      "#333133",
+      "#0F0B0E",
+      "#000000"
+    ],
+    "primary": [
+      "#522B37",
+      "#523A40",
+      "#441D27",
+      "#92606F",
+      "#785E67"
+    ],
+    "accents": [
+      "#E03A34",
+      "#FC3A35",
+      "#EAD2DA",
+      "#D5CCD0"
+    ],
+    "text": [
+      "#623341",
+      "#63343F",
+      "#4C3B41",
+      "#1A1A1A",
+      "#0A0B0E",
+      "#FFFFFF"
+    ],
+    "effects": [
+      "#FFFFFF",
+      "#F8F8F8",
+      "#2B151D",
+      "#4E3A43"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Deep, authoritative American English male commercial voiceover; measured, persuasive cadence with deliberate pauses between hook statements and rhythmic triad enumeration.",
+    "music_genre": "Dark Cinematic Trap / Hip-Hop Instrumental (filtered/ducked under voiceover 0.4s-12.7s, full heavy 808 bass drop on endcard 12.9s-17.9s)",
+    "bpm_estimate": 86,
+    "full_transcript": [
+      {
+        "t_start": 0.15,
+        "t_end": 1.05,
+        "text": "People don't buy",
+        "delivery": "Firm, provocative opening hook"
+      },
+      {
+        "t_start": 1.05,
+        "t_end": 2.0,
+        "text": "from strangers.",
+        "delivery": "Downward conclusive inflection emphasizing rejection"
+      },
+      {
+        "t_start": 2.25,
+        "t_end": 2.85,
+        "text": "They buy",
+        "delivery": "Crisp energetic pivot after short pause"
+      },
+      {
+        "t_start": 2.85,
+        "t_end": 4.45,
+        "text": "from faces they recognize.",
+        "delivery": "Measured, building emphasis on 'faces' and 'recognize'"
+      },
+      {
+        "t_start": 4.65,
+        "t_end": 6.45,
+        "text": "Coding Clave Media turns brands",
+        "delivery": "Clear, institutional, articulate brand introduction"
+      },
+      {
+        "t_start": 6.45,
+        "t_end": 8.35,
+        "text": "into recognizable identities.",
+        "delivery": "Deep, resonant, dramatic weight on 'identities'"
+      },
+      {
+        "t_start": 8.7,
+        "t_end": 9.55,
+        "text": "Through strategy,",
+        "delivery": "Ascending rhythmic triad cadence (pillar 1)"
+      },
+      {
+        "t_start": 9.65,
+        "t_end": 10.45,
+        "text": "through vision,",
+        "delivery": "Steady, focused triad continuation (pillar 2)"
+      },
+      {
+        "t_start": 10.6,
+        "t_end": 11.8,
+        "text": "and through content.",
+        "delivery": "Assertive closing punch before pre-drop silence"
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.25,
+        "type": "digital_shatter_texture",
+        "trigger": "Mask right side disintegrating into particles in Scene 1"
+      },
+      {
+        "time_sec": 1.1,
+        "type": "heavy_whip_whoosh",
+        "trigger": "Horizontal whip-pan camera sweep from Scene 1 to Scene 2"
+      },
+      {
+        "time_sec": 1.65,
+        "type": "bass_thud_and_click",
+        "trigger": "'From STRANGERS' text lock-in on businessman cutout"
+      },
+      {
+        "time_sec": 2.3,
+        "type": "hard_kick_impact",
+        "trigger": "Hard cut into hand holding 3D mask (Scene 3)"
+      },
+      {
+        "time_sec": 3.0,
+        "type": "whip_pan_whoosh",
+        "trigger": "Horizontal whip-pan from Scene 3 to Scene 4"
+      },
+      {
+        "time_sec": 3.25,
+        "type": "metallic_glass_shimmer",
+        "trigger": "Chrome shards erupting from 3D mask in Scene 4A"
+      },
+      {
+        "time_sec": 3.9,
+        "type": "bass_punch_impact",
+        "trigger": "Jump-cut morph to front-facing mask (Scene 4C)"
+      },
+      {
+        "time_sec": 4.45,
+        "type": "electric_flare_hit",
+        "trigger": "White glowing geometric prism lines illuminating mask eye (Scene 4D)"
+      },
+      {
+        "time_sec": 4.63,
+        "type": "transition_impact_swoosh",
+        "trigger": "Hard cut and slide-in of dark digital female profile (Scene 5)"
+      },
+      {
+        "time_sec": 6.47,
+        "type": "sub_punch",
+        "trigger": "Jump-cut punch-in to extreme close-up of digital profile (Scene 6)"
+      },
+      {
+        "time_sec": 8.7,
+        "type": "flash_impact_hit",
+        "trigger": "High-contrast cut and motion-blur snap of chess King (Scene 7)"
+      },
+      {
+        "time_sec": 9.73,
+        "type": "camera_sweep_whoosh",
+        "trigger": "Rotational camera transition into 3D eyeballs composition (Scene 8)"
+      },
+      {
+        "time_sec": 10.7,
+        "type": "ui_pop_thud",
+        "trigger": "Pop-in of mauve container and 3 Reels cards (Scene 9)"
+      },
+      {
+        "time_sec": 12.9,
+        "type": "massive_808_bass_drop",
+        "trigger": "Abrupt hard cut to pure black endcard and logo whip-slide (Scene 10)"
+      },
+      {
+        "time_sec": 14.65,
+        "type": "optical_flare_hit",
+        "trigger": "Heavy 808 kick synced with horizontal light-streak reveal of phone number"
+      },
+      {
+        "time_sec": 15.7,
+        "type": "optical_flare_hit",
+        "trigger": "808 kick synced with horizontal light-streak reveal of website URL"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V01-01",
+      "name": "Minimalist Silver-Grey Radial Studio (Continuous 2.5D Canvas)",
+      "description": "Clean studio gradient with a bright silver-grey central spotlight fading into dark charcoal vignette edges, supporting foreground bokeh parallax and soft cast shadows.",
+      "lighting": "Soft frontal-top key light creating smooth radial falloff and subtle diffused drop shadows behind floating 3D objects.",
+      "depth_layers": [
+        "radial_studio_backdrop",
+        "cast_shadow_plane",
+        "hero_typography_and_3d_subject",
+        "foreground_out_of_focus_bokeh"
+      ],
+      "colors_hex": [
+        "#D5CCD0",
+        "#C6C0C4",
+        "#A19B9F",
+        "#5E5D60",
+        "#484044"
+      ]
+    },
+    {
+      "id": "ENV-V01-02",
+      "name": "Architectural Curved-Arc Silver Studio",
+      "description": "High-brightness silver-grey radial studio backdrop layered with broad translucent curved grey geometric bands/arcs sweeping diagonally across the frame.",
+      "lighting": "Bright studio spotlight (#D4D3D4-#E0DEE0) with crisp specular highlights on 3D burgundy metallic surfaces and smooth vignette framing.",
+      "depth_layers": [
+        "radial_silver_gradient",
+        "sweeping_curved_grey_arcs",
+        "cast_shadow_layer",
+        "hero_typography_and_3d_objects"
+      ],
+      "colors_hex": [
+        "#E0DEE0",
+        "#D4D3D4",
+        "#B5B4B5",
+        "#949494",
+        "#616364",
+        "#4C4549"
+      ]
+    },
+    {
+      "id": "ENV-V01-03",
+      "name": "High-Contrast Backlit Digital Profile Stage",
+      "description": "Curved-arc studio stage darkened on the right by an imposing obsidian-and-crimson digital female silhouette, creating dramatic rim contrast against bright silver arcs on the left.",
+      "lighting": "Strong cool-silver backlighting on left side contrasting with deep obsidian shadows (#0F0B0E) and subtle crimson micro-bevel highlights (#441D27) on the right.",
+      "depth_layers": [
+        "radial_silver_gradient_with_arcs",
+        "obsidian_digital_profile_mass",
+        "editorial_serif_typography_left"
+      ],
+      "colors_hex": [
+        "#BABABA",
+        "#989898",
+        "#6F6F6F",
+        "#523A40",
+        "#2B151D",
+        "#0F0B0E",
+        "#0A0B0E"
+      ]
+    },
+    {
+      "id": "ENV-V01-04",
+      "name": "Clean Optical Tracking Studio (Eyeballs)",
+      "description": "Uncluttered bright silver-grey radial studio space engineered for maximum contrast with thin black radiating tracking lines, HUD viewfinder brackets, and multi-plane bokeh eyeballs.",
+      "lighting": "Even high-key overhead studio light (#D9D7D8 center) producing glossy double specular catchlights on the pink-tinted 3D eyeballs.",
+      "depth_layers": [
+        "clean_radial_silver_bg",
+        "black_vector_tracking_lines",
+        "hud_brackets_and_typography",
+        "sharp_hero_eyeball",
+        "foreground_blurred_bokeh_eyeballs"
+      ],
+      "colors_hex": [
+        "#D9D7D8",
+        "#B2AFB0",
+        "#989395",
+        "#594D51",
+        "#463E41"
+      ]
+    },
+    {
+      "id": "ENV-V01-05",
+      "name": "Pure Black High-Contrast CTA Void",
+      "description": "Absolute pure black (#000000) minimal endcard stage isolating stark white logo, CTA typography, geometric icons, and horizontal optical light-streak reveals.",
+      "lighting": "Zero ambient light; purely emissive stark white graphics and horizontal anisotropic flare streaks.",
+      "depth_layers": [
+        "pure_black_void",
+        "emissive_white_logo_and_cta",
+        "horizontal_optical_glow_streaks"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#0F0F0F",
+        "#A5A5A5",
+        "#E6E6E6",
+        "#FFFFFF"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V01-01",
+      "name": "Disintegrating Burgundy 3D Mask",
+      "category": "3d_object",
+      "appearance": "Smooth humanoid 3D mask in metallic matte burgundy-rose (#522B37 shadows, #D5CCD0 specular highlights) with empty eye sockets; right hemisphere breaks apart into dark digital fragments.",
+      "motion": "Floats centrally in front of 'DON'T' text while particles continuously disperse rightward; swept off-screen left by horizontal whip-pan.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V01-02",
+      "name": "Digital Shatter Particle Cloud",
+      "category": "particle",
+      "appearance": "Hundreds of tiny angular dark-burgundy and black digital cube/pixel shards (#4E3A43 / #2A151B) erupting from the right edge of the mask.",
+      "motion": "Continuous outward drift and scattering toward the right margin.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V01-03",
+      "name": "Foreground Macro Bokeh Elements",
+      "category": "graphic_shape",
+      "appearance": "Heavily blurred foreground shapes with crimson, teal-grey, and white specular reflections passing close to the virtual lens.",
+      "motion": "Fast horizontal parallax sweep (2.5x background speed) crossing top-left and bottom-right corners during Scene 1-to-2 whip-pan.",
+      "scenes": [1, 2]
+    },
+    {
+      "id": "OBJ-V01-04",
+      "name": "Stylized Businessman Cutout",
+      "category": "cutout",
+      "appearance": "Male executive in dark suit, tie, and white pocket square with head tilted slightly upward; graded in desaturated charcoal with magenta-rose rim lighting (#81565A).",
+      "motion": "Enters from right via whip-pan deceleration, then holds with subtle slow drift/push-in.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V01-05",
+      "name": "Vibrant Red Dry-Brush 'X' Mark",
+      "category": "graphic_shape",
+      "appearance": "Aggressive hand-painted red X (#E03A34 median, #FC3A35 peak) with rough dry-brush tapered strokes placed directly over the businessman's face.",
+      "motion": "Locked to the businessman's face throughout Scene 2, creating immediate visual negation.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V01-06",
+      "name": "Low-Poly Painted Hand Holding Porcelain 3D Mask",
+      "category": "3d_object",
+      "appearance": "Stylized faceted/painted human hand entering from left, pinching the upper-left rim of a glossy pearl-rose 3D facial mask (#D6D2D4 highlights, #4C3D42 shadows) tilted diagonally with soft cast shadow.",
+      "motion": "Hard-cuts in at 2.33s, exhibits gentle organic floating drift, then whips out to the left at 2.87s.",
+      "scenes": [3]
+    },
+    {
+      "id": "OBJ-V01-07",
+      "name": "Morphing Chrome-Shard & Neural-Prism 3D Mask",
+      "category": "3d_object",
+      "appearance": "Glossy pink-pearl 3D facial mask evolving across 4 beats: 3/4 view with chrome top shards (4A-4B), front-facing with sparkling triangular digital particles (4C), and illuminated by white geometric wireframe prism beams + bright left-eye flare (4D).",
+      "motion": "Whip-pan entry followed by 3 sharp beat-synced jump-cuts (scale punch-in at 3.63s, frontal orientation morph at 3.93s, glowing neural prism climax at 4.30s).",
+      "scenes": [4]
+    },
+    {
+      "id": "OBJ-V01-08",
+      "name": "Cybernetic Digital-Circuit Female Profile",
+      "category": "3d_object",
+      "appearance": "Monumental left-facing female profile sculpted from dense 3D micro-blocks and recessed circuit tiles in deep obsidian black (#0F0B0E) with dark crimson-burgundy facet highlights (#441D27 / #523A40).",
+      "motion": "Fast slide-in from right (4.63s-4.97s), static hold (5.00s-6.25s), hard jump-cut punch-in to extreme close-up of nose/lips/chin (6.47s), followed by continuous slow cinematic push-in until 8.67s.",
+      "scenes": [5, 6]
+    },
+    {
+      "id": "OBJ-V01-09",
+      "name": "Metallic Burgundy 3D Chess King",
+      "category": "3d_object",
+      "appearance": "Photorealistic 3D King chess piece rendered in reflective metallic burgundy-wine (#522B37 / #4C4549) with silver-pink specular ridges and dark cross crown overlapping 'Strategy' text.",
+      "motion": "High-contrast flash/motion-blur snap-in at 8.70s followed by steady micro push-in settling.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V01-10",
+      "name": "3D Pink-Tinted Eyeballs with Radiating Tracking Lines",
+      "category": "3d_object",
+      "appearance": "Sharp central 3D realistic eyeball with pearlescent pink sclera (#EAD2DA), fine capillaries, dark burgundy-brown detailed iris, 4 thin black vector lines radiating outward, plus 2 blurred bokeh eyeballs at top-left and bottom-right corners.",
+      "motion": "Central eyeball rises and scales into center while subtle pupil alignment locks forward; bottom-right bokeh eyeball slides upward in opposing parallax.",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V01-11",
+      "name": "Viewfinder / HUD Corner Brackets",
+      "category": "graphic_shape",
+      "appearance": "Four thin dark-grey L-shaped optical corner brackets framing the word 'Vision'.",
+      "motion": "Appear cleanly around 'Vision' at 10.25s-10.50s to reinforce optical focus metaphor.",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V01-12",
+      "name": "Mauve Rounded Container with 3 Live Vertical Reels Mockups",
+      "category": "ui_mockup",
+      "appearance": "Matte mauve rounded rectangle (#92606F) housing three side-by-side 9:16 vertical social video cards: (1) creator in cap with 'SHOW-UP ONLINE' + IG/YT/TikTok icons cutting to bearded fitness creator, (2) overhead laptop/notebook writing with 'Want To Grow YOUR ONLINE TRAFFIC', (3) smiling man talking inside a car ('ALWAYS...').",
+      "motion": "Solid mauve block pops in at 10.70s; 3 live video cards appear simultaneously inside at 10.97s and play real video footage while container stays locked.",
+      "scenes": [9]
+    },
+    {
+      "id": "OBJ-V01-13",
+      "name": "Coding Clave Media Logo",
+      "category": "logo",
+      "appearance": "Pure white (#FFFFFF) interlocking double-ring chain/infinity monogram on the left paired with stacked 'CODINGCLAVE' (bold sans) and 'MEDIA' (light sans with embedded play triangle inside the letter D).",
+      "motion": "High-speed horizontal whip-slide from right with heavy directional motion blur (12.90s-13.50s), braking cleanly at top center.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V01-14",
+      "name": "White Circular Phone Icon",
+      "category": "icon",
+      "appearance": "Solid white circle (#FFFFFF) with negative-space black handset silhouette.",
+      "motion": "Emerges from behind 'LET'S TALK TODAY' and drops vertically into place (14.20s-14.50s).",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V01-15",
+      "name": "White Wireframe Globe Icon",
+      "category": "icon",
+      "appearance": "Minimal white latitude/longitude globe vector icon (#FFFFFF).",
+      "motion": "Emerges from behind the phone icon and slides smoothly downward below the phone number (15.17s-15.50s).",
+      "scenes": [10]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V01-01",
+      "role": "Monumental Hook Display (Condensed Sans)",
+      "font_style": "Ultra-condensed heavy grotesque sans-serif (Bebas/Anton/Impact style), uppercase, tight tracking",
+      "color_hex": "#623341",
+      "animation_in": "Vertical slide-up ('BUY') or horizontal left-to-right wipe/slide ('STRANGERS')",
+      "animation_out": "Swept left via camera whip-pan or hard cut",
+      "layering": "Behind 3D mask in Scene 1 (z=1) for depth; in front of suit lapel in Scene 2 (z=3)"
+    },
+    {
+      "id": "TYP-V01-02",
+      "role": "Geometric Bold Callout ('THEY BUY', 'Vision')",
+      "font_style": "Bold geometric sans-serif, wide/clean proportions, uppercase ('THEY BUY') or title case ('Vision')",
+      "color_hex": "#4C3B41",
+      "animation_in": "Staggered non-linear character pop-in ('U' -> 'HEY U' -> 'THEY BUY') or opacity/scale pop inside HUD brackets",
+      "animation_out": "Whip-pan exit or hard cut",
+      "layering": "Foreground overlay (z=2 to z=4)"
+    },
+    {
+      "id": "TYP-V01-03",
+      "role": "Editorial Luxury Serif Keywords ('Brands', 'Recognizable', 'Identities', 'Strategy', 'Content')",
+      "font_style": "Classic high-contrast editorial serif (Playfair Display / Bodoni / Times style), title case, medium-to-heavy weight",
+      "color_hex": "#63343F",
+      "animation_in": "Slide-in with scene, staggered line reveal ('Identities'), or motion-blur snap ('Strategy')",
+      "animation_out": "Hard cut, jump-cut, or camera sweep",
+      "layering": "Behind 3D Chess King cross in Scene 7 (z=2) for 3D depth masking; clean foreground in Scenes 5, 6, 9"
+    },
+    {
+      "id": "TYP-V01-04",
+      "role": "Small Dark Connector Labels ('From', 'from', 'they', 'Coding Clave Media', 'Turns', 'into', 'Through')",
+      "font_style": "Clean small sans-serif or classic regular/bold serif, title case or lowercase",
+      "color_hex": "#1A1A1A",
+      "animation_in": "Enters paired immediately ahead of or synchronized with primary burgundy keyword",
+      "animation_out": "Exits with parent text group",
+      "layering": "Paired directly above primary keyword"
+    },
+    {
+      "id": "TYP-V01-05",
+      "role": "Endcard CTA Headline ('LET'S TALK TODAY')",
+      "font_style": "Condensed extra-bold sans-serif (Impact/Oswald Heavy style), uppercase",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Elastic horizontal skew-stretch / slide-in from left (13.67s-14.00s)",
+      "animation_out": "Smooth global fade-out to black (17.30s-17.90s)",
+      "layering": "Emissive foreground over pure black void"
+    },
+    {
+      "id": "TYP-V01-06",
+      "role": "Endcard Contact Details ('+1 954-249-2955', 'www.codingclave.us')",
+      "font_style": "Clean geometric sans-serif regular/medium, legible tracking",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Horizontal optical light-streak / anisotropic glow blur resolve synced to 808 kicks",
+      "animation_out": "Smooth global fade-out to black (17.30s-17.90s)",
+      "layering": "Emissive foreground over pure black void"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V01-01",
+      "subject": "Burgundy 3D Mask (Scene 1)",
+      "expression_state": "Blank, hollow-eyed neutral mask with right side crumbling into digital dust",
+      "expression_motion": "Static facial features while particles continuously detach and drift right",
+      "emotional_meaning": "Anonymity, fragility, and lack of human trust in faceless brands",
+      "time_range": "0.00s-1.13s"
+    },
+    {
+      "id": "EXP-V01-02",
+      "subject": "Businessman Cutout with Red X (Scene 2)",
+      "expression_state": "Rigid corporate posture with face aggressively obliterated by rough red brush strokes",
+      "expression_motion": "Frozen stance under subtle camera drift",
+      "emotional_meaning": "Immediate rejection of generic, impersonal corporate strangers",
+      "time_range": "1.13s-2.30s"
+    },
+    {
+      "id": "EXP-V01-03",
+      "subject": "Stylized Hand & Porcelain Mask (Scene 3)",
+      "expression_state": "Deliberate tactile grip pinching the upper rim of a serene sculpted mask",
+      "expression_motion": "Gentle floating lift/suspension before being whipped rightward",
+      "emotional_meaning": "Transition of agency — lifting the veil between anonymity and recognition",
+      "time_range": "2.33s-3.13s"
+    },
+    {
+      "id": "EXP-V01-04",
+      "subject": "Evolving 3D Mask (Scene 4)",
+      "expression_state": "Shifts from averted 3/4 gaze (4A-4B) to direct front-facing eye contact (4C) to radiant white light beam erupting from left eye (4D)",
+      "expression_motion": "4-step beat-synced jump-cut escalation from detachment to intense neural illumination",
+      "emotional_meaning": "The spark of direct recognition and human-brand connection",
+      "time_range": "3.10s-4.60s"
+    },
+    {
+      "id": "EXP-V01-05",
+      "subject": "Digital-Circuit Female Profile (Scenes 5-6)",
+      "expression_state": "Serene, focused profile looking leftward directly toward the brand copy; calm sculptural lips in extreme close-up",
+      "expression_motion": "Decisive slide-in, statuesque still hold in Scene 5, followed by commanding slow push-in on lips and chin in Scene 6",
+      "emotional_meaning": "Tech-forward sophistication, permanence, authority, and unmistakable brand identity",
+      "time_range": "4.63s-8.67s"
+    },
+    {
+      "id": "EXP-V01-06",
+      "subject": "3D Pink-Tinted Eyeballs (Scene 8)",
+      "expression_state": "Hyper-alert central eye staring forward, flanked by out-of-focus depth eyeballs and optical HUD brackets",
+      "expression_motion": "Upward entry with subtle iris/pupil alignment locking straight onto the viewer",
+      "emotional_meaning": "Clarity, foresight, precision targeting, and strategic vision",
+      "time_range": "9.73s-10.67s"
+    },
+    {
+      "id": "EXP-V01-07",
+      "subject": "Live Video Creators inside 3 Reels Cards (Scene 9)",
+      "expression_state": "Authentic smiling, talking, gesturing human creators (cap creator pitching enthusiastically; smiling man talking in car) plus hands writing on notebook",
+      "expression_motion": "Continuous live-action facial animation, speaking gestures, and mid-card cut to bearded studio creator at 11.67s",
+      "emotional_meaning": "Human payoff of the entire thesis — real recognizable faces driving engagement through content",
+      "time_range": "10.97s-12.87s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V01-01",
+      "name": "Continuous 2.5D Horizontal Whip-Pan with Bokeh Parallax",
+      "category": "transition",
+      "description": "Fast horizontal camera pan rightward across a shared radial studio canvas while blurred foreground bokeh crosses 2.5x faster to bridge Scenes 1->2 and Scenes 3->4.",
+      "easing": "ease-in-out expo",
+      "duration_sec": 0.63,
+      "time_range": "0.77s-1.40s & 2.87s-3.40s"
+    },
+    {
+      "id": "MOT-V01-02",
+      "name": "Staggered Non-Linear Letter Pop-In",
+      "category": "text",
+      "description": "Individual letters of 'THEY BUY' pop on sequentially out of reading order ('U' -> 'HEY U' -> 'THEY BUY') creating snappy digital cadence.",
+      "easing": "stepped / discrete pop",
+      "duration_sec": 0.45,
+      "time_range": "2.30s-2.75s"
+    },
+    {
+      "id": "MOT-V01-03",
+      "name": "4-Beat Jump-Cut Escalation & Orientation Morph",
+      "category": "object",
+      "description": "Rapid beat-synced hard jump-cuts scaling the 3D mask upward, snapping from 3/4 angle to frontal gaze, and igniting white geometric prism rays.",
+      "easing": "stepped hard cut",
+      "duration_sec": 1.5,
+      "time_range": "3.10s-4.60s"
+    },
+    {
+      "id": "MOT-V01-04",
+      "name": "Fast Right Slide-In to Deliberate Static Hold",
+      "category": "object",
+      "description": "Dark digital female profile whips in from the right edge and brakes completely into a 1.25s still hold for clean brand name legibility.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.34,
+      "time_range": "4.63s-4.97s"
+    },
+    {
+      "id": "MOT-V01-05",
+      "name": "Cinematic Slow Push-In",
+      "category": "camera",
+      "description": "Steady continuous slow zoom-in on the extreme close-up digital profile (Scene 6) and subtle micro-zoom on the chess King (Scene 7).",
+      "easing": "linear / gentle ease-out",
+      "duration_sec": 2.2,
+      "time_range": "6.47s-8.67s"
+    },
+    {
+      "id": "MOT-V01-06",
+      "name": "High-Contrast Flash/Blur Snap-In",
+      "category": "transition",
+      "description": "Abrupt brightness jump (77 -> 131) with brief motion-blur snap introducing the 3D Chess King.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.17,
+      "time_range": "8.70s-8.87s"
+    },
+    {
+      "id": "MOT-V01-07",
+      "name": "Rotational Camera Sweep into Multi-Plane Bokeh",
+      "category": "transition",
+      "description": "Dynamic camera sweep lifting out of the chess King into the centered eyeball while foreground bokeh eyeballs counter-drift.",
+      "easing": "ease-out cubic",
+      "duration_sec": 0.5,
+      "time_range": "9.73s-10.23s"
+    },
+    {
+      "id": "MOT-V01-08",
+      "name": "Endcard Logo Directional Motion-Blur Whip-Slide",
+      "category": "object",
+      "description": "White Coding Clave Media logo shoots in horizontally from right with heavy horizontal directional blur and brakes cleanly at top center on the 808 bass drop.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.6,
+      "time_range": "12.90s-13.50s"
+    },
+    {
+      "id": "MOT-V01-09",
+      "name": "Elastic Skew-Stretch Headline Reveal",
+      "category": "text",
+      "description": "'LET'S TALK TODAY' slides/stretches horizontally from left with italicized forward skew before snapping upright.",
+      "easing": "ease-out back / elastic",
+      "duration_sec": 0.33,
+      "time_range": "13.67s-14.00s"
+    },
+    {
+      "id": "MOT-V01-10",
+      "name": "Icon Vertical Drop-Down Reveal",
+      "category": "object",
+      "description": "Phone and globe icons emerge sequentially from behind the element immediately above them and drop smoothly into their vertical slots.",
+      "easing": "ease-out cubic",
+      "duration_sec": 0.3,
+      "time_range": "14.20s-14.50s & 15.17s-15.50s"
+    },
+    {
+      "id": "MOT-V01-11",
+      "name": "Horizontal Optical Light-Streak Text Reveal",
+      "category": "text",
+      "description": "Phone number and website URL materialize out of an intense horizontal anisotropic white light-streak/blur synced to 808 kicks.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.33,
+      "time_range": "14.67s-15.00s & 15.67s-16.00s"
+    },
+    {
+      "id": "MOT-V01-12",
+      "name": "Global Fade-Out to Black",
+      "category": "transition",
+      "description": "Smooth simultaneous visual and audio fade-out from static endcard to pure #000000.",
+      "easing": "ease-in-out sine",
+      "duration_sec": 0.6,
+      "time_range": "17.30s-17.90s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 1.13,
+      "f_start": 0,
+      "f_end": 34,
+      "environment_id": "ENV-V01-01",
+      "narration": "People don't buy",
+      "on_screen_text": "PEOPLE / DON'T / BUY",
+      "elements": [
+        "OBJ-V01-01",
+        "OBJ-V01-02",
+        "OBJ-V01-03"
+      ],
+      "movements": "Vertical slide-up of 'BUY' behind 3D mask (0.00s-0.50s), continuous rightward digital particle shatter, followed by fast horizontal whip-pan rightward (0.77s-1.13s) with 2.5x foreground bokeh parallax.",
+      "expressions": "EXP-V01-01: Blank burgundy 3D mask with empty eye sockets crumbling on the right side into dark digital fragments.",
+      "transition_out": "Continuous 2.5D horizontal whip-pan rightward bridged by blurred foreground bokeh (MOT-V01-01)."
+    },
+    {
+      "scene_no": 2,
+      "t_start": 1.13,
+      "t_end": 2.3,
+      "f_start": 34,
+      "f_end": 69,
+      "environment_id": "ENV-V01-01",
+      "narration": "from strangers.",
+      "on_screen_text": "From STRANGERS",
+      "elements": [
+        "OBJ-V01-03",
+        "OBJ-V01-04",
+        "OBJ-V01-05"
+      ],
+      "movements": "Whip-pan decelerates onto businessman cutout (1.13s-1.50s); 'From STRANGERS' reveals left-to-right (1.47s-1.80s); subtle slow drift/hold until hard cut.",
+      "expressions": "EXP-V01-02: Rigid, impersonal businessman cutout with face aggressively crossed out by a vibrant red dry-brush X.",
+      "transition_out": "Hard cut synced to heavy bass kick at 2.33s (f=070)."
+    },
+    {
+      "scene_no": 3,
+      "t_start": 2.33,
+      "t_end": 3.13,
+      "f_start": 70,
+      "f_end": 94,
+      "environment_id": "ENV-V01-01",
+      "narration": "They buy",
+      "on_screen_text": "THEY BUY",
+      "elements": [
+        "OBJ-V01-06"
+      ],
+      "movements": "Hard-cut entry of hand holding porcelain mask with gentle floating drift; 'THEY BUY' pops on via staggered letters ('U' -> 'HEY U' -> 'THEY BUY'); whipped left at 2.87s.",
+      "expressions": "EXP-V01-03: Stylized low-poly hand deliberately pinching and lifting a serene pearl-rose 3D mask.",
+      "transition_out": "Fast horizontal whip-pan rightward into curved-arc studio (MOT-V01-01)."
+    },
+    {
+      "scene_no": 4,
+      "t_start": 3.1,
+      "t_end": 4.6,
+      "f_start": 93,
+      "f_end": 138,
+      "environment_id": "ENV-V01-02",
+      "narration": "from faces they recognize.",
+      "on_screen_text": "from Faces / they recognize",
+      "elements": [
+        "OBJ-V01-07"
+      ],
+      "movements": "Whip-pan landing followed by 4-beat jump-cut escalation: 3/4 chrome-shard mask (3.10s), scale punch-in (3.63s), frontal gaze morph with digital triangles overlapping 'Faces' (3.93s), and glowing white prism/flare climax (4.30s).",
+      "expressions": "EXP-V01-04: Mask shifts from averted 3/4 gaze to direct eye contact and erupts with radiant white geometric light over its left eye.",
+      "transition_out": "High-impact hard cut at 4.63s (f=139) with rapid slide-in of next subject."
+    },
+    {
+      "scene_no": 5,
+      "t_start": 4.63,
+      "t_end": 6.43,
+      "f_start": 139,
+      "f_end": 193,
+      "environment_id": "ENV-V01-03",
+      "narration": "Coding Clave Media turns brands",
+      "on_screen_text": "Coding Clave Media / Turns / Brands (plus low-opacity 'into Recognizable' preview at bottom)",
+      "elements": [
+        "OBJ-V01-08"
+      ],
+      "movements": "Fast slide-in from right (4.63s-4.97s, ease-out expo) into a deliberate nearly frozen static hold (5.00s-6.25s) for clean brand-name reading.",
+      "expressions": "EXP-V01-05: Serene cybernetic female profile sculpted in obsidian-and-crimson micro-circuits gazing left directly toward 'Brands'.",
+      "transition_out": "Dramatic jump-cut punch-in to extreme close-up at 6.47s (f=194)."
+    },
+    {
+      "scene_no": 6,
+      "t_start": 6.47,
+      "t_end": 8.67,
+      "f_start": 194,
+      "f_end": 260,
+      "environment_id": "ENV-V01-03",
+      "narration": "into recognizable identities.",
+      "on_screen_text": "into / Recognizable / Identities",
+      "elements": [
+        "OBJ-V01-08"
+      ],
+      "movements": "Jump-cut into enlarged close-up of nose, lips, and chin; 'Identities' fades/slides in under 'Recognizable' at 6.60s-6.75s; continuous slow cinematic push-in across 2.2 seconds.",
+      "expressions": "EXP-V01-05: Calm, monumental digital-sculpted lips and profile projecting brand permanence and authority.",
+      "transition_out": "High-contrast brightness flash and motion-blur snap cut at 8.70s (f=261)."
+    },
+    {
+      "scene_no": 7,
+      "t_start": 8.7,
+      "t_end": 9.7,
+      "f_start": 261,
+      "f_end": 291,
+      "environment_id": "ENV-V01-02",
+      "narration": "Through strategy,",
+      "on_screen_text": "Through / Strategy",
+      "elements": [
+        "OBJ-V01-09"
+      ],
+      "movements": "Fast motion-blur snap-in of metallic burgundy 3D Chess King overlapping 'Strategy' text (cross in front of letter 't'), settling with subtle micro push-in.",
+      "expressions": "Non-facial symbolic posture: towering upright King piece conveying strategic dominance and stability.",
+      "transition_out": "Rotational upward camera sweep at 9.73s (f=292) into eyeballs stage (MOT-V01-07)."
+    },
+    {
+      "scene_no": 8,
+      "t_start": 9.73,
+      "t_end": 10.67,
+      "f_start": 292,
+      "f_end": 320,
+      "environment_id": "ENV-V01-04",
+      "narration": "through vision,",
+      "on_screen_text": "Through / Vision (framed by HUD corner brackets)",
+      "elements": [
+        "OBJ-V01-10",
+        "OBJ-V01-11"
+      ],
+      "movements": "Central 3D eyeball rises and scales into center while 4 radiating black tracking lines extend outward; 'Vision' and 4 corner brackets lock on at 10.25s; bottom-right bokeh eyeball slides upward in parallax.",
+      "expressions": "EXP-V01-06: Glossy pink-tinted 3D eyeball shifting subtly to lock intense forward focus directly onto the viewer.",
+      "transition_out": "Snappy pop-in / hard cut of solid mauve container at 10.70s (f=321)."
+    },
+    {
+      "scene_no": 9,
+      "t_start": 10.7,
+      "t_end": 12.87,
+      "f_start": 321,
+      "f_end": 386,
+      "environment_id": "ENV-V01-02",
+      "narration": "and through content.",
+      "on_screen_text": "Through / Content (plus live in-video overlays: 'SHOW-UP ONLINE', 'Want To Grow YOUR ONLINE TRAFFIC', 'ALWAYS...')",
+      "elements": [
+        "OBJ-V01-12"
+      ],
+      "movements": "Solid mauve rounded rectangle pops in (10.70s); 3 vertical 9:16 video cards and 'Through Content' reveal simultaneously at 10.97s; layout holds locked while all 3 videos play live footage (left card cuts internally at 11.67s).",
+      "expressions": "EXP-V01-07: Real, smiling, animated human creators talking to camera and hands writing — delivering the human-face payoff of the narrative.",
+      "transition_out": "Abrupt hard cut to pure black void at 12.90s (f=387) synced to massive 808 bass drop."
+    },
+    {
+      "scene_no": 10,
+      "t_start": 12.9,
+      "t_end": 17.9,
+      "f_start": 387,
+      "f_end": 536,
+      "environment_id": "ENV-V01-05",
+      "narration": "",
+      "on_screen_text": "CODINGCLAVE MEDIA / LET'S TALK TODAY / +1 954-249-2955 / www.codingclave.us",
+      "elements": [
+        "OBJ-V01-13",
+        "OBJ-V01-14",
+        "OBJ-V01-15"
+      ],
+      "movements": "Beat-synced sequential cascade on 86 BPM trap drop: logo directional-blur whip-slide from right (12.90s-13.50s) -> 'LET'S TALK TODAY' elastic skew slide (13.67s-14.00s) -> phone icon drop-down (14.20s-14.50s) -> phone number horizontal light-streak reveal (14.67s-15.00s) -> globe icon slide-down (15.17s-15.50s) -> website horizontal light-streak reveal (15.67s-16.00s) -> 1.27s static hold -> smooth fade-out (17.30s-17.90s).",
+      "expressions": "None (minimal high-contrast typographic and iconographic conversion endcard).",
+      "transition_out": "Smooth simultaneous video and audio fade-out to #000000 (17.30s-17.90s)."
+    }
+  ]
+}

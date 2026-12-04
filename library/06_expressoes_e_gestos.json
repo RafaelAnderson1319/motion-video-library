@@ -1,0 +1,506 @@
+[
+  {
+    "id": "EXP-V01-01",
+    "subject": "Burgundy 3D Mask (Scene 1)",
+    "expression_state": "Blank, hollow-eyed neutral mask with right side crumbling into digital dust",
+    "expression_motion": "Static facial features while particles continuously detach and drift right",
+    "emotional_meaning": "Anonymity, fragility, and lack of human trust in faceless brands",
+    "time_range": "0.00s-1.13s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-02",
+    "subject": "Businessman Cutout with Red X (Scene 2)",
+    "expression_state": "Rigid corporate posture with face aggressively obliterated by rough red brush strokes",
+    "expression_motion": "Frozen stance under subtle camera drift",
+    "emotional_meaning": "Immediate rejection of generic, impersonal corporate strangers",
+    "time_range": "1.13s-2.30s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-03",
+    "subject": "Stylized Hand & Porcelain Mask (Scene 3)",
+    "expression_state": "Deliberate tactile grip pinching the upper rim of a serene sculpted mask",
+    "expression_motion": "Gentle floating lift/suspension before being whipped rightward",
+    "emotional_meaning": "Transition of agency — lifting the veil between anonymity and recognition",
+    "time_range": "2.33s-3.13s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-04",
+    "subject": "Evolving 3D Mask (Scene 4)",
+    "expression_state": "Shifts from averted 3/4 gaze (4A-4B) to direct front-facing eye contact (4C) to radiant white light beam erupting from left eye (4D)",
+    "expression_motion": "4-step beat-synced jump-cut escalation from detachment to intense neural illumination",
+    "emotional_meaning": "The spark of direct recognition and human-brand connection",
+    "time_range": "3.10s-4.60s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-05",
+    "subject": "Digital-Circuit Female Profile (Scenes 5-6)",
+    "expression_state": "Serene, focused profile looking leftward directly toward the brand copy; calm sculptural lips in extreme close-up",
+    "expression_motion": "Decisive slide-in, statuesque still hold in Scene 5, followed by commanding slow push-in on lips and chin in Scene 6",
+    "emotional_meaning": "Tech-forward sophistication, permanence, authority, and unmistakable brand identity",
+    "time_range": "4.63s-8.67s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-06",
+    "subject": "3D Pink-Tinted Eyeballs (Scene 8)",
+    "expression_state": "Hyper-alert central eye staring forward, flanked by out-of-focus depth eyeballs and optical HUD brackets",
+    "expression_motion": "Upward entry with subtle iris/pupil alignment locking straight onto the viewer",
+    "emotional_meaning": "Clarity, foresight, precision targeting, and strategic vision",
+    "time_range": "9.73s-10.67s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V01-07",
+    "subject": "Live Video Creators inside 3 Reels Cards (Scene 9)",
+    "expression_state": "Authentic smiling, talking, gesturing human creators (cap creator pitching enthusiastically; smiling man talking in car) plus hands writing on notebook",
+    "expression_motion": "Continuous live-action facial animation, speaking gestures, and mid-card cut to bearded studio creator at 11.67s",
+    "emotional_meaning": "Human payoff of the entire thesis — real recognizable faces driving engagement through content",
+    "time_range": "10.97s-12.87s",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "EXP-V02-01",
+    "subject": "Bloco tipográfico e estrelas 3D (Cena 1)",
+    "expression_state": "Foco suave emergindo da névoa visual",
+    "expression_motion": "Rack focus (Gaussian blur-in -> nitidez -> blur-out) combinado à rotação lenta das estrelas",
+    "emotional_meaning": "Emula sutilmente a vulnerabilidade e leve desorientação de 'not feeling well' dentro de uma moldura elegante.",
+    "time_range": "0.00s - 1.50s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-02",
+    "subject": "Ícone minimalista do médico + eco 'Doctor'",
+    "expression_state": "Autoridade clínica neutra e silenciosa",
+    "expression_motion": "Entrada firme com sombra projetada + reverberação estática da palavra 'Doctor' ao fundo",
+    "emotional_meaning": "O estetoscópio aciona instantaneamente o arquétipo de cuidado e necessidade médica sem precisar de rosto humano.",
+    "time_range": "1.50s - 2.65s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-03",
+    "subject": "Par de ícones idênticos de clínica",
+    "expression_state": "Equivalência neutra / simetria fria",
+    "expression_motion": "Duplicação vertical escalonada de dois símbolos rigorosamente iguais",
+    "emotional_meaning": "Estabelece que, antes do design, ambas as opções têm valor percebido idêntico.",
+    "time_range": "2.65s - 3.90s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-04",
+    "subject": "Tipografia 'Playful Fonts' + Hospital Vermelho",
+    "expression_state": "Informalidade dissonante e ruído visual",
+    "expression_motion": "Blur-in de fonte manuscrita irregular sobre fachada saturada de vermelho carmim",
+    "emotional_meaning": "Gera desconforto subconsciente e baixa percepção de rigor profissional em contexto de saúde.",
+    "time_range": "3.90s - 8.85s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-05",
+    "subject": "Tipografia 'Calm Blue text' + Lréte Hospital",
+    "expression_state": "Serenidade clínica, higiene e credibilidade",
+    "expression_motion": "Slide vertical ascendente do prédio branco em contrapicado + blur-in da sans-serif azul #328FE5",
+    "emotional_meaning": "Reduz tensão cognitiva e comunica competência, calma e confiança imediata.",
+    "time_range": "6.00s - 8.85s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-06",
+    "subject": "Selo vermelho 'TRUSTED'",
+    "expression_state": "Validação instantânea e decisiva",
+    "expression_motion": "Pop-in elástico com overshoot (~112% -> 100%) agindo como um carimbo",
+    "emotional_meaning": "Traduz cineticamente a velocidade inconsciente da palavra 'Instantly'.",
+    "time_range": "9.20s - 10.25s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-07",
+    "subject": "Palavra 'Spoken' em saída escalonada",
+    "expression_state": "Silêncio solene e ausência verbal",
+    "expression_motion": "Resto da tela desfoca primeiro deixando 'Spoken' ecoando sozinho por ~0.25s antes de sumir",
+    "emotional_meaning": "Dramatiza que a decisão foi tomada sem nenhuma palavra falada.",
+    "time_range": "10.25s - 11.65s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-08",
+    "subject": "Cérebro humano 3D anatômico",
+    "expression_state": "Presença orgânica ativa e processamento instintivo",
+    "expression_motion": "Zoom-in contínuo lentíssimo (pulsação/aproximação sutil) sobrepondo parcialmente 'read visual'",
+    "emotional_meaning": "Representa fisicamente o sistema visual do cérebro agindo antes do pensamento lógico.",
+    "time_range": "11.65s - 14.55s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-09",
+    "subject": "Seta curva desenhada à mão (Cenas 9 e 11)",
+    "expression_state": "Gesto humano explicativo / direcionamento de olhar",
+    "expression_motion": "Traçado progressivo (draw-on) em loop fluido apontando para 'Brands' (Cena 9) e 'Web Rank Studio' (Cena 11)",
+    "emotional_meaning": "Quebra a frieza editorial com um gesto de mentor/diretor de arte sublinhando a conclusão e o CTA.",
+    "time_range": "16.75s - 17.70s / 21.25s - 23.50s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-10",
+    "subject": "Escultura Spirit of Ecstasy (Rolls-Royce)",
+    "expression_state": "Elegância aerodinâmica inclinada para frente com asas abertas",
+    "expression_motion": "Travelling orbital lento + zoom-in suave capturando reflexos líquidos sobre o cromo escuro",
+    "emotional_meaning": "Prova simbólica-corporal definitiva: transmite luxo extremo, prestígio e silêncio poderoso sem uma única palavra.",
+    "time_range": "17.75s - 20.85s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V02-11",
+    "subject": "Blobs orgânicos amarelo-limão + logo 'W'",
+    "expression_state": "Energia criativa moderna e convite amigável",
+    "expression_motion": "Entrada limpa de alto contraste cromático (#D4D927) seguida de fade-out escalonado gentil",
+    "emotional_meaning": "Muda o clima de análise séria para identidade de estúdio memorável e abertura ao follow.",
+    "time_range": "20.85s - 23.63s",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "EXP-V03-01",
+    "subject": "Two-layer halftone audience crowd silhouettes",
+    "expression_state": "Faceless, anonymous mass standing passively facing upward toward the smartphone signal",
+    "expression_motion": "Slides upward in two-layer parallax and holds near-still expectant posture before receding downward",
+    "emotional_meaning": "Represents an undifferentiated, confused audience that cannot connect with a creator who lacks clarity",
+    "time_range": "7.00s - 10.67s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-02",
+    "subject": "Faceless PNG-transparency human bust holding glowing blank badge",
+    "expression_state": "Completely blank head (checkerboard transparency grid) presenting a bright empty ID badge forward",
+    "expression_motion": "Subtle floating hover with gentle pulsing light on the blank card",
+    "emotional_meaning": "Powerful visual metaphor for brand anonymity, invisibility, and having no memorable positioning",
+    "time_range": "10.67s - 13.67s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-03",
+    "subject": "Cyan pointer cursor interacting with glassmorphism plaque",
+    "expression_state": "Deliberate, decisive digital pointing and clicking gesture",
+    "expression_motion": "Glides smoothly to top badge slot, clicks with radial impact burst to activate three 'I HELP' statements, then hovers confidently",
+    "emotional_meaning": "Transforms passive anonymity into intentional, structured declaration of value",
+    "time_range": "14.67s - 18.67s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-04",
+    "subject": "Translucent cyan glass chess knight vs. static white pieces",
+    "expression_state": "Bold, non-conformist elevation standing apart from a rigid uniform line",
+    "expression_motion": "Drops down and springs in a dramatic arched chess leap before landing decisively ahead of the crowd",
+    "emotional_meaning": "Embodies contrarian thinking, originality, and breaking away from generic templates",
+    "time_range": "25.00s - 29.33s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-05",
+    "subject": "Real human creators inside orbiting mini-videos and 50-card stack",
+    "expression_state": "Engaged, expressive, speaking and gesturing naturally to camera across diverse setups",
+    "expression_motion": "Live talking-head video motion orbiting smoothly around stopwatch (Scene 8) and flipping rapidly in domino cascade (Scene 9)",
+    "emotional_meaning": "Injects authentic human warmth, real-world execution proof, and creative iteration volume",
+    "time_range": "29.67s - 39.00s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-06",
+    "subject": "3D metallic scissors slicing video timeline",
+    "expression_state": "Crisp, surgical, uncompromising cutting gesture",
+    "expression_motion": "Blades snap decisively shut detaching grayscale clips that tumble away while leaving the glowing winner intact",
+    "emotional_meaning": "Communicates editorial discipline, ruthless focus, and pruning low-performing noise",
+    "time_range": "47.67s - 51.00s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V03-07",
+    "subject": "Halftone monochrome human side-profile with glowing cyan brain sphere",
+    "expression_state": "Calm, focused, thoughtful horizontal gaze with serene neutral facial features and radiant inner illumination",
+    "expression_motion": "Initial sunburst rays burst from the mind and settle into a rhythmic luminous pulse before infinite zoom-in",
+    "emotional_meaning": "Culmination of the emotional arc — moving from faceless anonymity (Scene 4) to lasting mental imprint and brand memorability",
+    "time_range": "55.00s - 58.43s",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "EXP-V04-01",
+    "subject": "Homem maduro de cabelo grisalho (Campanha 5G, esquerda)",
+    "expression_state": "Semblante sério, focado e analítico, sobrancelhas discretamente franzidas, olhar direcionado para baixo/direita em direção à oferta/tela",
+    "expression_motion": "Micro-movimento natural de presença editorial, estável durante os 0.80s da cena",
+    "emotional_meaning": "Credibilidade, maturidade, confiança técnica e interesse concentrado na oferta 5G",
+    "time_range": "6.60s - 7.40s",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "EXP-V04-02",
+    "subject": "Mulher jovem de capuz/hijab vermelho (Campanha 5G, direita)",
+    "expression_state": "Sorriso aberto, caloroso e confiante com contato visual direto para a câmera, segurando smartphone com ambas as mãos na altura do peito",
+    "expression_motion": "Leve brilho no olhar e postura acolhedora contínua em live-action",
+    "emotional_meaning": "Acessibilidade humana, satisfação imediata, modernidade e conexão afetiva com a marca",
+    "time_range": "6.60s - 7.40s",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "EXP-V04-03",
+    "subject": "Mão direita humana segurando smartphone (Cena 10)",
+    "expression_state": "Pegada firme, ergonômica e limpa em ângulo diagonal ascendente, dedos alinhados envolvendo o aparelho preto fosco com pulso em manga vermelha",
+    "expression_motion": "Giro suave e controlado do pulso apresentando a traseira e o módulo triplo de câmeras do smartphone",
+    "emotional_meaning": "Domínio tecnológico na palma da mão, precisão tátil, agilidade e estilo de vida conectado",
+    "time_range": "9.20s - 10.00s",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "EXP-V04-04",
+    "subject": "Retrato editorial feminino de capuz vermelho (Poster no Carrossel Final)",
+    "expression_state": "Expressão serena, elegante e contemplativa, olhar calmo voltado para o smartphone/câmera em composição fashion-editorial de baixo contraste sombrio",
+    "expression_motion": "Retrato estático/suavemente enquadrado dentro do poster que desliza e ganha escala central no carrossel",
+    "emotional_meaning": "Sofisticação estética, calma confiante e integração natural da conectividade ao cotidiano",
+    "time_range": "13.00s - 15.80s",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "EXP-V05-01",
+    "subject": "Suited Man Carrying Giant Boulder at Computer (Scene 1)",
+    "expression_state": "Severely hunched posture (~45° forward bend), head pressed downward under massive rock, face shadowed, eyes fixed down on keyboard while hands type mechanically",
+    "expression_motion": "Static photographic cutout whose physical sense of crushing weight is heightened by opening zoom-out and subtle boulder-to-circle parallax",
+    "emotional_meaning": "Exhaustion, technical overload, and the heavy grind of mechanical video editing",
+    "time_range": "0.00s - 1.37s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-02",
+    "subject": "Solitary Man Silhouette on Black Monolith (Scene 4)",
+    "expression_state": "Back-facing rigid upright stance, arms still at sides, solitary gaze facing bright open horizon with elongated shadow cast left",
+    "expression_motion": "Total bodily stillness juxtaposed with continuous hypnotic slow dolly-in camera movement",
+    "emotional_meaning": "Silent contemplation, critical detachment, and deep visual observation",
+    "time_range": "4.40s - 5.77s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-03",
+    "subject": "Walter White / Heisenberg — Breaking Bad (Scene 5)",
+    "expression_state": "Stern, penetrating glare, heavily furrowed brows behind glasses, clenched jaw, tight closed mouth, sharp facial wrinkles accentuated by high-contrast B&W",
+    "expression_motion": "Foreground parallax glide sweeps his intense gaze laterally across the frame with imposing authority",
+    "emotional_meaning": "Dramatic gravity, tension, and mastery of live-action cinema storytelling",
+    "time_range": "5.80s - 7.10s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-04",
+    "subject": "Jesse Pinkman — Breaking Bad (Scene 5)",
+    "expression_state": "Suspicious, guarded sidelong glance, slightly knitted brow, serious closed lips positioned three-quarters behind Walter's shoulder",
+    "expression_motion": "Midground parallax trails slightly behind Walter's layer, visually reinforcing mentor-apprentice tension",
+    "emotional_meaning": "Cautious alertness, emotional vulnerability, and dramatic subtext",
+    "time_range": "5.80s - 7.10s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-05",
+    "subject": "Nick Wilde — Zootopia (Scene 6)",
+    "expression_state": "Confident, sly half-smirk, relaxed half-lidded eyes, upright ears, effortless charming posture",
+    "expression_motion": "First character revealed by the continuous horizontal pan from right, instantly breaking the dark tension of Scene 5",
+    "emotional_meaning": "Charisma, playfulness, and clever character design in animated films",
+    "time_range": "7.10s - 8.77s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-06",
+    "subject": "Judy Hopps — Zootopia (Scene 6)",
+    "expression_state": "Euphoric open-mouthed grin, eyes tightly squeezed shut in joyful arcs, head leaning affectionately into Nick while hugging his arm tightly",
+    "expression_motion": "Progressively uncovered on the right side by the fluid horizontal camera pan (7.20s-7.80s), creating a warm emotional payoff beat",
+    "emotional_meaning": "Pure joy, exuberance, and expressive emotional clarity of animation",
+    "time_range": "7.20s - 8.77s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V05-07",
+    "subject": "Futuristic Cyborg / Astronaut Woman in Transparent Visor (Scene 8)",
+    "expression_state": "Serene, focused right-facing profile, calm steady gaze looking directly forward toward the words 'in your own ideas', relaxed lips and poised chin",
+    "expression_motion": "Enters from right then receives a dramatic lateral pan and zoom-in close-up (11.40s-12.20s) revealing human calm inside high-tech armor",
+    "emotional_meaning": "Visionary clarity, synthesis of technical craft and original human creativity",
+    "time_range": "10.60s - 12.97s",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "EXP-V06-01",
+    "subject": "Personagem feminina ilustrada escorregando (Cena 4)",
+    "expression_state": "Susto cômico / choque repentino (boca aberta, cabeça jogada para trás, corpo totalmente desequilibrado no ar)",
+    "expression_motion": "Pose congelada no ápice físico do escorregão (perna esquerda lançada ao alto, calcanhar direito escorregando, braço direito tentando agarrar o vazio, bolsa caramelo voando em gravidade zero) com micro-oscilação de impacto.",
+    "emotional_meaning": "Traduz literalmente 'It's no accident' com humor visual instantâneo — contrapõe o caos acidental ao controle intencional do design.",
+    "time_range": "3.05s – 4.20s",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "EXP-V06-02",
+    "subject": "Dois globos oculares 3D com íris roxa (Cena 5)",
+    "expression_state": "Atenção hipnótica, foco intenso e vigilância ativa",
+    "expression_motion": "Pupilas e íris roxas executam micro-rotações sutis direcionando o olhar para o bloco tipográfico 'Motion Design' e reagindo ao clique do cursor roxo.",
+    "emotional_meaning": "Simboliza o poder magnético do motion design em capturar e conduzir o olhar do público (efeito psicológico de gaze cueing).",
+    "time_range": "4.20s – 6.10s",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "EXP-V06-03",
+    "subject": "Três máscaras teatrais 3D roxas de Comédia e Tragédia (Cena 6)",
+    "expression_state": "Dualidade emocional explícita: alegria exuberante (sorriso largo e olhos arqueados felizes) vs. tristeza dramática (sobrancelhas caídas/franzidas e boca curvada para baixo)",
+    "expression_motion": "Entram abruptamente em diagonal pelos cantos opostos (Comédia no topo-esquerda; Comédia e Tragédia sobrepostas na base-direita) emoldurando o verbo 'Motion bring'.",
+    "emotional_meaning": "Representação arquetípica e instantânea de 'brings feelings to your story' — o espectro emocional humano despertado pelo movimento.",
+    "time_range": "6.10s – 6.65s",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "EXP-V06-04",
+    "subject": "Globo ocular 3D monocromático P&B central (Cena 8)",
+    "expression_state": "Alerta instantâneo, curiosidade ativa e rastreamento ocular",
+    "expression_motion": "Surge sobre a base de 'text' olhando para cima-esquerda e rotaciona suavemente a íris/pupila acompanhando o deslocamento vertical e a entrada de 'Captures Eyes instantly'.",
+    "emotional_meaning": "Prova visceral da frase narrada ('Animated text captures eyes instantly'), prendendo o olhar do espectador por reflexo biológico.",
+    "time_range": "8.75s – 10.75s",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "EXP-V07-01",
+    "subject": "American Bald Eagle (Scene 8 Meta Ads Visual Metaphor)",
+    "expression_state": "Razor-sharp predatory focus — golden-yellow iris locked intensely forward under a lowered brow ridge, hooked yellow beak clamping firmly onto the 3D blue Meta infinity symbol",
+    "expression_motion": "Photographic cutout animated with high-velocity vertical snap-in and slight motion blur, amplifying fierce precision and instantaneous visual impact",
+    "emotional_meaning": "Communicates laser-targeted ad precision, eagle-eyed analytics, dominance and relentless ROI in paid advertising (Meta Ads)",
+    "time_range": "10.10s–10.74s",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "EXP-V07-02",
+    "subject": "Live-Action Male Hand Holding Smartphone (Scene 7 Social Media Showcase)",
+    "expression_state": "Confident, upright single-handed presentation grip in a crisp black sleeve displaying the live Instagram grid squarely toward the viewer",
+    "expression_motion": "Snaps smoothly into frame via horizontal whip-pan deceleration, holds with assured stability while 3D social icons erupt upward, then sweeps vertically out of frame",
+    "emotional_meaning": "Signals hands-on professional mastery, effortless control and creative vitality over the client's social media channels",
+    "time_range": "8.55s–10.25s",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "EXP-V08-01",
+    "subject": "Cursor de Mouse Interativo (Cena 1)",
+    "expression_state": "Ativo, tátil e decisivo",
+    "expression_motion": "Ergue a palavra 'Starts' para a linha de base, paira brevemente, clica gerando onda de choque luminosa e foge rapidamente pelo canto superior esquerdo.",
+    "emotional_meaning": "Início criativo intencional — uma marca começa com uma ação consciente de design.",
+    "time_range": "0.33s - 1.45s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-02",
+    "subject": "Cursor de Mouse puxando a Cortina Branca (Cena 3 → 4)",
+    "expression_state": "Resolutivo e libertador",
+    "expression_motion": "Agarra a borda superior ondulada de uma folha branca e puxa para baixo sobre a pilha caótica de problemas na lixeira.",
+    "emotional_meaning": "Limpeza imediata da desordem visual e preparação de terreno limpo para a clareza.",
+    "time_range": "7.55s - 7.95s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-03",
+    "subject": "Cursor desenhando Seleção Marquee (Cena 4)",
+    "expression_state": "Preciso e focado",
+    "expression_motion": "Clica e arrasta diagonalmente uma caixa tracejada vermelha emoldurando exatamente a palavra 'Clarity'.",
+    "emotional_meaning": "Enquadramento estratégico e domínio técnico das ferramentas criativas.",
+    "time_range": "8.00s - 8.85s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-04",
+    "subject": "Olho Vetorial Animado — Rastreamento Ocular dos 4 Pilares (Cena 5)",
+    "expression_state": "Alerta, curioso e atento",
+    "expression_motion": "A íris carmesim move-se suavemente acompanhando cada badge em circuito anti-horário: centro → cima-direita ('Identity') → cima-esquerda ('Movement') → baixo-esquerda ('Story') → baixo-direita ('Recognition').",
+    "emotional_meaning": "Atenção humana viva e visão holística — guia o olhar do espectador por reflexo biológico (gaze cueing).",
+    "time_range": "9.67s - 14.85s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-05",
+    "subject": "Olho Vetorial Animado — Piscadas Orgânicas (Cena 5)",
+    "expression_state": "Natural, vivo e consciente",
+    "expression_motion": "Duas piscadas completas suaves das pálpebras: a primeira em t=11.00s–11.67s (transição Identity → Movement) e a segunda de fechamento em t=15.00s–15.33s (encerrando o ciclo dos 4 pilares com expressão semi-cerrada confiante).",
+    "emotional_meaning": "Humaniza um elemento vetorial minimalista, conferindo alma e inteligência à agência.",
+    "time_range": "11.00s - 15.45s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-06",
+    "subject": "Pingo Luminoso do 'i' em 'Come alive' (Cena 6)",
+    "expression_state": "Lúdico e energizado",
+    "expression_motion": "Salta acima da letra 'i' e aterrissa acendendo a palavra 'alive' de vinho apagado para branco brilhante.",
+    "emotional_meaning": "Literaliza o despertar e a vitalidade que o motion design injeta em marcas estáticas.",
+    "time_range": "17.67s - 18.67s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V08-07",
+    "subject": "Cursor posicionando o Logo CYNO SURE Designs (Cena 17)",
+    "expression_state": "Cuidadoso, autoral e conclusivo",
+    "expression_motion": "Arrasta fisicamente o logotipo do canto inferior direito até o centro absoluto, dá um micro-assentamento ao soltar e sai pelo canto superior esquerdo espelhando a Cena 1.",
+    "emotional_meaning": "Assinatura artesanal e fechamento circular perfeito ('full-circle craft').",
+    "time_range": "44.90s - 46.35s",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "EXP-V09-01",
+    "subject": "Homem barbudo de camisa bege com smartphone (Polaroid Cena 05 & Colagem Papel Rasgado Cena 12)",
+    "expression_state": "Confuso, espantado e frustrado (sobrancelhas erguidas, boca semiaberta, olhos arregalados)",
+    "expression_motion": "Mão direita erguida tocando a bochecha/queixo enquanto segura o celular com a mão esquerda",
+    "emotional_meaning": "Representa o anunciante perplexo vendo o orçamento de anúncios queimar sem retorno",
+    "time_range": "7.40s-8.90s; 23.90s-25.95s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-02",
+    "subject": "Mãos clicando (Cursor Ilustrado Cenas 06 e 21; Cursor OS Branco Cena 16)",
+    "expression_state": "Gesto tátil de apontar e tocar/clicar com dedo indicador estendido",
+    "expression_motion": "Aproximação direcionada seguida de micro-afundamento (click squeeze) em 'Learn More', no wireframe, no WhatsApp e em 'BOOKING'",
+    "emotional_meaning": "Simula a ação real do usuário/lead clicando no funil de conversão",
+    "time_range": "9.80s-10.80s; 31.80s-33.00s; 49.80s-52.50s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-03",
+    "subject": "Estátua 3D Vermelha de Davi com Smartphone (Cenas 09 e 21)",
+    "expression_state": "Olhar severo, crítico e ligeiramente desinteressado voltado para a tela do celular",
+    "expression_motion": "Braço direito erguido segurando o smartphone vermelho diante do rosto em postura escultórica imponente",
+    "emotional_meaning": "Personifica o consumidor exigente que julga um perfil em 4 segundos e exige um CTA óbvio",
+    "time_range": "16.95s-19.40s; 48.80s-52.90s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-04",
+    "subject": "Homem maduro barbudo em vermelho monocromático (Cena 10)",
+    "expression_state": "Desolado, abatido e sem dinheiro (olhar frontal cansado e expressão triste)",
+    "expression_motion": "Ambas as mãos abrindo uma carteira de couro vazia diante do peito",
+    "emotional_meaning": "Metáfora literal imediata para 'Your money? Gone.'",
+    "time_range": "19.40s-20.95s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-05",
+    "subject": "Escultura 3D Branca de Gesso do Empresário à Mesa (Cenas 11 e 25)",
+    "expression_state": "Pensativo, preocupado e analítico",
+    "expression_motion": "Sentado diante do laptop apoiando o rosto/têmpora na mão esquerda",
+    "emotional_meaning": "Representa os 8 em cada 10 donos de negócio presos em estratégias de anúncios que não convertem",
+    "time_range": "20.95s-23.90s; 65.90s-68.45s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-06",
+    "subject": "Emoji 3D Amarelo 'Pare / Recusa' (Cena 13)",
+    "expression_state": "Rejeição firme e serena com olhos fechados e boca levemente curvada para baixo",
+    "expression_motion": "Palma da mão erguida frontalmente em sinal inequívoco de 'pare / errado'",
+    "emotional_meaning": "Quebra abrupta e bem-humorada de uma crença falsa de marketing ('Wrong.')",
+    "time_range": "25.95s-26.95s",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "EXP-V09-07",
+    "subject": "Emoji 3D Vermelho Raivoso 😡 (Cena 24)",
+    "expression_state": "Irritação e repulsa intensa (sobrancelhas fortemente franzidas)",
+    "expression_motion": "Surge saltando (bounce pop-in) inline ao lado de 'Would you'",
+    "emotional_meaning": "Amplifica o desconforto visceral da analogia de levar clientes para uma loja bagunçada",
+    "time_range": "63.80s-65.90s",
+    "source_video": "V09_social_heaven"
+  }
+]

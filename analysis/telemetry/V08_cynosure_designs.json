@@ -1,0 +1,5184 @@
+{
+  "video_id": "V08_cynosure_designs",
+  "source_file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\brain\\e9c87a7e-4107-4fbd-a3c6-d183e99bc88a\\.user_uploaded\\media_1796354644029_22e9702f.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": 29.97,
+  "duration_sec": 50.02,
+  "total_frames": 1499,
+  "sample_fps": 3,
+  "sheets": [
+    "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\analysis\\contact_sheets\\V08_cynosure_designs\\sheet_01.jpg",
+    "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\analysis\\contact_sheets\\V08_cynosure_designs\\sheet_02.jpg",
+    "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\analysis\\contact_sheets\\V08_cynosure_designs\\sheet_03.jpg",
+    "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\analysis\\contact_sheets\\V08_cynosure_designs\\sheet_04.jpg",
+    "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\analysis\\contact_sheets\\V08_cynosure_designs\\sheet_05.jpg"
+  ],
+  "detected_cuts": [
+    {
+      "time_sec": 1.0,
+      "orig_frame": 30,
+      "diff": 62.57
+    },
+    {
+      "time_sec": 1.33,
+      "orig_frame": 40,
+      "diff": 55.02
+    },
+    {
+      "time_sec": 2.0,
+      "orig_frame": 60,
+      "diff": 187.8
+    },
+    {
+      "time_sec": 2.33,
+      "orig_frame": 70,
+      "diff": 29.48
+    },
+    {
+      "time_sec": 3.0,
+      "orig_frame": 90,
+      "diff": 93.67
+    },
+    {
+      "time_sec": 3.33,
+      "orig_frame": 100,
+      "diff": 142.95
+    },
+    {
+      "time_sec": 8.0,
+      "orig_frame": 240,
+      "diff": 192.66
+    },
+    {
+      "time_sec": 9.67,
+      "orig_frame": 290,
+      "diff": 205.88
+    },
+    {
+      "time_sec": 15.67,
+      "orig_frame": 470,
+      "diff": 31.79
+    },
+    {
+      "time_sec": 19.0,
+      "orig_frame": 569,
+      "diff": 68.84
+    },
+    {
+      "time_sec": 20.33,
+      "orig_frame": 609,
+      "diff": 42.52
+    },
+    {
+      "time_sec": 22.33,
+      "orig_frame": 669,
+      "diff": 142.51
+    },
+    {
+      "time_sec": 23.33,
+      "orig_frame": 699,
+      "diff": 201.62
+    },
+    {
+      "time_sec": 23.67,
+      "orig_frame": 709,
+      "diff": 35.78
+    },
+    {
+      "time_sec": 25.0,
+      "orig_frame": 749,
+      "diff": 39.22
+    },
+    {
+      "time_sec": 25.33,
+      "orig_frame": 759,
+      "diff": 56.42
+    },
+    {
+      "time_sec": 26.0,
+      "orig_frame": 779,
+      "diff": 35.27
+    },
+    {
+      "time_sec": 26.33,
+      "orig_frame": 789,
+      "diff": 22.42
+    },
+    {
+      "time_sec": 26.67,
+      "orig_frame": 799,
+      "diff": 37.1
+    },
+    {
+      "time_sec": 28.33,
+      "orig_frame": 849,
+      "diff": 77.24
+    },
+    {
+      "time_sec": 30.0,
+      "orig_frame": 899,
+      "diff": 30.23
+    },
+    {
+      "time_sec": 30.33,
+      "orig_frame": 909,
+      "diff": 24.6
+    },
+    {
+      "time_sec": 32.0,
+      "orig_frame": 959,
+      "diff": 28.69
+    },
+    {
+      "time_sec": 32.33,
+      "orig_frame": 969,
+      "diff": 103.17
+    },
+    {
+      "time_sec": 35.33,
+      "orig_frame": 1059,
+      "diff": 211.41
+    },
+    {
+      "time_sec": 39.33,
+      "orig_frame": 1179,
+      "diff": 216.85
+    },
+    {
+      "time_sec": 42.67,
+      "orig_frame": 1279,
+      "diff": 91.46
+    },
+    {
+      "time_sec": 43.0,
+      "orig_frame": 1289,
+      "diff": 110.38
+    },
+    {
+      "time_sec": 43.33,
+      "orig_frame": 1299,
+      "diff": 28.98
+    },
+    {
+      "time_sec": 44.33,
+      "orig_frame": 1329,
+      "diff": 155.87
+    },
+    {
+      "time_sec": 44.67,
+      "orig_frame": 1339,
+      "diff": 25.0
+    }
+  ],
+  "global_dominant_colors": [
+    {
+      "hex": "#FFFFFF",
+      "score": 4646.5
+    },
+    {
+      "hex": "#000000",
+      "score": 463.9
+    },
+    {
+      "hex": "#0A2339",
+      "score": 382.2
+    },
+    {
+      "hex": "#125D69",
+      "score": 357.6
+    },
+    {
+      "hex": "#EDEBEC",
+      "score": 278.5
+    },
+    {
+      "hex": "#570001",
+      "score": 145.0
+    },
+    {
+      "hex": "#720001",
+      "score": 104.9
+    },
+    {
+      "hex": "#6A0001",
+      "score": 104.0
+    },
+    {
+      "hex": "#6F0001",
+      "score": 102.4
+    },
+    {
+      "hex": "#660001",
+      "score": 97.5
+    },
+    {
+      "hex": "#620001",
+      "score": 95.2
+    },
+    {
+      "hex": "#125D6A",
+      "score": 93.5
+    },
+    {
+      "hex": "#3A0000",
+      "score": 93.1
+    },
+    {
+      "hex": "#7D0002",
+      "score": 90.5
+    },
+    {
+      "hex": "#7A0002",
+      "score": 80.7
+    }
+  ],
+  "frames": [
+    {
+      "sample_idx": 0,
+      "time_sec": 0.0,
+      "orig_frame": 0,
+      "diff_from_prev": 0.0,
+      "brightness": 35.1,
+      "top_colors": [
+        {
+          "hex": "#630000",
+          "pct": 29.8
+        },
+        {
+          "hex": "#6D0000",
+          "pct": 22.7
+        },
+        {
+          "hex": "#490000",
+          "pct": 19.6
+        },
+        {
+          "hex": "#790001",
+          "pct": 15.7
+        },
+        {
+          "hex": "#8E0001",
+          "pct": 11.8
+        },
+        {
+          "hex": "#974147",
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 1,
+      "time_sec": 0.33,
+      "orig_frame": 10,
+      "diff_from_prev": 7.57,
+      "brightness": 34.4,
+      "top_colors": [
+        {
+          "hex": "#660001",
+          "pct": 27.5
+        },
+        {
+          "hex": "#570001",
+          "pct": 24.0
+        },
+        {
+          "hex": "#390000",
+          "pct": 20.7
+        },
+        {
+          "hex": "#700001",
+          "pct": 15.2
+        },
+        {
+          "hex": "#830002",
+          "pct": 10.4
+        },
+        {
+          "hex": "#AB7476",
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 2,
+      "time_sec": 0.67,
+      "orig_frame": 20,
+      "diff_from_prev": 8.84,
+      "brightness": 32.4,
+      "top_colors": [
+        {
+          "hex": "#4F0000",
+          "pct": 25.7
+        },
+        {
+          "hex": "#640000",
+          "pct": 24.2
+        },
+        {
+          "hex": "#270000",
+          "pct": 22.5
+        },
+        {
+          "hex": "#730001",
+          "pct": 13.8
+        },
+        {
+          "hex": "#870001",
+          "pct": 11.6
+        },
+        {
+          "hex": "#AB8182",
+          "pct": 2.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 3,
+      "time_sec": 1.0,
+      "orig_frame": 30,
+      "diff_from_prev": 62.57,
+      "brightness": 94.4,
+      "top_colors": [
+        {
+          "hex": "#6A4448",
+          "pct": 30.7
+        },
+        {
+          "hex": "#904049",
+          "pct": 28.9
+        },
+        {
+          "hex": "#B63846",
+          "pct": 21.3
+        },
+        {
+          "hex": "#784148",
+          "pct": 13.0
+        },
+        {
+          "hex": "#725D60",
+          "pct": 4.2
+        },
+        {
+          "hex": "#8E3B45",
+          "pct": 1.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 4,
+      "time_sec": 1.33,
+      "orig_frame": 40,
+      "diff_from_prev": 55.02,
+      "brightness": 41.3,
+      "top_colors": [
+        {
+          "hex": "#1D0000",
+          "pct": 24.9
+        },
+        {
+          "hex": "#4C0000",
+          "pct": 22.9
+        },
+        {
+          "hex": "#800002",
+          "pct": 21.2
+        },
+        {
+          "hex": "#A90002",
+          "pct": 15.6
+        },
+        {
+          "hex": "#C00002",
+          "pct": 12.1
+        },
+        {
+          "hex": "#B69799",
+          "pct": 3.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 5,
+      "time_sec": 1.67,
+      "orig_frame": 50,
+      "diff_from_prev": 19.54,
+      "brightness": 44.9,
+      "top_colors": [
+        {
+          "hex": "#9F0002",
+          "pct": 26.6
+        },
+        {
+          "hex": "#380000",
+          "pct": 23.2
+        },
+        {
+          "hex": "#770002",
+          "pct": 22.5
+        },
+        {
+          "hex": "#B30002",
+          "pct": 14.2
+        },
+        {
+          "hex": "#C20003",
+          "pct": 13.0
+        },
+        {
+          "hex": "#AE7476",
+          "pct": 0.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 6,
+      "time_sec": 2.0,
+      "orig_frame": 60,
+      "diff_from_prev": 187.8,
+      "brightness": 226.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.2
+        },
+        {
+          "hex": "#505050",
+          "pct": 7.8
+        },
+        {
+          "hex": "#4B4B4B",
+          "pct": 4.6
+        },
+        {
+          "hex": "#929292",
+          "pct": 3.2
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 2.5
+        },
+        {
+          "hex": "#5A5A5A",
+          "pct": 1.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 7,
+      "time_sec": 2.33,
+      "orig_frame": 70,
+      "diff_from_prev": 29.48,
+      "brightness": 247.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.9
+        },
+        {
+          "hex": "#484848",
+          "pct": 1.5
+        },
+        {
+          "hex": "#EBEBEB",
+          "pct": 1.3
+        },
+        {
+          "hex": "#A0A0A0",
+          "pct": 1.2
+        },
+        {
+          "hex": "#696969",
+          "pct": 1.1
+        },
+        {
+          "hex": "#525252",
+          "pct": 1.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 8,
+      "time_sec": 2.67,
+      "orig_frame": 80,
+      "diff_from_prev": 1.44,
+      "brightness": 247.8,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.1
+        },
+        {
+          "hex": "#494949",
+          "pct": 1.6
+        },
+        {
+          "hex": "#A6A6A6",
+          "pct": 1.3
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 1.2
+        },
+        {
+          "hex": "#6A6A6A",
+          "pct": 1.0
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 9,
+      "time_sec": 3.0,
+      "orig_frame": 90,
+      "diff_from_prev": 93.67,
+      "brightness": 165.7,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 56.3
+        },
+        {
+          "hex": "#560001",
+          "pct": 20.1
+        },
+        {
+          "hex": "#8E0002",
+          "pct": 20.0
+        },
+        {
+          "hex": "#A79293",
+          "pct": 2.1
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 1.4
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 10,
+      "time_sec": 3.33,
+      "orig_frame": 100,
+      "diff_from_prev": 142.95,
+      "brightness": 25.7,
+      "top_colors": [
+        {
+          "hex": "#610000",
+          "pct": 23.1
+        },
+        {
+          "hex": "#050000",
+          "pct": 21.5
+        },
+        {
+          "hex": "#2E0000",
+          "pct": 15.1
+        },
+        {
+          "hex": "#480000",
+          "pct": 14.5
+        },
+        {
+          "hex": "#7C0001",
+          "pct": 13.9
+        },
+        {
+          "hex": "#A10001",
+          "pct": 11.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 11,
+      "time_sec": 3.67,
+      "orig_frame": 110,
+      "diff_from_prev": 15.67,
+      "brightness": 37.5,
+      "top_colors": [
+        {
+          "hex": "#4D0000",
+          "pct": 30.4
+        },
+        {
+          "hex": "#650001",
+          "pct": 25.2
+        },
+        {
+          "hex": "#140000",
+          "pct": 15.1
+        },
+        {
+          "hex": "#760002",
+          "pct": 13.3
+        },
+        {
+          "hex": "#920002",
+          "pct": 10.4
+        },
+        {
+          "hex": "#B08F92",
+          "pct": 5.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 12,
+      "time_sec": 4.0,
+      "orig_frame": 120,
+      "diff_from_prev": 16.34,
+      "brightness": 37.6,
+      "top_colors": [
+        {
+          "hex": "#550001",
+          "pct": 24.3
+        },
+        {
+          "hex": "#640001",
+          "pct": 23.4
+        },
+        {
+          "hex": "#140000",
+          "pct": 19.5
+        },
+        {
+          "hex": "#6B0001",
+          "pct": 15.9
+        },
+        {
+          "hex": "#7F0002",
+          "pct": 11.2
+        },
+        {
+          "hex": "#B59699",
+          "pct": 5.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 13,
+      "time_sec": 4.33,
+      "orig_frame": 130,
+      "diff_from_prev": 3.86,
+      "brightness": 40.2,
+      "top_colors": [
+        {
+          "hex": "#6F0002",
+          "pct": 26.4
+        },
+        {
+          "hex": "#570001",
+          "pct": 21.9
+        },
+        {
+          "hex": "#110000",
+          "pct": 19.8
+        },
+        {
+          "hex": "#800003",
+          "pct": 15.1
+        },
+        {
+          "hex": "#930003",
+          "pct": 11.1
+        },
+        {
+          "hex": "#B8979A",
+          "pct": 5.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 14,
+      "time_sec": 4.67,
+      "orig_frame": 140,
+      "diff_from_prev": 5.24,
+      "brightness": 43.3,
+      "top_colors": [
+        {
+          "hex": "#750002",
+          "pct": 26.7
+        },
+        {
+          "hex": "#580001",
+          "pct": 20.8
+        },
+        {
+          "hex": "#120000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#960003",
+          "pct": 13.4
+        },
+        {
+          "hex": "#B40003",
+          "pct": 13.0
+        },
+        {
+          "hex": "#AA898B",
+          "pct": 6.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 15,
+      "time_sec": 5.0,
+      "orig_frame": 150,
+      "diff_from_prev": 8.94,
+      "brightness": 45.2,
+      "top_colors": [
+        {
+          "hex": "#770001",
+          "pct": 21.8
+        },
+        {
+          "hex": "#B40002",
+          "pct": 21.3
+        },
+        {
+          "hex": "#410000",
+          "pct": 17.1
+        },
+        {
+          "hex": "#110000",
+          "pct": 17.0
+        },
+        {
+          "hex": "#530000",
+          "pct": 15.8
+        },
+        {
+          "hex": "#BB9B9E",
+          "pct": 7.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 16,
+      "time_sec": 5.33,
+      "orig_frame": 160,
+      "diff_from_prev": 12.6,
+      "brightness": 46.3,
+      "top_colors": [
+        {
+          "hex": "#060000",
+          "pct": 24.5
+        },
+        {
+          "hex": "#3C0000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#800002",
+          "pct": 18.4
+        },
+        {
+          "hex": "#A80002",
+          "pct": 15.6
+        },
+        {
+          "hex": "#C40002",
+          "pct": 11.7
+        },
+        {
+          "hex": "#C0A4A6",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 17,
+      "time_sec": 5.67,
+      "orig_frame": 170,
+      "diff_from_prev": 6.7,
+      "brightness": 45.4,
+      "top_colors": [
+        {
+          "hex": "#080000",
+          "pct": 22.7
+        },
+        {
+          "hex": "#400000",
+          "pct": 22.0
+        },
+        {
+          "hex": "#990002",
+          "pct": 19.4
+        },
+        {
+          "hex": "#7C0001",
+          "pct": 17.3
+        },
+        {
+          "hex": "#B20002",
+          "pct": 10.3
+        },
+        {
+          "hex": "#BEA2A5",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 18,
+      "time_sec": 6.0,
+      "orig_frame": 180,
+      "diff_from_prev": 5.72,
+      "brightness": 45.9,
+      "top_colors": [
+        {
+          "hex": "#7D0002",
+          "pct": 22.6
+        },
+        {
+          "hex": "#A50002",
+          "pct": 22.0
+        },
+        {
+          "hex": "#080000",
+          "pct": 21.0
+        },
+        {
+          "hex": "#520000",
+          "pct": 15.1
+        },
+        {
+          "hex": "#380000",
+          "pct": 11.2
+        },
+        {
+          "hex": "#C2A5A7",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 19,
+      "time_sec": 6.33,
+      "orig_frame": 190,
+      "diff_from_prev": 16.42,
+      "brightness": 53.6,
+      "top_colors": [
+        {
+          "hex": "#060000",
+          "pct": 22.1
+        },
+        {
+          "hex": "#3E0000",
+          "pct": 20.4
+        },
+        {
+          "hex": "#770001",
+          "pct": 20.0
+        },
+        {
+          "hex": "#C2A2A5",
+          "pct": 13.4
+        },
+        {
+          "hex": "#9E0002",
+          "pct": 13.2
+        },
+        {
+          "hex": "#BA0002",
+          "pct": 11.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 20,
+      "time_sec": 6.67,
+      "orig_frame": 200,
+      "diff_from_prev": 19.07,
+      "brightness": 49.0,
+      "top_colors": [
+        {
+          "hex": "#730002",
+          "pct": 25.1
+        },
+        {
+          "hex": "#0C0000",
+          "pct": 22.2
+        },
+        {
+          "hex": "#4A0001",
+          "pct": 18.0
+        },
+        {
+          "hex": "#8F0003",
+          "pct": 15.0
+        },
+        {
+          "hex": "#C3A7AA",
+          "pct": 9.9
+        },
+        {
+          "hex": "#B20003",
+          "pct": 9.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 21,
+      "time_sec": 7.0,
+      "orig_frame": 210,
+      "diff_from_prev": 6.46,
+      "brightness": 45.2,
+      "top_colors": [
+        {
+          "hex": "#640000",
+          "pct": 26.7
+        },
+        {
+          "hex": "#3A0000",
+          "pct": 18.8
+        },
+        {
+          "hex": "#800001",
+          "pct": 17.4
+        },
+        {
+          "hex": "#100000",
+          "pct": 14.3
+        },
+        {
+          "hex": "#4B0000",
+          "pct": 12.7
+        },
+        {
+          "hex": "#C4A9AC",
+          "pct": 10.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 22,
+      "time_sec": 7.33,
+      "orig_frame": 220,
+      "diff_from_prev": 2.61,
+      "brightness": 44.9,
+      "top_colors": [
+        {
+          "hex": "#4C0000",
+          "pct": 30.2
+        },
+        {
+          "hex": "#6C0001",
+          "pct": 17.5
+        },
+        {
+          "hex": "#5F0001",
+          "pct": 16.9
+        },
+        {
+          "hex": "#140000",
+          "pct": 15.5
+        },
+        {
+          "hex": "#C2A8AB",
+          "pct": 10.2
+        },
+        {
+          "hex": "#7F0002",
+          "pct": 9.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 23,
+      "time_sec": 7.67,
+      "orig_frame": 230,
+      "diff_from_prev": 17.7,
+      "brightness": 61.9,
+      "top_colors": [
+        {
+          "hex": "#690001",
+          "pct": 24.4
+        },
+        {
+          "hex": "#570001",
+          "pct": 20.7
+        },
+        {
+          "hex": "#D4C0C2",
+          "pct": 16.3
+        },
+        {
+          "hex": "#100000",
+          "pct": 14.9
+        },
+        {
+          "hex": "#750002",
+          "pct": 12.7
+        },
+        {
+          "hex": "#8D0002",
+          "pct": 10.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 24,
+      "time_sec": 8.0,
+      "orig_frame": 240,
+      "diff_from_prev": 192.66,
+      "brightness": 254.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 98.7
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.3
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.3
+        },
+        {
+          "hex": "#DBDBDB",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.2
+        },
+        {
+          "hex": "#F6F6F6",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 25,
+      "time_sec": 8.33,
+      "orig_frame": 250,
+      "diff_from_prev": 3.79,
+      "brightness": 252.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.2
+        },
+        {
+          "hex": "#B7B0B1",
+          "pct": 0.8
+        },
+        {
+          "hex": "#602222",
+          "pct": 0.7
+        },
+        {
+          "hex": "#847A7A",
+          "pct": 0.6
+        },
+        {
+          "hex": "#EBEAEA",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FEFFFE",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 26,
+      "time_sec": 8.67,
+      "orig_frame": 260,
+      "diff_from_prev": 16.68,
+      "brightness": 238.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 88.9
+        },
+        {
+          "hex": "#810202",
+          "pct": 6.0
+        },
+        {
+          "hex": "#905457",
+          "pct": 2.0
+        },
+        {
+          "hex": "#E8E3E3",
+          "pct": 1.8
+        },
+        {
+          "hex": "#FFFFFD",
+          "pct": 0.7
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 0.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 27,
+      "time_sec": 9.0,
+      "orig_frame": 270,
+      "diff_from_prev": 10.77,
+      "brightness": 239.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 89.8
+        },
+        {
+          "hex": "#910000",
+          "pct": 5.1
+        },
+        {
+          "hex": "#DED2D3",
+          "pct": 2.0
+        },
+        {
+          "hex": "#853C3E",
+          "pct": 1.4
+        },
+        {
+          "hex": "#6D0101",
+          "pct": 0.9
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 28,
+      "time_sec": 9.33,
+      "orig_frame": 280,
+      "diff_from_prev": 3.53,
+      "brightness": 239.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 89.6
+        },
+        {
+          "hex": "#830101",
+          "pct": 5.7
+        },
+        {
+          "hex": "#883E41",
+          "pct": 1.9
+        },
+        {
+          "hex": "#DED3D5",
+          "pct": 1.4
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 29,
+      "time_sec": 9.67,
+      "orig_frame": 290,
+      "diff_from_prev": 205.88,
+      "brightness": 48.2,
+      "top_colors": [
+        {
+          "hex": "#7D0001",
+          "pct": 23.4
+        },
+        {
+          "hex": "#1B0000",
+          "pct": 23.2
+        },
+        {
+          "hex": "#540000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#990001",
+          "pct": 15.0
+        },
+        {
+          "hex": "#B90002",
+          "pct": 12.0
+        },
+        {
+          "hex": "#EAD3D3",
+          "pct": 6.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 30,
+      "time_sec": 10.0,
+      "orig_frame": 300,
+      "diff_from_prev": 17.42,
+      "brightness": 39.4,
+      "top_colors": [
+        {
+          "hex": "#170000",
+          "pct": 25.2
+        },
+        {
+          "hex": "#3E0000",
+          "pct": 21.9
+        },
+        {
+          "hex": "#720001",
+          "pct": 20.3
+        },
+        {
+          "hex": "#910001",
+          "pct": 17.3
+        },
+        {
+          "hex": "#B20002",
+          "pct": 11.1
+        },
+        {
+          "hex": "#DFC9C9",
+          "pct": 4.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 31,
+      "time_sec": 10.33,
+      "orig_frame": 310,
+      "diff_from_prev": 8.62,
+      "brightness": 34.2,
+      "top_colors": [
+        {
+          "hex": "#0A0000",
+          "pct": 28.4
+        },
+        {
+          "hex": "#680001",
+          "pct": 22.1
+        },
+        {
+          "hex": "#2F0000",
+          "pct": 19.3
+        },
+        {
+          "hex": "#8B0002",
+          "pct": 15.3
+        },
+        {
+          "hex": "#AA0002",
+          "pct": 11.4
+        },
+        {
+          "hex": "#B2999A",
+          "pct": 3.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 32,
+      "time_sec": 10.67,
+      "orig_frame": 320,
+      "diff_from_prev": 17.42,
+      "brightness": 45.9,
+      "top_colors": [
+        {
+          "hex": "#6F0001",
+          "pct": 23.7
+        },
+        {
+          "hex": "#1F0000",
+          "pct": 22.9
+        },
+        {
+          "hex": "#4C0000",
+          "pct": 19.3
+        },
+        {
+          "hex": "#880001",
+          "pct": 14.8
+        },
+        {
+          "hex": "#A40002",
+          "pct": 11.4
+        },
+        {
+          "hex": "#CCA9AA",
+          "pct": 7.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 33,
+      "time_sec": 11.0,
+      "orig_frame": 330,
+      "diff_from_prev": 14.9,
+      "brightness": 53.8,
+      "top_colors": [
+        {
+          "hex": "#6F0001",
+          "pct": 30.3
+        },
+        {
+          "hex": "#890002",
+          "pct": 19.0
+        },
+        {
+          "hex": "#4C0001",
+          "pct": 17.0
+        },
+        {
+          "hex": "#A20003",
+          "pct": 15.6
+        },
+        {
+          "hex": "#B70003",
+          "pct": 11.5
+        },
+        {
+          "hex": "#D6AEAF",
+          "pct": 6.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 34,
+      "time_sec": 11.33,
+      "orig_frame": 340,
+      "diff_from_prev": 8.6,
+      "brightness": 52.8,
+      "top_colors": [
+        {
+          "hex": "#B80002",
+          "pct": 23.8
+        },
+        {
+          "hex": "#690000",
+          "pct": 21.4
+        },
+        {
+          "hex": "#880001",
+          "pct": 19.2
+        },
+        {
+          "hex": "#6F0001",
+          "pct": 17.5
+        },
+        {
+          "hex": "#550000",
+          "pct": 12.6
+        },
+        {
+          "hex": "#D4A4A5",
+          "pct": 5.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 35,
+      "time_sec": 11.67,
+      "orig_frame": 350,
+      "diff_from_prev": 8.64,
+      "brightness": 54.7,
+      "top_colors": [
+        {
+          "hex": "#A70003",
+          "pct": 22.7
+        },
+        {
+          "hex": "#6A0001",
+          "pct": 19.6
+        },
+        {
+          "hex": "#670001",
+          "pct": 18.1
+        },
+        {
+          "hex": "#7A0002",
+          "pct": 17.8
+        },
+        {
+          "hex": "#520001",
+          "pct": 14.1
+        },
+        {
+          "hex": "#DBB5B5",
+          "pct": 7.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 36,
+      "time_sec": 12.0,
+      "orig_frame": 360,
+      "diff_from_prev": 11.83,
+      "brightness": 56.2,
+      "top_colors": [
+        {
+          "hex": "#660000",
+          "pct": 30.2
+        },
+        {
+          "hex": "#6F0001",
+          "pct": 16.3
+        },
+        {
+          "hex": "#4D0000",
+          "pct": 15.8
+        },
+        {
+          "hex": "#820002",
+          "pct": 14.2
+        },
+        {
+          "hex": "#970001",
+          "pct": 12.1
+        },
+        {
+          "hex": "#D49EA0",
+          "pct": 11.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 37,
+      "time_sec": 12.33,
+      "orig_frame": 370,
+      "diff_from_prev": 6.48,
+      "brightness": 58.0,
+      "top_colors": [
+        {
+          "hex": "#670001",
+          "pct": 30.6
+        },
+        {
+          "hex": "#850002",
+          "pct": 16.5
+        },
+        {
+          "hex": "#730001",
+          "pct": 15.6
+        },
+        {
+          "hex": "#4F0001",
+          "pct": 15.4
+        },
+        {
+          "hex": "#D8A9AA",
+          "pct": 11.5
+        },
+        {
+          "hex": "#9E0002",
+          "pct": 10.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 38,
+      "time_sec": 12.67,
+      "orig_frame": 380,
+      "diff_from_prev": 5.64,
+      "brightness": 57.4,
+      "top_colors": [
+        {
+          "hex": "#620001",
+          "pct": 25.4
+        },
+        {
+          "hex": "#740002",
+          "pct": 20.8
+        },
+        {
+          "hex": "#430001",
+          "pct": 18.6
+        },
+        {
+          "hex": "#A70003",
+          "pct": 11.9
+        },
+        {
+          "hex": "#8B0003",
+          "pct": 11.9
+        },
+        {
+          "hex": "#D7AAAB",
+          "pct": 11.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 39,
+      "time_sec": 13.0,
+      "orig_frame": 390,
+      "diff_from_prev": 11.07,
+      "brightness": 55.3,
+      "top_colors": [
+        {
+          "hex": "#6B0001",
+          "pct": 23.9
+        },
+        {
+          "hex": "#940002",
+          "pct": 19.4
+        },
+        {
+          "hex": "#280000",
+          "pct": 17.6
+        },
+        {
+          "hex": "#C69899",
+          "pct": 14.0
+        },
+        {
+          "hex": "#440001",
+          "pct": 12.8
+        },
+        {
+          "hex": "#560001",
+          "pct": 12.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 40,
+      "time_sec": 13.33,
+      "orig_frame": 400,
+      "diff_from_prev": 12.69,
+      "brightness": 57.3,
+      "top_colors": [
+        {
+          "hex": "#460000",
+          "pct": 20.4
+        },
+        {
+          "hex": "#6A0001",
+          "pct": 20.4
+        },
+        {
+          "hex": "#1A0000",
+          "pct": 20.2
+        },
+        {
+          "hex": "#CEA2A3",
+          "pct": 15.1
+        },
+        {
+          "hex": "#870001",
+          "pct": 12.7
+        },
+        {
+          "hex": "#AA0002",
+          "pct": 11.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 41,
+      "time_sec": 13.67,
+      "orig_frame": 410,
+      "diff_from_prev": 12.69,
+      "brightness": 61.1,
+      "top_colors": [
+        {
+          "hex": "#1C0000",
+          "pct": 22.3
+        },
+        {
+          "hex": "#860002",
+          "pct": 21.3
+        },
+        {
+          "hex": "#570001",
+          "pct": 16.9
+        },
+        {
+          "hex": "#D1A1A2",
+          "pct": 14.6
+        },
+        {
+          "hex": "#A10002",
+          "pct": 13.5
+        },
+        {
+          "hex": "#BB0003",
+          "pct": 11.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 42,
+      "time_sec": 14.0,
+      "orig_frame": 420,
+      "diff_from_prev": 8.33,
+      "brightness": 62.2,
+      "top_colors": [
+        {
+          "hex": "#7D0002",
+          "pct": 24.3
+        },
+        {
+          "hex": "#1A0000",
+          "pct": 23.6
+        },
+        {
+          "hex": "#A80003",
+          "pct": 18.3
+        },
+        {
+          "hex": "#490000",
+          "pct": 15.0
+        },
+        {
+          "hex": "#F0D9D9",
+          "pct": 11.4
+        },
+        {
+          "hex": "#A65154",
+          "pct": 7.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 43,
+      "time_sec": 14.33,
+      "orig_frame": 429,
+      "diff_from_prev": 21.23,
+      "brightness": 66.4,
+      "top_colors": [
+        {
+          "hex": "#7A0002",
+          "pct": 24.2
+        },
+        {
+          "hex": "#160000",
+          "pct": 19.6
+        },
+        {
+          "hex": "#AB0002",
+          "pct": 19.1
+        },
+        {
+          "hex": "#510001",
+          "pct": 16.3
+        },
+        {
+          "hex": "#F0D9DA",
+          "pct": 12.9
+        },
+        {
+          "hex": "#B06062",
+          "pct": 7.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 44,
+      "time_sec": 14.67,
+      "orig_frame": 440,
+      "diff_from_prev": 12.07,
+      "brightness": 73.8,
+      "top_colors": [
+        {
+          "hex": "#6E0001",
+          "pct": 27.9
+        },
+        {
+          "hex": "#BB0002",
+          "pct": 21.2
+        },
+        {
+          "hex": "#8E0002",
+          "pct": 16.2
+        },
+        {
+          "hex": "#410001",
+          "pct": 14.1
+        },
+        {
+          "hex": "#F2DCDC",
+          "pct": 13.0
+        },
+        {
+          "hex": "#B86063",
+          "pct": 7.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 45,
+      "time_sec": 15.0,
+      "orig_frame": 450,
+      "diff_from_prev": 16.79,
+      "brightness": 62.4,
+      "top_colors": [
+        {
+          "hex": "#690001",
+          "pct": 25.5
+        },
+        {
+          "hex": "#7B0002",
+          "pct": 18.2
+        },
+        {
+          "hex": "#460001",
+          "pct": 16.6
+        },
+        {
+          "hex": "#CD8F90",
+          "pct": 15.4
+        },
+        {
+          "hex": "#910003",
+          "pct": 14.4
+        },
+        {
+          "hex": "#AE0003",
+          "pct": 9.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 46,
+      "time_sec": 15.33,
+      "orig_frame": 459,
+      "diff_from_prev": 13.32,
+      "brightness": 61.7,
+      "top_colors": [
+        {
+          "hex": "#6D0001",
+          "pct": 28.2
+        },
+        {
+          "hex": "#420000",
+          "pct": 18.4
+        },
+        {
+          "hex": "#5F0001",
+          "pct": 18.0
+        },
+        {
+          "hex": "#840002",
+          "pct": 17.3
+        },
+        {
+          "hex": "#EDD2D1",
+          "pct": 11.3
+        },
+        {
+          "hex": "#AC5B5C",
+          "pct": 6.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 47,
+      "time_sec": 15.67,
+      "orig_frame": 470,
+      "diff_from_prev": 31.79,
+      "brightness": 36.9,
+      "top_colors": [
+        {
+          "hex": "#680000",
+          "pct": 26.3
+        },
+        {
+          "hex": "#5B0000",
+          "pct": 23.6
+        },
+        {
+          "hex": "#440000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#750001",
+          "pct": 14.5
+        },
+        {
+          "hex": "#900001",
+          "pct": 11.6
+        },
+        {
+          "hex": "#AE8182",
+          "pct": 2.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 48,
+      "time_sec": 16.0,
+      "orig_frame": 480,
+      "diff_from_prev": 10.38,
+      "brightness": 37.9,
+      "top_colors": [
+        {
+          "hex": "#680001",
+          "pct": 30.8
+        },
+        {
+          "hex": "#5C0001",
+          "pct": 21.1
+        },
+        {
+          "hex": "#450000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#740002",
+          "pct": 13.7
+        },
+        {
+          "hex": "#930002",
+          "pct": 12.0
+        },
+        {
+          "hex": "#B48789",
+          "pct": 2.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 49,
+      "time_sec": 16.33,
+      "orig_frame": 489,
+      "diff_from_prev": 7.72,
+      "brightness": 37.4,
+      "top_colors": [
+        {
+          "hex": "#6D0001",
+          "pct": 23.2
+        },
+        {
+          "hex": "#880001",
+          "pct": 21.9
+        },
+        {
+          "hex": "#3E0000",
+          "pct": 19.4
+        },
+        {
+          "hex": "#620000",
+          "pct": 18.7
+        },
+        {
+          "hex": "#560000",
+          "pct": 14.6
+        },
+        {
+          "hex": "#B57E81",
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 50,
+      "time_sec": 16.67,
+      "orig_frame": 500,
+      "diff_from_prev": 8.73,
+      "brightness": 40.3,
+      "top_colors": [
+        {
+          "hex": "#6B0001",
+          "pct": 25.5
+        },
+        {
+          "hex": "#380000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#570001",
+          "pct": 21.6
+        },
+        {
+          "hex": "#7A0002",
+          "pct": 16.3
+        },
+        {
+          "hex": "#910002",
+          "pct": 11.1
+        },
+        {
+          "hex": "#C8A2A4",
+          "pct": 3.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 51,
+      "time_sec": 17.0,
+      "orig_frame": 509,
+      "diff_from_prev": 7.33,
+      "brightness": 36.3,
+      "top_colors": [
+        {
+          "hex": "#490000",
+          "pct": 24.9
+        },
+        {
+          "hex": "#250000",
+          "pct": 22.1
+        },
+        {
+          "hex": "#630000",
+          "pct": 21.9
+        },
+        {
+          "hex": "#780001",
+          "pct": 16.4
+        },
+        {
+          "hex": "#940001",
+          "pct": 11.1
+        },
+        {
+          "hex": "#C8A8A9",
+          "pct": 3.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 52,
+      "time_sec": 17.33,
+      "orig_frame": 519,
+      "diff_from_prev": 13.18,
+      "brightness": 33.5,
+      "top_colors": [
+        {
+          "hex": "#990002",
+          "pct": 23.0
+        },
+        {
+          "hex": "#5D0001",
+          "pct": 22.9
+        },
+        {
+          "hex": "#120000",
+          "pct": 19.7
+        },
+        {
+          "hex": "#3A0000",
+          "pct": 15.7
+        },
+        {
+          "hex": "#280000",
+          "pct": 15.5
+        },
+        {
+          "hex": "#C7A4A5",
+          "pct": 3.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 53,
+      "time_sec": 17.67,
+      "orig_frame": 530,
+      "diff_from_prev": 17.09,
+      "brightness": 34.4,
+      "top_colors": [
+        {
+          "hex": "#750001",
+          "pct": 26.1
+        },
+        {
+          "hex": "#A60002",
+          "pct": 21.6
+        },
+        {
+          "hex": "#1D0000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#3A0000",
+          "pct": 16.0
+        },
+        {
+          "hex": "#520000",
+          "pct": 14.6
+        },
+        {
+          "hex": "#895357",
+          "pct": 1.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 54,
+      "time_sec": 18.0,
+      "orig_frame": 539,
+      "diff_from_prev": 8.3,
+      "brightness": 38.6,
+      "top_colors": [
+        {
+          "hex": "#5A0001",
+          "pct": 23.9
+        },
+        {
+          "hex": "#2C0000",
+          "pct": 23.6
+        },
+        {
+          "hex": "#830002",
+          "pct": 23.5
+        },
+        {
+          "hex": "#990002",
+          "pct": 16.3
+        },
+        {
+          "hex": "#B30002",
+          "pct": 11.2
+        },
+        {
+          "hex": "#A05459",
+          "pct": 1.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 55,
+      "time_sec": 18.33,
+      "orig_frame": 549,
+      "diff_from_prev": 11.07,
+      "brightness": 43.9,
+      "top_colors": [
+        {
+          "hex": "#670001",
+          "pct": 27.1
+        },
+        {
+          "hex": "#250001",
+          "pct": 22.4
+        },
+        {
+          "hex": "#920003",
+          "pct": 20.3
+        },
+        {
+          "hex": "#B60003",
+          "pct": 14.5
+        },
+        {
+          "hex": "#CA0003",
+          "pct": 13.8
+        },
+        {
+          "hex": "#C78486",
+          "pct": 1.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 56,
+      "time_sec": 18.67,
+      "orig_frame": 560,
+      "diff_from_prev": 7.15,
+      "brightness": 43.4,
+      "top_colors": [
+        {
+          "hex": "#6A0001",
+          "pct": 30.3
+        },
+        {
+          "hex": "#820002",
+          "pct": 22.5
+        },
+        {
+          "hex": "#370000",
+          "pct": 19.7
+        },
+        {
+          "hex": "#C20003",
+          "pct": 15.3
+        },
+        {
+          "hex": "#AA0003",
+          "pct": 10.3
+        },
+        {
+          "hex": "#C48486",
+          "pct": 1.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 57,
+      "time_sec": 19.0,
+      "orig_frame": 569,
+      "diff_from_prev": 68.84,
+      "brightness": 35.3,
+      "top_colors": [
+        {
+          "hex": "#0A2339",
+          "pct": 97.3
+        },
+        {
+          "hex": "#0A2338",
+          "pct": 1.2
+        },
+        {
+          "hex": "#6E7D89",
+          "pct": 0.7
+        },
+        {
+          "hex": "#09233A",
+          "pct": 0.5
+        },
+        {
+          "hex": "#092138",
+          "pct": 0.3
+        },
+        {
+          "hex": "#0C2338",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 58,
+      "time_sec": 19.33,
+      "orig_frame": 579,
+      "diff_from_prev": 3.7,
+      "brightness": 37.0,
+      "top_colors": [
+        {
+          "hex": "#0A2339",
+          "pct": 96.9
+        },
+        {
+          "hex": "#BAC0C6",
+          "pct": 1.5
+        },
+        {
+          "hex": "#092339",
+          "pct": 0.7
+        },
+        {
+          "hex": "#072036",
+          "pct": 0.4
+        },
+        {
+          "hex": "#0D2338",
+          "pct": 0.4
+        },
+        {
+          "hex": "#0A2337",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 59,
+      "time_sec": 19.67,
+      "orig_frame": 590,
+      "diff_from_prev": 5.75,
+      "brightness": 38.9,
+      "top_colors": [
+        {
+          "hex": "#0A2339",
+          "pct": 94.0
+        },
+        {
+          "hex": "#A6AEB6",
+          "pct": 2.6
+        },
+        {
+          "hex": "#061F35",
+          "pct": 1.4
+        },
+        {
+          "hex": "#0D2339",
+          "pct": 1.0
+        },
+        {
+          "hex": "#0A2338",
+          "pct": 0.8
+        },
+        {
+          "hex": "#092339",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 60,
+      "time_sec": 20.0,
+      "orig_frame": 599,
+      "diff_from_prev": 1.84,
+      "brightness": 38.9,
+      "top_colors": [
+        {
+          "hex": "#0A2339",
+          "pct": 94.0
+        },
+        {
+          "hex": "#A3ACB4",
+          "pct": 2.6
+        },
+        {
+          "hex": "#061F35",
+          "pct": 1.4
+        },
+        {
+          "hex": "#0B2338",
+          "pct": 1.0
+        },
+        {
+          "hex": "#0A2338",
+          "pct": 0.9
+        },
+        {
+          "hex": "#092339",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 61,
+      "time_sec": 20.33,
+      "orig_frame": 609,
+      "diff_from_prev": 42.52,
+      "brightness": 76.0,
+      "top_colors": [
+        {
+          "hex": "#125D69",
+          "pct": 93.7
+        },
+        {
+          "hex": "#8DB0B6",
+          "pct": 3.0
+        },
+        {
+          "hex": "#135D69",
+          "pct": 1.3
+        },
+        {
+          "hex": "#0D5965",
+          "pct": 1.3
+        },
+        {
+          "hex": "#115D69",
+          "pct": 0.4
+        },
+        {
+          "hex": "#125D67",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 62,
+      "time_sec": 20.67,
+      "orig_frame": 619,
+      "diff_from_prev": 4.71,
+      "brightness": 76.4,
+      "top_colors": [
+        {
+          "hex": "#125D6A",
+          "pct": 93.5
+        },
+        {
+          "hex": "#93B4BA",
+          "pct": 3.0
+        },
+        {
+          "hex": "#135D6A",
+          "pct": 1.4
+        },
+        {
+          "hex": "#0E5967",
+          "pct": 1.3
+        },
+        {
+          "hex": "#105D6A",
+          "pct": 0.6
+        },
+        {
+          "hex": "#125D68",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 63,
+      "time_sec": 21.0,
+      "orig_frame": 629,
+      "diff_from_prev": 11.99,
+      "brightness": 84.5,
+      "top_colors": [
+        {
+          "hex": "#125D69",
+          "pct": 65.8
+        },
+        {
+          "hex": "#125D6B",
+          "pct": 19.4
+        },
+        {
+          "hex": "#4F838C",
+          "pct": 10.3
+        },
+        {
+          "hex": "#23474D",
+          "pct": 2.5
+        },
+        {
+          "hex": "#115D6A",
+          "pct": 1.2
+        },
+        {
+          "hex": "#1F5D67",
+          "pct": 0.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 64,
+      "time_sec": 21.33,
+      "orig_frame": 639,
+      "diff_from_prev": 19.87,
+      "brightness": 84.1,
+      "top_colors": [
+        {
+          "hex": "#125D69",
+          "pct": 65.5
+        },
+        {
+          "hex": "#105D6A",
+          "pct": 17.5
+        },
+        {
+          "hex": "#54868F",
+          "pct": 9.7
+        },
+        {
+          "hex": "#214146",
+          "pct": 3.9
+        },
+        {
+          "hex": "#125D68",
+          "pct": 1.9
+        },
+        {
+          "hex": "#375D67",
+          "pct": 1.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 65,
+      "time_sec": 21.67,
+      "orig_frame": 649,
+      "diff_from_prev": 14.0,
+      "brightness": 83.7,
+      "top_colors": [
+        {
+          "hex": "#125D69",
+          "pct": 66.5
+        },
+        {
+          "hex": "#105D6A",
+          "pct": 19.6
+        },
+        {
+          "hex": "#4C828C",
+          "pct": 9.2
+        },
+        {
+          "hex": "#1C474F",
+          "pct": 2.3
+        },
+        {
+          "hex": "#125D68",
+          "pct": 1.3
+        },
+        {
+          "hex": "#325D66",
+          "pct": 1.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 66,
+      "time_sec": 22.0,
+      "orig_frame": 659,
+      "diff_from_prev": 3.48,
+      "brightness": 82.9,
+      "top_colors": [
+        {
+          "hex": "#125D69",
+          "pct": 66.1
+        },
+        {
+          "hex": "#125D6B",
+          "pct": 19.9
+        },
+        {
+          "hex": "#477F89",
+          "pct": 8.9
+        },
+        {
+          "hex": "#1C4850",
+          "pct": 2.5
+        },
+        {
+          "hex": "#105D6A",
+          "pct": 1.8
+        },
+        {
+          "hex": "#1E5D69",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 67,
+      "time_sec": 22.33,
+      "orig_frame": 669,
+      "diff_from_prev": 142.51,
+      "brightness": 224.1,
+      "top_colors": [
+        {
+          "hex": "#EDEBEC",
+          "pct": 89.5
+        },
+        {
+          "hex": "#407D8A",
+          "pct": 7.3
+        },
+        {
+          "hex": "#E7EDF1",
+          "pct": 1.4
+        },
+        {
+          "hex": "#F2EEF0",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EEEBEC",
+          "pct": 0.4
+        },
+        {
+          "hex": "#EDEBED",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 68,
+      "time_sec": 22.67,
+      "orig_frame": 679,
+      "diff_from_prev": 14.01,
+      "brightness": 233.8,
+      "top_colors": [
+        {
+          "hex": "#EDEBEC",
+          "pct": 95.1
+        },
+        {
+          "hex": "#8EB6CA",
+          "pct": 2.4
+        },
+        {
+          "hex": "#E7ECEF",
+          "pct": 0.9
+        },
+        {
+          "hex": "#F1EFF0",
+          "pct": 0.7
+        },
+        {
+          "hex": "#EEEBEC",
+          "pct": 0.5
+        },
+        {
+          "hex": "#EDEBEB",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 69,
+      "time_sec": 23.0,
+      "orig_frame": 689,
+      "diff_from_prev": 1.89,
+      "brightness": 233.2,
+      "top_colors": [
+        {
+          "hex": "#EDEBEC",
+          "pct": 93.9
+        },
+        {
+          "hex": "#8BB3C9",
+          "pct": 3.0
+        },
+        {
+          "hex": "#EDEBEB",
+          "pct": 1.0
+        },
+        {
+          "hex": "#F2EFF0",
+          "pct": 0.9
+        },
+        {
+          "hex": "#EEEBEC",
+          "pct": 0.9
+        },
+        {
+          "hex": "#E5EEF2",
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 70,
+      "time_sec": 23.33,
+      "orig_frame": 699,
+      "diff_from_prev": 201.62,
+      "brightness": 31.8,
+      "top_colors": [
+        {
+          "hex": "#000000",
+          "pct": 81.8
+        },
+        {
+          "hex": "#EFEAEC",
+          "pct": 5.9
+        },
+        {
+          "hex": "#EDECED",
+          "pct": 5.9
+        },
+        {
+          "hex": "#7F5B1F",
+          "pct": 3.3
+        },
+        {
+          "hex": "#010002",
+          "pct": 2.4
+        },
+        {
+          "hex": "#000002",
+          "pct": 0.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 71,
+      "time_sec": 23.67,
+      "orig_frame": 709,
+      "diff_from_prev": 35.78,
+      "brightness": 4.0,
+      "top_colors": [
+        {
+          "hex": "#000000",
+          "pct": 94.4
+        },
+        {
+          "hex": "#B47815",
+          "pct": 1.5
+        },
+        {
+          "hex": "#F7A614",
+          "pct": 1.3
+        },
+        {
+          "hex": "#3A260A",
+          "pct": 1.2
+        },
+        {
+          "hex": "#010002",
+          "pct": 1.0
+        },
+        {
+          "hex": "#000002",
+          "pct": 0.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 72,
+      "time_sec": 24.0,
+      "orig_frame": 719,
+      "diff_from_prev": 5.18,
+      "brightness": 2.9,
+      "top_colors": [
+        {
+          "hex": "#000000",
+          "pct": 95.9
+        },
+        {
+          "hex": "#312009",
+          "pct": 1.3
+        },
+        {
+          "hex": "#F3A314",
+          "pct": 1.0
+        },
+        {
+          "hex": "#A26D13",
+          "pct": 1.0
+        },
+        {
+          "hex": "#010000",
+          "pct": 0.4
+        },
+        {
+          "hex": "#000002",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 73,
+      "time_sec": 24.33,
+      "orig_frame": 729,
+      "diff_from_prev": 2.86,
+      "brightness": 2.9,
+      "top_colors": [
+        {
+          "hex": "#000000",
+          "pct": 95.9
+        },
+        {
+          "hex": "#332209",
+          "pct": 1.2
+        },
+        {
+          "hex": "#A46D12",
+          "pct": 1.0
+        },
+        {
+          "hex": "#F2A314",
+          "pct": 1.0
+        },
+        {
+          "hex": "#010000",
+          "pct": 0.5
+        },
+        {
+          "hex": "#000002",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 74,
+      "time_sec": 24.67,
+      "orig_frame": 739,
+      "diff_from_prev": 2.52,
+      "brightness": 2.9,
+      "top_colors": [
+        {
+          "hex": "#000000",
+          "pct": 95.9
+        },
+        {
+          "hex": "#332209",
+          "pct": 1.3
+        },
+        {
+          "hex": "#F3A414",
+          "pct": 1.0
+        },
+        {
+          "hex": "#A46D13",
+          "pct": 1.0
+        },
+        {
+          "hex": "#020002",
+          "pct": 0.5
+        },
+        {
+          "hex": "#000002",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 75,
+      "time_sec": 25.0,
+      "orig_frame": 749,
+      "diff_from_prev": 39.22,
+      "brightness": 38.5,
+      "top_colors": [
+        {
+          "hex": "#630000",
+          "pct": 24.6
+        },
+        {
+          "hex": "#3A0000",
+          "pct": 20.9
+        },
+        {
+          "hex": "#720001",
+          "pct": 15.7
+        },
+        {
+          "hex": "#9E0001",
+          "pct": 13.4
+        },
+        {
+          "hex": "#BC0002",
+          "pct": 12.9
+        },
+        {
+          "hex": "#820001",
+          "pct": 12.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 76,
+      "time_sec": 25.33,
+      "orig_frame": 759,
+      "diff_from_prev": 56.42,
+      "brightness": 88.0,
+      "top_colors": [
+        {
+          "hex": "#7C0002",
+          "pct": 19.9
+        },
+        {
+          "hex": "#5C0001",
+          "pct": 19.4
+        },
+        {
+          "hex": "#FFFEFE",
+          "pct": 18.7
+        },
+        {
+          "hex": "#A90002",
+          "pct": 17.8
+        },
+        {
+          "hex": "#2C0000",
+          "pct": 16.6
+        },
+        {
+          "hex": "#D7B4B8",
+          "pct": 7.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 77,
+      "time_sec": 25.67,
+      "orig_frame": 769,
+      "diff_from_prev": 19.16,
+      "brightness": 98.7,
+      "top_colors": [
+        {
+          "hex": "#FFFEFE",
+          "pct": 23.0
+        },
+        {
+          "hex": "#570000",
+          "pct": 19.5
+        },
+        {
+          "hex": "#7C0001",
+          "pct": 18.9
+        },
+        {
+          "hex": "#AA0002",
+          "pct": 16.3
+        },
+        {
+          "hex": "#2A0000",
+          "pct": 13.6
+        },
+        {
+          "hex": "#D6ACB0",
+          "pct": 8.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 78,
+      "time_sec": 26.0,
+      "orig_frame": 779,
+      "diff_from_prev": 35.27,
+      "brightness": 106.3,
+      "top_colors": [
+        {
+          "hex": "#FFFEFF",
+          "pct": 26.2
+        },
+        {
+          "hex": "#7E0002",
+          "pct": 17.5
+        },
+        {
+          "hex": "#570001",
+          "pct": 16.8
+        },
+        {
+          "hex": "#A60002",
+          "pct": 16.1
+        },
+        {
+          "hex": "#2F0000",
+          "pct": 14.2
+        },
+        {
+          "hex": "#D0A4A8",
+          "pct": 9.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 79,
+      "time_sec": 26.33,
+      "orig_frame": 789,
+      "diff_from_prev": 22.42,
+      "brightness": 111.5,
+      "top_colors": [
+        {
+          "hex": "#FFFEFF",
+          "pct": 27.3
+        },
+        {
+          "hex": "#8A0002",
+          "pct": 17.3
+        },
+        {
+          "hex": "#630001",
+          "pct": 15.6
+        },
+        {
+          "hex": "#B30002",
+          "pct": 15.3
+        },
+        {
+          "hex": "#2E0000",
+          "pct": 14.5
+        },
+        {
+          "hex": "#D1A8AB",
+          "pct": 10.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 80,
+      "time_sec": 26.67,
+      "orig_frame": 799,
+      "diff_from_prev": 37.1,
+      "brightness": 90.8,
+      "top_colors": [
+        {
+          "hex": "#5D0001",
+          "pct": 21.6
+        },
+        {
+          "hex": "#FDFCFC",
+          "pct": 20.0
+        },
+        {
+          "hex": "#A20002",
+          "pct": 18.6
+        },
+        {
+          "hex": "#780002",
+          "pct": 16.6
+        },
+        {
+          "hex": "#340000",
+          "pct": 14.7
+        },
+        {
+          "hex": "#C99BA0",
+          "pct": 8.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 81,
+      "time_sec": 27.0,
+      "orig_frame": 809,
+      "diff_from_prev": 15.87,
+      "brightness": 89.4,
+      "top_colors": [
+        {
+          "hex": "#640000",
+          "pct": 21.9
+        },
+        {
+          "hex": "#790001",
+          "pct": 20.3
+        },
+        {
+          "hex": "#FDFCFC",
+          "pct": 19.1
+        },
+        {
+          "hex": "#9C0001",
+          "pct": 16.0
+        },
+        {
+          "hex": "#430000",
+          "pct": 14.4
+        },
+        {
+          "hex": "#CB9A9E",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 82,
+      "time_sec": 27.33,
+      "orig_frame": 819,
+      "diff_from_prev": 4.62,
+      "brightness": 91.9,
+      "top_colors": [
+        {
+          "hex": "#620001",
+          "pct": 20.2
+        },
+        {
+          "hex": "#FDFBFC",
+          "pct": 19.8
+        },
+        {
+          "hex": "#7D0002",
+          "pct": 18.9
+        },
+        {
+          "hex": "#A80002",
+          "pct": 16.9
+        },
+        {
+          "hex": "#4C0001",
+          "pct": 16.0
+        },
+        {
+          "hex": "#C9969A",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 83,
+      "time_sec": 27.67,
+      "orig_frame": 829,
+      "diff_from_prev": 4.19,
+      "brightness": 87.9,
+      "top_colors": [
+        {
+          "hex": "#6E0001",
+          "pct": 20.7
+        },
+        {
+          "hex": "#FDFBFC",
+          "pct": 19.8
+        },
+        {
+          "hex": "#570000",
+          "pct": 17.7
+        },
+        {
+          "hex": "#8D0001",
+          "pct": 16.8
+        },
+        {
+          "hex": "#410000",
+          "pct": 16.7
+        },
+        {
+          "hex": "#C7969A",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 84,
+      "time_sec": 28.0,
+      "orig_frame": 839,
+      "diff_from_prev": 2.11,
+      "brightness": 87.9,
+      "top_colors": [
+        {
+          "hex": "#6C0001",
+          "pct": 20.4
+        },
+        {
+          "hex": "#FDFBFC",
+          "pct": 19.8
+        },
+        {
+          "hex": "#5B0001",
+          "pct": 17.6
+        },
+        {
+          "hex": "#850002",
+          "pct": 17.4
+        },
+        {
+          "hex": "#460000",
+          "pct": 16.6
+        },
+        {
+          "hex": "#C7969A",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 85,
+      "time_sec": 28.33,
+      "orig_frame": 849,
+      "diff_from_prev": 77.24,
+      "brightness": 127.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 34.3
+        },
+        {
+          "hex": "#670000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#9B0001",
+          "pct": 14.5
+        },
+        {
+          "hex": "#7B0001",
+          "pct": 12.3
+        },
+        {
+          "hex": "#D8B3B7",
+          "pct": 9.7
+        },
+        {
+          "hex": "#550000",
+          "pct": 9.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 86,
+      "time_sec": 28.67,
+      "orig_frame": 859,
+      "diff_from_prev": 20.4,
+      "brightness": 133.7,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.9
+        },
+        {
+          "hex": "#590001",
+          "pct": 29.9
+        },
+        {
+          "hex": "#970002",
+          "pct": 24.2
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 7.8
+        },
+        {
+          "hex": "#D5ABAF",
+          "pct": 7.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 87,
+      "time_sec": 29.0,
+      "orig_frame": 869,
+      "diff_from_prev": 4.94,
+      "brightness": 133.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.9
+        },
+        {
+          "hex": "#520000",
+          "pct": 27.7
+        },
+        {
+          "hex": "#8C0001",
+          "pct": 25.9
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 7.9
+        },
+        {
+          "hex": "#D6B1B3",
+          "pct": 7.4
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 88,
+      "time_sec": 29.33,
+      "orig_frame": 879,
+      "diff_from_prev": 4.53,
+      "brightness": 131.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.9
+        },
+        {
+          "hex": "#8D0002",
+          "pct": 27.8
+        },
+        {
+          "hex": "#3F0000",
+          "pct": 25.9
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 7.9
+        },
+        {
+          "hex": "#D0B0B3",
+          "pct": 7.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 89,
+      "time_sec": 29.67,
+      "orig_frame": 889,
+      "diff_from_prev": 3.99,
+      "brightness": 130.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.9
+        },
+        {
+          "hex": "#8F0001",
+          "pct": 27.3
+        },
+        {
+          "hex": "#340000",
+          "pct": 26.3
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 7.8
+        },
+        {
+          "hex": "#CCB0B3",
+          "pct": 7.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 90,
+      "time_sec": 30.0,
+      "orig_frame": 899,
+      "diff_from_prev": 30.23,
+      "brightness": 123.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.8
+        },
+        {
+          "hex": "#720001",
+          "pct": 16.9
+        },
+        {
+          "hex": "#4F0000",
+          "pct": 13.7
+        },
+        {
+          "hex": "#260000",
+          "pct": 13.0
+        },
+        {
+          "hex": "#930003",
+          "pct": 12.1
+        },
+        {
+          "hex": "#D1B2B5",
+          "pct": 10.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 91,
+      "time_sec": 30.33,
+      "orig_frame": 909,
+      "diff_from_prev": 24.6,
+      "brightness": 126.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.2
+        },
+        {
+          "hex": "#B90003",
+          "pct": 15.1
+        },
+        {
+          "hex": "#650001",
+          "pct": 14.8
+        },
+        {
+          "hex": "#8F0002",
+          "pct": 14.0
+        },
+        {
+          "hex": "#2D0000",
+          "pct": 12.4
+        },
+        {
+          "hex": "#D6ADB1",
+          "pct": 10.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 92,
+      "time_sec": 30.67,
+      "orig_frame": 919,
+      "diff_from_prev": 5.87,
+      "brightness": 130.2,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.2
+        },
+        {
+          "hex": "#720001",
+          "pct": 18.6
+        },
+        {
+          "hex": "#CB0002",
+          "pct": 16.0
+        },
+        {
+          "hex": "#A30002",
+          "pct": 11.4
+        },
+        {
+          "hex": "#D9ADB1",
+          "pct": 10.8
+        },
+        {
+          "hex": "#410001",
+          "pct": 10.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 93,
+      "time_sec": 31.0,
+      "orig_frame": 929,
+      "diff_from_prev": 2.39,
+      "brightness": 128.8,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.2
+        },
+        {
+          "hex": "#6C0001",
+          "pct": 19.4
+        },
+        {
+          "hex": "#C10002",
+          "pct": 15.5
+        },
+        {
+          "hex": "#8F0002",
+          "pct": 11.4
+        },
+        {
+          "hex": "#D7ADB1",
+          "pct": 10.8
+        },
+        {
+          "hex": "#450000",
+          "pct": 9.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 94,
+      "time_sec": 31.33,
+      "orig_frame": 939,
+      "diff_from_prev": 3.8,
+      "brightness": 125.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.2
+        },
+        {
+          "hex": "#660000",
+          "pct": 17.7
+        },
+        {
+          "hex": "#9B0003",
+          "pct": 14.4
+        },
+        {
+          "hex": "#760002",
+          "pct": 13.0
+        },
+        {
+          "hex": "#D5AEB1",
+          "pct": 10.8
+        },
+        {
+          "hex": "#440000",
+          "pct": 10.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 95,
+      "time_sec": 31.67,
+      "orig_frame": 949,
+      "diff_from_prev": 2.02,
+      "brightness": 125.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.2
+        },
+        {
+          "hex": "#650001",
+          "pct": 17.6
+        },
+        {
+          "hex": "#8C0002",
+          "pct": 14.7
+        },
+        {
+          "hex": "#6F0001",
+          "pct": 14.6
+        },
+        {
+          "hex": "#D5ADB1",
+          "pct": 10.8
+        },
+        {
+          "hex": "#510001",
+          "pct": 9.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 96,
+      "time_sec": 32.0,
+      "orig_frame": 959,
+      "diff_from_prev": 28.69,
+      "brightness": 151.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 36.3
+        },
+        {
+          "hex": "#5C0000",
+          "pct": 22.8
+        },
+        {
+          "hex": "#790001",
+          "pct": 19.8
+        },
+        {
+          "hex": "#F2E5E6",
+          "pct": 9.5
+        },
+        {
+          "hex": "#AE666B",
+          "pct": 6.1
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 5.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 97,
+      "time_sec": 32.33,
+      "orig_frame": 969,
+      "diff_from_prev": 103.17,
+      "brightness": 251.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.0
+        },
+        {
+          "hex": "#B15256",
+          "pct": 2.1
+        },
+        {
+          "hex": "#FFFEFF",
+          "pct": 1.8
+        },
+        {
+          "hex": "#FFFFFD",
+          "pct": 1.2
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 1.1
+        },
+        {
+          "hex": "#F5EAEC",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 98,
+      "time_sec": 32.67,
+      "orig_frame": 979,
+      "diff_from_prev": 2.1,
+      "brightness": 251.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 96.0
+        },
+        {
+          "hex": "#A02D30",
+          "pct": 1.7
+        },
+        {
+          "hex": "#DEB8BB",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FFFFFD",
+          "pct": 0.7
+        },
+        {
+          "hex": "#FDFBFC",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 99,
+      "time_sec": 33.0,
+      "orig_frame": 989,
+      "diff_from_prev": 4.09,
+      "brightness": 254.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 99.3
+        },
+        {
+          "hex": "#AD494F",
+          "pct": 0.3
+        },
+        {
+          "hex": "#D5A3A6",
+          "pct": 0.2
+        },
+        {
+          "hex": "#F3E6E7",
+          "pct": 0.1
+        },
+        {
+          "hex": "#FFFFFD",
+          "pct": 0.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 100,
+      "time_sec": 33.33,
+      "orig_frame": 999,
+      "diff_from_prev": 6.26,
+      "brightness": 248.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.0
+        },
+        {
+          "hex": "#940E10",
+          "pct": 2.5
+        },
+        {
+          "hex": "#C88689",
+          "pct": 1.2
+        },
+        {
+          "hex": "#F0E1E2",
+          "pct": 1.0
+        },
+        {
+          "hex": "#FEFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 101,
+      "time_sec": 33.67,
+      "orig_frame": 1009,
+      "diff_from_prev": 0.0,
+      "brightness": 248.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.0
+        },
+        {
+          "hex": "#940E10",
+          "pct": 2.5
+        },
+        {
+          "hex": "#C88689",
+          "pct": 1.2
+        },
+        {
+          "hex": "#F0E1E2",
+          "pct": 1.0
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 102,
+      "time_sec": 34.0,
+      "orig_frame": 1019,
+      "diff_from_prev": 0.03,
+      "brightness": 248.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.0
+        },
+        {
+          "hex": "#8C0000",
+          "pct": 1.7
+        },
+        {
+          "hex": "#C88689",
+          "pct": 1.1
+        },
+        {
+          "hex": "#F0E1E2",
+          "pct": 1.0
+        },
+        {
+          "hex": "#9B1D1F",
+          "pct": 0.9
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 103,
+      "time_sec": 34.33,
+      "orig_frame": 1029,
+      "diff_from_prev": 5.63,
+      "brightness": 252.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.2
+        },
+        {
+          "hex": "#A02B2E",
+          "pct": 1.2
+        },
+        {
+          "hex": "#D29DA0",
+          "pct": 0.8
+        },
+        {
+          "hex": "#F5EBEC",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 104,
+      "time_sec": 34.67,
+      "orig_frame": 1039,
+      "diff_from_prev": 1.48,
+      "brightness": 252.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.2
+        },
+        {
+          "hex": "#A02B2D",
+          "pct": 1.2
+        },
+        {
+          "hex": "#D3A0A2",
+          "pct": 0.7
+        },
+        {
+          "hex": "#F4EAEB",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 105,
+      "time_sec": 35.0,
+      "orig_frame": 1049,
+      "diff_from_prev": 0.0,
+      "brightness": 252.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.2
+        },
+        {
+          "hex": "#A02B2D",
+          "pct": 1.2
+        },
+        {
+          "hex": "#D3A0A2",
+          "pct": 0.7
+        },
+        {
+          "hex": "#F4EAEB",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 106,
+      "time_sec": 35.33,
+      "orig_frame": 1059,
+      "diff_from_prev": 211.41,
+      "brightness": 40.6,
+      "top_colors": [
+        {
+          "hex": "#660001",
+          "pct": 23.4
+        },
+        {
+          "hex": "#4D0001",
+          "pct": 22.9
+        },
+        {
+          "hex": "#310000",
+          "pct": 20.1
+        },
+        {
+          "hex": "#7B0002",
+          "pct": 13.0
+        },
+        {
+          "hex": "#7B373B",
+          "pct": 10.7
+        },
+        {
+          "hex": "#A40002",
+          "pct": 10.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 107,
+      "time_sec": 35.67,
+      "orig_frame": 1069,
+      "diff_from_prev": 20.39,
+      "brightness": 36.9,
+      "top_colors": [
+        {
+          "hex": "#660001",
+          "pct": 24.0
+        },
+        {
+          "hex": "#530001",
+          "pct": 21.5
+        },
+        {
+          "hex": "#360000",
+          "pct": 20.8
+        },
+        {
+          "hex": "#730001",
+          "pct": 14.7
+        },
+        {
+          "hex": "#890002",
+          "pct": 10.8
+        },
+        {
+          "hex": "#763336",
+          "pct": 8.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 108,
+      "time_sec": 36.0,
+      "orig_frame": 1079,
+      "diff_from_prev": 13.04,
+      "brightness": 35.5,
+      "top_colors": [
+        {
+          "hex": "#5E0001",
+          "pct": 22.8
+        },
+        {
+          "hex": "#4E0001",
+          "pct": 20.0
+        },
+        {
+          "hex": "#320000",
+          "pct": 19.2
+        },
+        {
+          "hex": "#6A0001",
+          "pct": 18.2
+        },
+        {
+          "hex": "#7C0001",
+          "pct": 11.6
+        },
+        {
+          "hex": "#783437",
+          "pct": 8.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 109,
+      "time_sec": 36.33,
+      "orig_frame": 1089,
+      "diff_from_prev": 15.06,
+      "brightness": 37.0,
+      "top_colors": [
+        {
+          "hex": "#500001",
+          "pct": 24.9
+        },
+        {
+          "hex": "#660001",
+          "pct": 22.6
+        },
+        {
+          "hex": "#2F0000",
+          "pct": 19.0
+        },
+        {
+          "hex": "#760001",
+          "pct": 13.8
+        },
+        {
+          "hex": "#8F0002",
+          "pct": 11.4
+        },
+        {
+          "hex": "#793639",
+          "pct": 8.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 110,
+      "time_sec": 36.67,
+      "orig_frame": 1099,
+      "diff_from_prev": 17.88,
+      "brightness": 42.6,
+      "top_colors": [
+        {
+          "hex": "#750003",
+          "pct": 26.4
+        },
+        {
+          "hex": "#580001",
+          "pct": 22.9
+        },
+        {
+          "hex": "#350001",
+          "pct": 21.8
+        },
+        {
+          "hex": "#C10004",
+          "pct": 13.4
+        },
+        {
+          "hex": "#7A3538",
+          "pct": 8.2
+        },
+        {
+          "hex": "#9B0003",
+          "pct": 7.4
+        }
+      ]
+    },
+    {
+      "sample_idx": 111,
+      "time_sec": 37.0,
+      "orig_frame": 1109,
+      "diff_from_prev": 15.14,
+      "brightness": 43.1,
+      "top_colors": [
+        {
+          "hex": "#610001",
+          "pct": 25.2
+        },
+        {
+          "hex": "#7C0002",
+          "pct": 24.9
+        },
+        {
+          "hex": "#320001",
+          "pct": 21.8
+        },
+        {
+          "hex": "#CB0002",
+          "pct": 13.9
+        },
+        {
+          "hex": "#AA0002",
+          "pct": 7.1
+        },
+        {
+          "hex": "#753135",
+          "pct": 7.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 112,
+      "time_sec": 37.33,
+      "orig_frame": 1119,
+      "diff_from_prev": 19.49,
+      "brightness": 46.6,
+      "top_colors": [
+        {
+          "hex": "#620001",
+          "pct": 25.4
+        },
+        {
+          "hex": "#800002",
+          "pct": 23.4
+        },
+        {
+          "hex": "#280000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#C20003",
+          "pct": 12.9
+        },
+        {
+          "hex": "#A50003",
+          "pct": 12.1
+        },
+        {
+          "hex": "#C0A4A5",
+          "pct": 4.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 113,
+      "time_sec": 37.67,
+      "orig_frame": 1129,
+      "diff_from_prev": 18.65,
+      "brightness": 47.6,
+      "top_colors": [
+        {
+          "hex": "#600001",
+          "pct": 23.6
+        },
+        {
+          "hex": "#260001",
+          "pct": 22.9
+        },
+        {
+          "hex": "#8B0003",
+          "pct": 21.9
+        },
+        {
+          "hex": "#A80003",
+          "pct": 14.2
+        },
+        {
+          "hex": "#C10003",
+          "pct": 12.9
+        },
+        {
+          "hex": "#D2AAAC",
+          "pct": 4.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 114,
+      "time_sec": 38.0,
+      "orig_frame": 1139,
+      "diff_from_prev": 17.72,
+      "brightness": 43.4,
+      "top_colors": [
+        {
+          "hex": "#620001",
+          "pct": 24.2
+        },
+        {
+          "hex": "#870002",
+          "pct": 23.8
+        },
+        {
+          "hex": "#2B0000",
+          "pct": 22.5
+        },
+        {
+          "hex": "#9F0002",
+          "pct": 14.3
+        },
+        {
+          "hex": "#B90002",
+          "pct": 12.1
+        },
+        {
+          "hex": "#D39093",
+          "pct": 3.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 115,
+      "time_sec": 38.33,
+      "orig_frame": 1149,
+      "diff_from_prev": 10.93,
+      "brightness": 40.8,
+      "top_colors": [
+        {
+          "hex": "#7D0002",
+          "pct": 24.7
+        },
+        {
+          "hex": "#570001",
+          "pct": 23.1
+        },
+        {
+          "hex": "#210001",
+          "pct": 22.5
+        },
+        {
+          "hex": "#9C0003",
+          "pct": 14.5
+        },
+        {
+          "hex": "#BF0003",
+          "pct": 12.4
+        },
+        {
+          "hex": "#CD8A8D",
+          "pct": 2.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 116,
+      "time_sec": 38.67,
+      "orig_frame": 1159,
+      "diff_from_prev": 11.63,
+      "brightness": 40.0,
+      "top_colors": [
+        {
+          "hex": "#5D0001",
+          "pct": 24.2
+        },
+        {
+          "hex": "#7A0002",
+          "pct": 22.4
+        },
+        {
+          "hex": "#2A0001",
+          "pct": 22.2
+        },
+        {
+          "hex": "#920003",
+          "pct": 17.8
+        },
+        {
+          "hex": "#AE0003",
+          "pct": 11.0
+        },
+        {
+          "hex": "#BD8487",
+          "pct": 2.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 117,
+      "time_sec": 39.0,
+      "orig_frame": 1169,
+      "diff_from_prev": 8.04,
+      "brightness": 38.0,
+      "top_colors": [
+        {
+          "hex": "#6E0001",
+          "pct": 27.8
+        },
+        {
+          "hex": "#2E0000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#550001",
+          "pct": 21.6
+        },
+        {
+          "hex": "#830003",
+          "pct": 15.5
+        },
+        {
+          "hex": "#AA0003",
+          "pct": 11.0
+        },
+        {
+          "hex": "#BA898B",
+          "pct": 2.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 118,
+      "time_sec": 39.33,
+      "orig_frame": 1179,
+      "diff_from_prev": 216.85,
+      "brightness": 254.8,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.7
+        },
+        {
+          "hex": "#FFFEFF",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FEFEFF",
+          "pct": 0.5
+        },
+        {
+          "hex": "#F3E5E9",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 119,
+      "time_sec": 39.67,
+      "orig_frame": 1189,
+      "diff_from_prev": 2.33,
+      "brightness": 252.8,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.9
+        },
+        {
+          "hex": "#CC8490",
+          "pct": 1.6
+        },
+        {
+          "hex": "#F4E6E8",
+          "pct": 1.2
+        },
+        {
+          "hex": "#FFFDFE",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 120,
+      "time_sec": 40.0,
+      "orig_frame": 1199,
+      "diff_from_prev": 5.04,
+      "brightness": 251.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.8
+        },
+        {
+          "hex": "#B0454E",
+          "pct": 1.8
+        },
+        {
+          "hex": "#DCAFB4",
+          "pct": 1.2
+        },
+        {
+          "hex": "#F6EBED",
+          "pct": 0.7
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 121,
+      "time_sec": 40.33,
+      "orig_frame": 1209,
+      "diff_from_prev": 5.8,
+      "brightness": 251.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.6
+        },
+        {
+          "hex": "#AA4246",
+          "pct": 1.9
+        },
+        {
+          "hex": "#DBB1B4",
+          "pct": 1.2
+        },
+        {
+          "hex": "#FAF4F5",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 122,
+      "time_sec": 40.67,
+      "orig_frame": 1219,
+      "diff_from_prev": 3.86,
+      "brightness": 251.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.9
+        },
+        {
+          "hex": "#B76065",
+          "pct": 1.1
+        },
+        {
+          "hex": "#9C2226",
+          "pct": 1.0
+        },
+        {
+          "hex": "#D9ACB0",
+          "pct": 0.9
+        },
+        {
+          "hex": "#F8F0F1",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.3
+        }
+      ]
+    },
+    {
+      "sample_idx": 123,
+      "time_sec": 41.0,
+      "orig_frame": 1229,
+      "diff_from_prev": 2.19,
+      "brightness": 251.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.9
+        },
+        {
+          "hex": "#AA4146",
+          "pct": 1.9
+        },
+        {
+          "hex": "#D9ACB0",
+          "pct": 1.1
+        },
+        {
+          "hex": "#F7EDEE",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 124,
+      "time_sec": 41.33,
+      "orig_frame": 1239,
+      "diff_from_prev": 4.45,
+      "brightness": 251.7,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 95.3
+        },
+        {
+          "hex": "#C6737F",
+          "pct": 1.9
+        },
+        {
+          "hex": "#E0ACB3",
+          "pct": 1.6
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.7
+        },
+        {
+          "hex": "#F7EBED",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 125,
+      "time_sec": 41.67,
+      "orig_frame": 1249,
+      "diff_from_prev": 5.45,
+      "brightness": 252.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.3
+        },
+        {
+          "hex": "#AA4044",
+          "pct": 1.3
+        },
+        {
+          "hex": "#D6A5A7",
+          "pct": 0.6
+        },
+        {
+          "hex": "#F9F2F3",
+          "pct": 0.5
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 126,
+      "time_sec": 42.0,
+      "orig_frame": 1259,
+      "diff_from_prev": 0.02,
+      "brightness": 252.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.4
+        },
+        {
+          "hex": "#A94043",
+          "pct": 1.2
+        },
+        {
+          "hex": "#D5A3A5",
+          "pct": 0.6
+        },
+        {
+          "hex": "#F9F1F2",
+          "pct": 0.5
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 127,
+      "time_sec": 42.33,
+      "orig_frame": 1269,
+      "diff_from_prev": 0.0,
+      "brightness": 252.4,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 97.4
+        },
+        {
+          "hex": "#A94043",
+          "pct": 1.2
+        },
+        {
+          "hex": "#D5A3A5",
+          "pct": 0.6
+        },
+        {
+          "hex": "#F9F1F2",
+          "pct": 0.5
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 128,
+      "time_sec": 42.67,
+      "orig_frame": 1279,
+      "diff_from_prev": 91.46,
+      "brightness": 161.0,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 56.1
+        },
+        {
+          "hex": "#3A0000",
+          "pct": 21.7
+        },
+        {
+          "hex": "#860002",
+          "pct": 19.7
+        },
+        {
+          "hex": "#BE7B7E",
+          "pct": 1.7
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.8
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 129,
+      "time_sec": 43.0,
+      "orig_frame": 1289,
+      "diff_from_prev": 110.38,
+      "brightness": 65.6,
+      "top_colors": [
+        {
+          "hex": "#B70003",
+          "pct": 26.9
+        },
+        {
+          "hex": "#840002",
+          "pct": 20.8
+        },
+        {
+          "hex": "#6A0001",
+          "pct": 15.5
+        },
+        {
+          "hex": "#720001",
+          "pct": 14.1
+        },
+        {
+          "hex": "#4B0001",
+          "pct": 13.8
+        },
+        {
+          "hex": "#DA7D85",
+          "pct": 8.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 130,
+      "time_sec": 43.33,
+      "orig_frame": 1299,
+      "diff_from_prev": 28.98,
+      "brightness": 63.6,
+      "top_colors": [
+        {
+          "hex": "#B30003",
+          "pct": 22.8
+        },
+        {
+          "hex": "#7C0002",
+          "pct": 18.7
+        },
+        {
+          "hex": "#650001",
+          "pct": 16.7
+        },
+        {
+          "hex": "#6C0001",
+          "pct": 16.5
+        },
+        {
+          "hex": "#4C0001",
+          "pct": 14.7
+        },
+        {
+          "hex": "#DEB3B6",
+          "pct": 10.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 131,
+      "time_sec": 43.67,
+      "orig_frame": 1309,
+      "diff_from_prev": 9.89,
+      "brightness": 63.1,
+      "top_colors": [
+        {
+          "hex": "#640001",
+          "pct": 27.8
+        },
+        {
+          "hex": "#720001",
+          "pct": 19.3
+        },
+        {
+          "hex": "#4E0000",
+          "pct": 16.5
+        },
+        {
+          "hex": "#8F0003",
+          "pct": 12.5
+        },
+        {
+          "hex": "#A80003",
+          "pct": 12.1
+        },
+        {
+          "hex": "#E2CCCD",
+          "pct": 11.7
+        }
+      ]
+    },
+    {
+      "sample_idx": 132,
+      "time_sec": 44.0,
+      "orig_frame": 1319,
+      "diff_from_prev": 16.02,
+      "brightness": 73.8,
+      "top_colors": [
+        {
+          "hex": "#620000",
+          "pct": 25.5
+        },
+        {
+          "hex": "#E8D8D9",
+          "pct": 17.3
+        },
+        {
+          "hex": "#6D0001",
+          "pct": 16.3
+        },
+        {
+          "hex": "#500000",
+          "pct": 15.5
+        },
+        {
+          "hex": "#7F0002",
+          "pct": 14.6
+        },
+        {
+          "hex": "#930001",
+          "pct": 10.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 133,
+      "time_sec": 44.33,
+      "orig_frame": 1329,
+      "diff_from_prev": 155.87,
+      "brightness": 229.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 87.0
+        },
+        {
+          "hex": "#A10002",
+          "pct": 7.3
+        },
+        {
+          "hex": "#690001",
+          "pct": 4.5
+        },
+        {
+          "hex": "#DBC1C1",
+          "pct": 0.6
+        },
+        {
+          "hex": "#FFFFFD",
+          "pct": 0.5
+        },
+        {
+          "hex": "#FDFFFC",
+          "pct": 0.0
+        }
+      ]
+    },
+    {
+      "sample_idx": 134,
+      "time_sec": 44.67,
+      "orig_frame": 1339,
+      "diff_from_prev": 25.0,
+      "brightness": 254.6,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 98.9
+        },
+        {
+          "hex": "#DCADB0",
+          "pct": 0.4
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.3
+        },
+        {
+          "hex": "#D8AEAF",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FFFFFC",
+          "pct": 0.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 135,
+      "time_sec": 45.0,
+      "orig_frame": 1349,
+      "diff_from_prev": 6.22,
+      "brightness": 249.2,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.0
+        },
+        {
+          "hex": "#A09FA0",
+          "pct": 2.3
+        },
+        {
+          "hex": "#D0D0D0",
+          "pct": 1.6
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 1.2
+        },
+        {
+          "hex": "#484849",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FDFFFF",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 136,
+      "time_sec": 45.33,
+      "orig_frame": 1359,
+      "diff_from_prev": 11.12,
+      "brightness": 249.2,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.0
+        },
+        {
+          "hex": "#9F9FA0",
+          "pct": 2.2
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 1.6
+        },
+        {
+          "hex": "#CECECE",
+          "pct": 1.5
+        },
+        {
+          "hex": "#49494A",
+          "pct": 1.2
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.5
+        }
+      ]
+    },
+    {
+      "sample_idx": 137,
+      "time_sec": 45.67,
+      "orig_frame": 1369,
+      "diff_from_prev": 5.37,
+      "brightness": 250.8,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.6
+        },
+        {
+          "hex": "#AEAEAF",
+          "pct": 1.5
+        },
+        {
+          "hex": "#D9D8D9",
+          "pct": 1.3
+        },
+        {
+          "hex": "#515152",
+          "pct": 1.2
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.9
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 0.6
+        }
+      ]
+    },
+    {
+      "sample_idx": 138,
+      "time_sec": 46.0,
+      "orig_frame": 1379,
+      "diff_from_prev": 6.13,
+      "brightness": 249.1,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 91.8
+        },
+        {
+          "hex": "#A1A1A2",
+          "pct": 2.3
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.9
+        },
+        {
+          "hex": "#CDCCCD",
+          "pct": 1.5
+        },
+        {
+          "hex": "#4A4A4A",
+          "pct": 1.2
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.2
+        }
+      ]
+    },
+    {
+      "sample_idx": 139,
+      "time_sec": 46.33,
+      "orig_frame": 1389,
+      "diff_from_prev": 0.2,
+      "brightness": 249.2,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.1
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 2.5
+        },
+        {
+          "hex": "#727273",
+          "pct": 2.5
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FFFFFC",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 140,
+      "time_sec": 46.67,
+      "orig_frame": 1399,
+      "diff_from_prev": 0.05,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.1
+        },
+        {
+          "hex": "#9C9C9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.9
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 1.7
+        },
+        {
+          "hex": "#464647",
+          "pct": 1.1
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.1
+        }
+      ]
+    },
+    {
+      "sample_idx": 141,
+      "time_sec": 47.0,
+      "orig_frame": 1409,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.1
+        },
+        {
+          "hex": "#727273",
+          "pct": 2.5
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 2.4
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 142,
+      "time_sec": 47.33,
+      "orig_frame": 1418,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.1
+        },
+        {
+          "hex": "#727273",
+          "pct": 2.5
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 2.4
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 143,
+      "time_sec": 47.67,
+      "orig_frame": 1429,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.1
+        },
+        {
+          "hex": "#727273",
+          "pct": 2.5
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 2.4
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.8
+        }
+      ]
+    },
+    {
+      "sample_idx": 144,
+      "time_sec": 48.0,
+      "orig_frame": 1439,
+      "diff_from_prev": 0.03,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 145,
+      "time_sec": 48.33,
+      "orig_frame": 1448,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 146,
+      "time_sec": 48.67,
+      "orig_frame": 1459,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 147,
+      "time_sec": 49.0,
+      "orig_frame": 1469,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 148,
+      "time_sec": 49.33,
+      "orig_frame": 1478,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    },
+    {
+      "sample_idx": 149,
+      "time_sec": 49.67,
+      "orig_frame": 1489,
+      "diff_from_prev": 0.0,
+      "brightness": 249.3,
+      "top_colors": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.3
+        },
+        {
+          "hex": "#9D9D9E",
+          "pct": 2.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.4
+        },
+        {
+          "hex": "#454546",
+          "pct": 1.1
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 1.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.9
+        }
+      ]
+    }
+  ]
+}

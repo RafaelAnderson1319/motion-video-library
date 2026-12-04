@@ -1,0 +1,775 @@
+{
+  "video_id": "V05_miracle_studios",
+  "title": "Miracle Studios — Getting Good at Editing (Editorial Brutalist Collage Reel)",
+  "specs": {
+    "width": 714,
+    "height": 1260,
+    "fps": 30,
+    "duration_sec": 15.1
+  },
+  "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel",
+  "color_palette": {
+    "backgrounds": [
+      "#000000",
+      "#090909",
+      "#EAEAEA",
+      "#D8D6D7",
+      "#BCB7B7",
+      "#8B8282",
+      "#5D595A",
+      "#1E2025"
+    ],
+    "primary": [
+      "#000000",
+      "#FFFFFF",
+      "#D8D6D7",
+      "#4F4F50"
+    ],
+    "accents": [
+      "#D90000",
+      "#7B2223",
+      "#641616",
+      "#7B0A0B",
+      "#4F1213",
+      "#D4E157"
+    ],
+    "text": [
+      "#FFFFFF",
+      "#FEFEFE",
+      "#090909",
+      "#4F4F50",
+      "#767676",
+      "#D7D7D7"
+    ],
+    "effects": [
+      "#F0F0F0",
+      "#7B7373",
+      "#929699",
+      "#0F0F10"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Deep cinematic male baritone voiceover, deliberate philosophical cadence, close-mic warmth with subtle compression and rhetorical pauses",
+    "music_genre": "Cinematic Emotional / Neoclassical Ambient Crescendo (piano, warm pads, swelling orchestral strings and epic synths)",
+    "bpm_estimate": 92,
+    "full_transcript": [
+      {
+        "t_start": 0.0,
+        "t_end": 1.35,
+        "text": "Getting good at editing",
+        "delivery": "Firm, grounded opening tone"
+      },
+      {
+        "t_start": 1.4,
+        "t_end": 2.95,
+        "text": "is not just about the skills.",
+        "delivery": "Reflective downward inflection emphasizing 'skills'"
+      },
+      {
+        "t_start": 3.05,
+        "t_end": 4.35,
+        "text": "It's about how you absorb",
+        "delivery": "Intimate, introspective delivery over dark void"
+      },
+      {
+        "t_start": 4.4,
+        "t_end": 5.75,
+        "text": "the things you see,",
+        "delivery": "Contemplative cadence paired with slow dolly-in"
+      },
+      {
+        "t_start": 5.8,
+        "t_end": 7.1,
+        "text": "either in movies",
+        "delivery": "Authoritative cinematic emphasis on 'movies'"
+      },
+      {
+        "t_start": 7.15,
+        "t_end": 8.75,
+        "text": "or in animated films.",
+        "delivery": "Slightly lighter, open phrasing on 'animated films'"
+      },
+      {
+        "t_start": 8.8,
+        "t_end": 10.55,
+        "text": "Studying the work of other people",
+        "delivery": "Building intensity matching orchestral crescendo"
+      },
+      {
+        "t_start": 10.6,
+        "t_end": 12.95,
+        "text": "and implementing it in your own ideas.",
+        "delivery": "Climactic, resonant, and inspiring resolution on 'your own ideas'"
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.0,
+        "type": "soft_sub_hit",
+        "trigger": "Opening reveal zoom-out on boulder and man"
+      },
+      {
+        "time_sec": 1.35,
+        "type": "editorial_whip_whoosh",
+        "trigger": "Continuous horizontal pan from Scene 1 poster to Scene 2 poster"
+      },
+      {
+        "time_sec": 2.98,
+        "type": "hard_bass_cut_impact",
+        "trigger": "Abrupt hard cut from light paper poster to black space void"
+      },
+      {
+        "time_sec": 4.38,
+        "type": "clean_shutter_hit",
+        "trigger": "High-contrast cut back to bright spotlight monolith scene"
+      },
+      {
+        "time_sec": 5.78,
+        "type": "short_transition_whoosh",
+        "trigger": "Cut into Breaking Bad dark-gray editorial poster"
+      },
+      {
+        "time_sec": 7.1,
+        "type": "fluid_pan_whoosh",
+        "trigger": "Continuous horizontal pan from Walter & Jesse to Nick & Judy"
+      },
+      {
+        "time_sec": 8.78,
+        "type": "electronic_shutter_impact",
+        "trigger": "Hard cut from light poster to black CCTV surveillance void"
+      },
+      {
+        "time_sec": 9.4,
+        "type": "mechanical_click_shutter",
+        "trigger": "Internal cut from CCTV tower to close-up diagonal CCTV cameras"
+      },
+      {
+        "time_sec": 10.58,
+        "type": "scifi_synth_whoosh",
+        "trigger": "Cut into futuristic cyborg profile scene"
+      },
+      {
+        "time_sec": 11.4,
+        "type": "micro_zoom_whoosh",
+        "trigger": "Dynamic lateral pan and zoom-in on cyborg visor profile"
+      },
+      {
+        "time_sec": 13.0,
+        "type": "cinematic_boom_reverb",
+        "trigger": "Hard cut to 'miracle studios' end card with musical resolution"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V05-01",
+      "name": "Swiss Paper Poster Canvas (Bright Radial Vignette)",
+      "description": "Light neutral gray paper-like editorial background functioning as an infinite horizontal poster wall with fine Swiss grid hairlines",
+      "lighting": "Soft centered overhead studio spotlight creating a smooth warm-gray radial vignette toward the corners",
+      "depth_layers": [
+        "vignetted paper canvas",
+        "pure red geometric anchors",
+        "high-contrast B&W photographic cutouts",
+        "editorial micro-typography and barcodes",
+        "foreground blurred display text / kinetic titles"
+      ],
+      "colors_hex": [
+        "#EAEAEA",
+        "#D8D6D7",
+        "#B1ABAB",
+        "#958B8A",
+        "#7B7373",
+        "#D90000"
+      ]
+    },
+    {
+      "id": "ENV-V05-02",
+      "name": "Deep Space Minimalist Void",
+      "description": "Pitch-black cosmic emptiness framing monochrome planetary curves and stark white geometric accents",
+      "lighting": "High-contrast orbital rim lighting on monochrome Earth and lunar arc against absolute black",
+      "depth_layers": [
+        "pure black void",
+        "lunar glowing edge",
+        "B&W Earth curvature",
+        "brutalist asterisk icon",
+        "foreground kinetic typography"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#0F0F10",
+        "#282828",
+        "#4B4B4B",
+        "#8F8F8F",
+        "#FEFEFE"
+      ]
+    },
+    {
+      "id": "ENV-V05-03",
+      "name": "Architectural Gallery Spotlight",
+      "description": "Bright minimal architectural backdrop with intense central halo light behind a towering black monolith and solitary figure",
+      "lighting": "Strong directional backlight / spotlight casting a crisp elongated shadow to the left on the textured monolith top",
+      "depth_layers": [
+        "bright spotlight wall",
+        "hairline UI frame and archival tags",
+        "black monolith pedestal with granular top",
+        "solitary male silhouette",
+        "centered minimal title"
+      ],
+      "colors_hex": [
+        "#F0F0F0",
+        "#D9D7D8",
+        "#BCB7B7",
+        "#8B8282",
+        "#211F1F",
+        "#000000"
+      ]
+    },
+    {
+      "id": "ENV-V05-04",
+      "name": "Shaded Cinema Poster Wall (Dark-Gray Editorial)",
+      "description": "Moody mid-to-dark gray continuous poster canvas connecting film and animation collage posters with dramatic crimson circles",
+      "lighting": "Soft central spotlight with heavy darkened vignette around the edges, gradually brightening during Scene 6",
+      "depth_layers": [
+        "shaded gray poster wall",
+        "crimson red circles and offset crosses",
+        "secondary character cutout (midground)",
+        "primary character cutout (foreground)",
+        "Dolby/editorial badges and Swiss typography"
+      ],
+      "colors_hex": [
+        "#B6B2B3",
+        "#8F8B8B",
+        "#787473",
+        "#5D595A",
+        "#090909",
+        "#7B0A0B",
+        "#D90000"
+      ]
+    },
+    {
+      "id": "ENV-V05-05",
+      "name": "Surveillance HUD Void",
+      "description": "Pure black technical void framed by thin white L-shaped viewfinder corners and a brutalist DISCOVER header badge",
+      "lighting": "Cool directional metallic highlights on B&W surveillance cameras emerging from pure darkness",
+      "depth_layers": [
+        "pure black void",
+        "viewfinder corner brackets and DISCOVER badge",
+        "white kinetic typography",
+        "foreground occluding CCTV cameras"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#0D0D0D",
+        "#373636",
+        "#848482",
+        "#FFFFFF",
+        "#D4E157"
+      ]
+    },
+    {
+      "id": "ENV-V05-06",
+      "name": "Sci-Fi Cybernetic Studio Void",
+      "description": "Absolute black futuristic space layered with giant low-contrast background typography and cool steel-blue rim highlights",
+      "lighting": "Clean cool-white key and specular rim lighting reflecting off the transparent helmet visor and metallic collar",
+      "depth_layers": [
+        "pure black void",
+        "giant scrolling gray ghost typography",
+        "cyborg/astronaut profile cutout",
+        "minimalist top-right UI dots and Next bar",
+        "foreground crisp white titles"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#111218",
+        "#1E2025",
+        "#4F4F50",
+        "#929699",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "ENV-V05-07",
+      "name": "Minimalist Black End Card",
+      "description": "Uninterrupted absolute black void dedicated exclusively to the studio wordmark",
+      "lighting": "Flat zero-ambient black with clean white emissive typography",
+      "depth_layers": [
+        "pure black canvas",
+        "centered white wordmark"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#D7D7D7",
+        "#FFFFFF"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V05-01",
+      "name": "Suit Man Crushed by Giant Boulder at Retro CRT Computer",
+      "category": "cutout",
+      "appearance": "High-contrast B&W photographic collage of a man in a dark suit sitting on a simple chair, crushed under a massive textured gray boulder on his shoulders while typing on a vintage CRT desktop monitor and keyboard",
+      "motion": "Revealed via smooth zoom-out/tilt-down (0.00s-0.40s), subtle parallax drift, then whip-panned off-screen left at 1.37s",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V05-02",
+      "name": "Swiss Red Geometric Anchors (Circles, Dotted Arc, Offset Rectangles, Hollow Crosses)",
+      "category": "graphic_shape",
+      "appearance": "Pure crimson red (#D90000) flat circles, dotted circular outline, solid rectangle with offset hairline border, and rotated hollow X-crosses",
+      "motion": "Parallax layer shifting slightly slower than foreground B&W cutouts during horizontal poster pans",
+      "scenes": [1, 2, 5, 6]
+    },
+    {
+      "id": "OBJ-V05-03",
+      "name": "Editorial Brutalist Micro-Graphics (Barcode, QR Code, Numbered Seal, Menu Bar, VHS-073 Tags)",
+      "category": "ui_mockup",
+      "appearance": "Dense print-poster metadata: horizontal barcode, square QR code, circular '2' stamp, vertical icon strip, pill badges ('CHRISTMAS SEASON', 'DECEMBER 2022'), fake blog menu bar, 'ARCH / VHS-073' tags, and flashing white glitch squares",
+      "motion": "Pinned to poster wall moving with camera pans; white glitch squares blink rapidly during Scene 2 (1.80s-2.40s)",
+      "scenes": [1, 2, 4, 5, 6]
+    },
+    {
+      "id": "OBJ-V05-04",
+      "name": "Anatomical Human Brain Cutout + Mini Color Brain Thumbnail",
+      "category": "cutout",
+      "appearance": "Detailed high-contrast B&W side-view human brain with soft drop shadow over red rectangle, paired with a small top-left square box showing a natural pinkish-toned mini brain",
+      "motion": "Slides in via horizontal pan from right, settles with subtle float, then executes quick vertical overshoot right before hard cut at 2.97s",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V05-05",
+      "name": "Monochrome Earth Curvature, Glowing Lunar Arc & Brutalist Asterisk",
+      "category": "cutout",
+      "appearance": "B&W orbital Earth photography with crisp cloud patterns at bottom-left, glowing curved rim at top-right, and thick white 8-point geometric asterisk at top-left",
+      "motion": "Earth rises smoothly from bottom-left while asterisk slides along top-left edge; all drift outward in parallax during final text zoom-in",
+      "scenes": [3]
+    },
+    {
+      "id": "OBJ-V05-06",
+      "name": "Black Monolith Pedestal & Solitary Back-View Silhouette",
+      "category": "cutout",
+      "appearance": "Tall matte-black rectangular monolith with granular light-gray concrete top surface; solitary suited man silhouette standing centered on top casting a long sharp diagonal shadow to the left",
+      "motion": "Continuous slow hypnotic dolly-in/zoom-in growing steadily across the frame from 4.40s to 5.77s",
+      "scenes": [4]
+    },
+    {
+      "id": "OBJ-V05-07",
+      "name": "Walter White & Jesse Pinkman B&W Cutouts (Breaking Bad)",
+      "category": "cutout",
+      "appearance": "High-contrast B&W layered portraits of Walter White (Heisenberg hat, glasses, goatee, dark jacket) in foreground left and Jesse Pinkman in midground right",
+      "motion": "Independent 3-plane horizontal parallax against crimson circle during gentle drift, followed by continuous whip-pan exit to the left at 7.10s",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V05-08",
+      "name": "Dolby Stereo Classic Cinema Logo",
+      "category": "logo",
+      "appearance": "Classic thin-bordered black '[DO] DOLBY STEREO' badge centered near top of poster",
+      "motion": "Locked to poster canvas, glides horizontally with the Breaking Bad layout",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V05-09",
+      "name": "Nick Wilde & Judy Hopps B&W Cutouts (Zootopia)",
+      "category": "cutout",
+      "appearance": "Monochrome converted 3D animated characters: Nick Wilde in patterned shirt and striped tie centered, with Judy Hopps in police uniform hugging his arm from the right",
+      "motion": "Revealed progressively via continuous horizontal pan from right (Nick first at 7.20s, Judy fully revealed by 7.80s) with gentle parallax drift",
+      "scenes": [6]
+    },
+    {
+      "id": "OBJ-V05-10",
+      "name": "DISCOVER Technical Header Badge & Viewfinder Frame",
+      "category": "ui_mockup",
+      "appearance": "Brutalist top badge with bold white 'DISCOVER', neon lime-yellow highlight strip (#D4E157), wireframe globe icon, micro-text 'Keep listening to go', and thin white corner L-brackets",
+      "motion": "Static HUD overlay anchored across both CCTV sub-scenes",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V05-11",
+      "name": "B&W CCTV Surveillance Cameras (Multi-Camera Tower & Diagonal Close-Up Pair)",
+      "category": "3d_object",
+      "appearance": "Metallic monochrome security cameras — first a symmetrical multi-camera pole with white directional arrows icon on top (8.80s-9.37s), then two large diagonal close-up CCTV cameras with subtle red housing detail (9.40s-10.57s)",
+      "motion": "Tower slides upward from bottom edge; close-up cameras pan and push diagonally up-left, physically occluding the word 'people' in foreground depth",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V05-12",
+      "name": "Futuristic Cyborg / Astronaut Woman in Transparent Helmet",
+      "category": "3d_object",
+      "appearance": "Hyper-detailed right-facing profile of a futuristic woman wearing a clear spherical helmet visor, intricate mechanical rear headgear with tiny amber LED, translucent temple HUD code patch, metallic white collar, and dark technical jacket with sleeve code ('5001 / 070 / 907')",
+      "motion": "Slides in from right (10.60s-11.20s), then undergoes dramatic lateral pan + zoom-in close-up framing on the left (11.40s-12.20s) followed by smooth stabilization",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V05-13",
+      "name": "Minimalist Sci-Fi Top-Right UI (Next Line & Overlapping Venn Circles)",
+      "category": "ui_mockup",
+      "appearance": "Thin white horizontal bar with micro 'Next' arrow button and two vertically overlapping translucent gray/white circles at top-right",
+      "motion": "Static UI anchor framing the futuristic cyborg composition",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V05-14",
+      "name": "Miracle Studios Wordmark",
+      "category": "logo",
+      "appearance": "Clean all-lowercase bold Swiss sans-serif wordmark 'miracle studios' in white with tight negative tracking",
+      "motion": "Smooth ease-out zoom-out (scale-down) from 13.00s to 14.00s, followed by clean static hold until 15.10s",
+      "scenes": [9]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V05-01",
+      "role": "Primary Kinetic Voice-Sync Title (Light-on-Dark / Over-Collage)",
+      "font_style": "Swiss Neo-Grotesque Sans-Serif (Helvetica Neue / Inter) mixing Regular/Medium smaller top line with Bold larger bottom line and tight negative tracking",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Word-by-word opacity ramp (dim gray #767676 brightening to pure white #FFFFFF) with subtle micro-slide/blur settle synchronized to voiceover",
+      "animation_out": "Hard cut, poster whip-pan exit, or accelerated zoom-in push",
+      "layering": "Foreground over cutouts (Scenes 1, 2, 3, 8) and midground occluded behind CCTV camera in Scene 7B"
+    },
+    {
+      "id": "TYP-V05-02",
+      "role": "Editorial Contrast Title (Dark-on-Light Poster)",
+      "font_style": "Swiss Sans-Serif pairing Fine/Light weight with Medium/Bold weight in asymmetric editorial lockups ('either / in movies', 'or animated / films', 'the thing you see')",
+      "color_hex": "#090909",
+      "animation_in": "Word-by-word fade-in from muted gray to deep black synchronized to narration",
+      "animation_out": "Clean fade-out (Scene 4 at 5.60s) or horizontal poster pan (Scenes 5-6)",
+      "layering": "Midground-foreground integrated directly into poster print hierarchy"
+    },
+    {
+      "id": "TYP-V05-03",
+      "role": "Giant Motion-Blurred / Ghost Background Ticker",
+      "font_style": "Oversized Heavy/Bold Sans-Serif ('SKILLS' in Scene 2 with heavy directional blur; stacked 'implementing' in Scene 8 in translucent charcoal gray)",
+      "color_hex": "#4F4F50",
+      "animation_in": "Continuous horizontal parallax scroll already in motion upon scene entry",
+      "animation_out": "Hard cut with scene change",
+      "layering": "Deep background behind subjects (Scene 8) or blurred bottom ticker layer (Scene 2)"
+    },
+    {
+      "id": "TYP-V05-04",
+      "role": "Brutalist Micro-Poster Metadata",
+      "font_style": "Tiny uppercase/lowercase technical Swiss sans-serif and monospace-like labels ('ARCH / VHS-073', 'OHH BABY', '# PORTAFOLIO', 'ALEX D'ANGELIS')",
+      "color_hex": "#090909",
+      "animation_in": "Static print texture moving organically with poster canvas",
+      "animation_out": "Exits with poster pan or cut",
+      "layering": "Background/surface layer printed onto poster margins"
+    },
+    {
+      "id": "TYP-V05-05",
+      "role": "End Card Studio Wordmark",
+      "font_style": "All-lowercase Swiss Sans-Serif Medium-Bold with tight kerning ('miracle studios')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Instant hard-cut appearance into smooth continuous scale-down ease-out (13.00s-14.00s)",
+      "animation_out": "Static hold to end of video (15.10s)",
+      "layering": "Sole centered foreground element on pure black"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V05-01",
+      "subject": "Suited Man Carrying Giant Boulder at Computer (Scene 1)",
+      "expression_state": "Severely hunched posture (~45° forward bend), head pressed downward under massive rock, face shadowed, eyes fixed down on keyboard while hands type mechanically",
+      "expression_motion": "Static photographic cutout whose physical sense of crushing weight is heightened by opening zoom-out and subtle boulder-to-circle parallax",
+      "emotional_meaning": "Exhaustion, technical overload, and the heavy grind of mechanical video editing",
+      "time_range": "0.00s - 1.37s"
+    },
+    {
+      "id": "EXP-V05-02",
+      "subject": "Solitary Man Silhouette on Black Monolith (Scene 4)",
+      "expression_state": "Back-facing rigid upright stance, arms still at sides, solitary gaze facing bright open horizon with elongated shadow cast left",
+      "expression_motion": "Total bodily stillness juxtaposed with continuous hypnotic slow dolly-in camera movement",
+      "emotional_meaning": "Silent contemplation, critical detachment, and deep visual observation",
+      "time_range": "4.40s - 5.77s"
+    },
+    {
+      "id": "EXP-V05-03",
+      "subject": "Walter White / Heisenberg — Breaking Bad (Scene 5)",
+      "expression_state": "Stern, penetrating glare, heavily furrowed brows behind glasses, clenched jaw, tight closed mouth, sharp facial wrinkles accentuated by high-contrast B&W",
+      "expression_motion": "Foreground parallax glide sweeps his intense gaze laterally across the frame with imposing authority",
+      "emotional_meaning": "Dramatic gravity, tension, and mastery of live-action cinema storytelling",
+      "time_range": "5.80s - 7.10s"
+    },
+    {
+      "id": "EXP-V05-04",
+      "subject": "Jesse Pinkman — Breaking Bad (Scene 5)",
+      "expression_state": "Suspicious, guarded sidelong glance, slightly knitted brow, serious closed lips positioned three-quarters behind Walter's shoulder",
+      "expression_motion": "Midground parallax trails slightly behind Walter's layer, visually reinforcing mentor-apprentice tension",
+      "emotional_meaning": "Cautious alertness, emotional vulnerability, and dramatic subtext",
+      "time_range": "5.80s - 7.10s"
+    },
+    {
+      "id": "EXP-V05-05",
+      "subject": "Nick Wilde — Zootopia (Scene 6)",
+      "expression_state": "Confident, sly half-smirk, relaxed half-lidded eyes, upright ears, effortless charming posture",
+      "expression_motion": "First character revealed by the continuous horizontal pan from right, instantly breaking the dark tension of Scene 5",
+      "emotional_meaning": "Charisma, playfulness, and clever character design in animated films",
+      "time_range": "7.10s - 8.77s"
+    },
+    {
+      "id": "EXP-V05-06",
+      "subject": "Judy Hopps — Zootopia (Scene 6)",
+      "expression_state": "Euphoric open-mouthed grin, eyes tightly squeezed shut in joyful arcs, head leaning affectionately into Nick while hugging his arm tightly",
+      "expression_motion": "Progressively uncovered on the right side by the fluid horizontal camera pan (7.20s-7.80s), creating a warm emotional payoff beat",
+      "emotional_meaning": "Pure joy, exuberance, and expressive emotional clarity of animation",
+      "time_range": "7.20s - 8.77s"
+    },
+    {
+      "id": "EXP-V05-07",
+      "subject": "Futuristic Cyborg / Astronaut Woman in Transparent Visor (Scene 8)",
+      "expression_state": "Serene, focused right-facing profile, calm steady gaze looking directly forward toward the words 'in your own ideas', relaxed lips and poised chin",
+      "expression_motion": "Enters from right then receives a dramatic lateral pan and zoom-in close-up (11.40s-12.20s) revealing human calm inside high-tech armor",
+      "emotional_meaning": "Visionary clarity, synthesis of technical craft and original human creativity",
+      "time_range": "10.60s - 12.97s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V05-01",
+      "name": "Opening Reveal Zoom-Out & Tilt-Down",
+      "category": "camera",
+      "description": "Camera pulls back and tilts down slightly to reveal the full desk, CRT computer, and suited man crushed beneath the boulder",
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1) (fast ease-out)",
+      "duration_sec": 0.4,
+      "time_range": "0.00s - 0.40s"
+    },
+    {
+      "id": "MOT-V05-02",
+      "name": "Infinite Poster-Wall Horizontal Whip-Pan",
+      "category": "transition",
+      "description": "Continuous horizontal lateral pan connecting adjacent Swiss editorial posters on one seamless wall canvas (Scene 1 -> Scene 2 and Scene 5 -> Scene 6) with subtle multi-layer parallax",
+      "easing": "cubic-bezier(0.76, 0, 0.24, 1) (snappy ease-in-out)",
+      "duration_sec": 0.45,
+      "time_range": "1.20s - 1.65s; 7.00s - 7.45s"
+    },
+    {
+      "id": "MOT-V05-03",
+      "name": "Blurred Giant Background Ticker Scroll",
+      "category": "text",
+      "description": "Oversized background display text ('SKILLS' in Scene 2, stacked 'implementing' in Scene 8) glides continuously left in deep parallax",
+      "easing": "linear / slight ease-out",
+      "duration_sec": 1.6,
+      "time_range": "1.37s - 2.97s; 10.60s - 12.97s"
+    },
+    {
+      "id": "MOT-V05-04",
+      "name": "High-Contrast Luminance Hard Cut",
+      "category": "transition",
+      "description": "Abrupt percussive cut flipping instantly between bright editorial paper (~130-154 brightness) and pure black void (~2-11 brightness)",
+      "easing": "instantaneous (0-frame cut)",
+      "duration_sec": 0.03,
+      "time_range": "2.97s; 4.37s; 8.77s; 12.97s"
+    },
+    {
+      "id": "MOT-V05-05",
+      "name": "Cosmic Outward Parallax & Text Zoom-In",
+      "category": "camera",
+      "description": "Earth and asterisk drift smoothly while the final phrase 'it's about how / you absorb' scales up toward viewer right before the hard cut",
+      "easing": "ease-in",
+      "duration_sec": 0.5,
+      "time_range": "3.85s - 4.35s"
+    },
+    {
+      "id": "MOT-V05-06",
+      "name": "Monolith Slow Contemplative Dolly-In",
+      "category": "camera",
+      "description": "Steady, uninterrupted slow zoom-in toward the solitary silhouette atop the black pedestal",
+      "easing": "linear",
+      "duration_sec": 1.37,
+      "time_range": "4.40s - 5.77s"
+    },
+    {
+      "id": "MOT-V05-07",
+      "name": "Multi-Layer Character Parallax Drift",
+      "category": "object",
+      "description": "Background crimson circle, midground character, and foreground character drift horizontally at distinct velocities to simulate 2.5D depth",
+      "easing": "linear / gentle ease-out",
+      "duration_sec": 1.3,
+      "time_range": "5.80s - 7.10s; 7.40s - 8.77s"
+    },
+    {
+      "id": "MOT-V05-08",
+      "name": "CCTV Tower Slide-Up & Diagonal Foreground Occlusion Pan",
+      "category": "object",
+      "description": "Multi-camera CCTV tower rises from bottom (8.80s-9.37s), followed by close-up CCTV pair sweeping diagonally up-left across the frame and physically overlapping the word 'people'",
+      "easing": "ease-out into linear drift",
+      "duration_sec": 1.77,
+      "time_range": "8.80s - 10.57s"
+    },
+    {
+      "id": "MOT-V05-09",
+      "name": "Cyborg Lateral Pan & Close-Up Zoom-In",
+      "category": "camera",
+      "description": "Cyborg enters from right, then camera pans right and zooms tightly into her transparent helmet profile on the left half of frame to spotlight 'in your own ideas'",
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1) (smooth cinematic ease-out)",
+      "duration_sec": 1.1,
+      "time_range": "11.30s - 12.40s"
+    },
+    {
+      "id": "MOT-V05-10",
+      "name": "End Card Wordmark Gentle Scale-Down",
+      "category": "text",
+      "description": "'miracle studios' logo smoothly zooms out from prominent scale to refined resting size and holds still",
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1) (long ease-out)",
+      "duration_sec": 1.0,
+      "time_range": "13.00s - 14.00s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 1.37,
+      "f_start": 0,
+      "f_end": 41,
+      "environment_id": "ENV-V05-01",
+      "narration": "Getting good at editing",
+      "on_screen_text": "getting good / at editing",
+      "elements": [
+        "OBJ-V05-01",
+        "OBJ-V05-02",
+        "OBJ-V05-03"
+      ],
+      "movements": "Opening zoom-out/tilt-down reveal (0.00s-0.40s), gentle drift during word-by-word reveal, continuous horizontal whip-pan right into Scene 2",
+      "expressions": "EXP-V05-01: Suited man bent ~45° under massive rock, head down, mechanically typing at retro CRT computer (exhaustion/heavy grind)",
+      "transition_out": "Continuous horizontal whip-pan across infinite poster wall"
+    },
+    {
+      "scene_no": 2,
+      "t_start": 1.37,
+      "t_end": 2.97,
+      "f_start": 41,
+      "f_end": 89,
+      "environment_id": "ENV-V05-01",
+      "narration": "is not just about the skills.",
+      "on_screen_text": "it's not about / the skills (+ giant blurred 'SKILLS' bottom ticker)",
+      "elements": [
+        "OBJ-V05-04",
+        "OBJ-V05-02",
+        "OBJ-V05-03"
+      ],
+      "movements": "Horizontal pan ease-out arrival, giant blurred 'SKILLS' scrolls across bottom, flashing white glitch squares (1.80s-2.40s), vertical overshoot lift at 2.80s",
+      "expressions": "No human face — clinical anatomical brain acts as cold visual metaphor for pure technical skill",
+      "transition_out": "Abrupt high-contrast hard cut to pure black void"
+    },
+    {
+      "scene_no": 3,
+      "t_start": 3.0,
+      "t_end": 4.37,
+      "f_start": 90,
+      "f_end": 131,
+      "environment_id": "ENV-V05-02",
+      "narration": "It's about how you absorb",
+      "on_screen_text": "it's about how / you absorb",
+      "elements": [
+        "OBJ-V05-05"
+      ],
+      "movements": "Monochrome Earth rises from bottom-left with gentle cosmic parallax; white text brightens word-by-word and zooms in at 4.00s-4.20s as planetary edges recede",
+      "expressions": "Abstract cosmic scale — visual breath shifting focus inward to perception",
+      "transition_out": "Explosive luminance hard cut to bright spotlight scene (diff=143.72)"
+    },
+    {
+      "scene_no": 4,
+      "t_start": 4.4,
+      "t_end": 5.77,
+      "f_start": 132,
+      "f_end": 173,
+      "environment_id": "ENV-V05-03",
+      "narration": "the things you see,",
+      "on_screen_text": "the thing you see",
+      "elements": [
+        "OBJ-V05-06",
+        "OBJ-V05-03"
+      ],
+      "movements": "Continuous hypnotic slow dolly-in toward the monolith and solitary silhouette; black text fades in word-by-word above head and cleanly fades out at 5.60s",
+      "expressions": "EXP-V05-02: Solitary upright silhouette seen from behind atop monolith with long diagonal shadow (deep silent contemplation)",
+      "transition_out": "Percussive cut to shaded Breaking Bad cinema poster"
+    },
+    {
+      "scene_no": 5,
+      "t_start": 5.8,
+      "t_end": 7.1,
+      "f_start": 174,
+      "f_end": 213,
+      "environment_id": "ENV-V05-04",
+      "narration": "either in movies",
+      "on_screen_text": "either / in movies (+ DOLBY STEREO & VHS-073)",
+      "elements": [
+        "OBJ-V05-07",
+        "OBJ-V05-08",
+        "OBJ-V05-02",
+        "OBJ-V05-03"
+      ],
+      "movements": "3-plane horizontal parallax drift separating crimson circle, Jesse, and Walter; accelerates into continuous horizontal whip-pan right at 7.00s",
+      "expressions": "EXP-V05-03 (Walter White stern furrowed glare) & EXP-V05-04 (Jesse Pinkman guarded sidelong tension)",
+      "transition_out": "Continuous horizontal whip-pan across shaded poster wall"
+    },
+    {
+      "scene_no": 6,
+      "t_start": 7.1,
+      "t_end": 8.77,
+      "f_start": 213,
+      "f_end": 263,
+      "environment_id": "ENV-V05-04",
+      "narration": "or in animated films.",
+      "on_screen_text": "or animated / films (+ poster credits & hashtags)",
+      "elements": [
+        "OBJ-V05-09",
+        "OBJ-V05-02",
+        "OBJ-V05-03"
+      ],
+      "movements": "Fluid horizontal pan arrival revealing Nick Wilde first (7.20s) then uncovering Judy Hopps hugging him (7.40s-7.80s), continuing with gentle parallax drift and brightening center light",
+      "expressions": "EXP-V05-05 (Nick Wilde confident sly smirk) & EXP-V05-06 (Judy Hopps eyes-closed euphoric open grin and tight hug)",
+      "transition_out": "Hard cut to pure black CCTV surveillance void (diff=100.29)"
+    },
+    {
+      "scene_no": 7,
+      "t_start": 8.8,
+      "t_end": 10.57,
+      "f_start": 264,
+      "f_end": 317,
+      "environment_id": "ENV-V05-05",
+      "narration": "Studying the work of other people",
+      "on_screen_text": "studying the / the work (8.80s-9.37s) -> of other / people (9.40s-10.57s) + DISCOVER badge",
+      "elements": [
+        "OBJ-V05-10",
+        "OBJ-V05-11"
+      ],
+      "movements": "Sub-scene 7A: multi-camera CCTV pole slides upward from bottom edge; internal cut at 9.40s to Sub-scene 7B: diagonal close-up CCTV pair pans and pushes up-left, physically occluding 'people'",
+      "expressions": "Mechanical surveillance gaze — multiple camera lenses personifying active analytical observation",
+      "transition_out": "Hard cut within black void to futuristic cyborg profile"
+    },
+    {
+      "scene_no": 8,
+      "t_start": 10.6,
+      "t_end": 12.97,
+      "f_start": 318,
+      "f_end": 389,
+      "environment_id": "ENV-V05-06",
+      "narration": "and implementing it in your own ideas.",
+      "on_screen_text": "and / implementing it (10.60s-11.60s) -> in your own / ideas (11.80s-12.97s) + giant gray background 'implementing'",
+      "elements": [
+        "OBJ-V05-12",
+        "OBJ-V05-13"
+      ],
+      "movements": "Cyborg slides in from right over fast-scrolling giant background text; dynamic lateral pan + zoom-in close-up (11.40s-12.20s) frames her visor on left while 'ideas' brightens in right negative space",
+      "expressions": "EXP-V05-07: Serene, focused human profile inside clear helmet gazing directly forward toward 'in your own ideas'",
+      "transition_out": "Clean hard cut synced to musical climax"
+    },
+    {
+      "scene_no": 9,
+      "t_start": 13.0,
+      "t_end": 15.1,
+      "f_start": 390,
+      "f_end": 453,
+      "environment_id": "ENV-V05-07",
+      "narration": "",
+      "on_screen_text": "miracle studios",
+      "elements": [
+        "OBJ-V05-14"
+      ],
+      "movements": "Smooth ease-out scale-down (zoom-out) from 13.00s to 14.00s, followed by completely static hold until 15.10s",
+      "expressions": "Minimalist brand restraint — calm visual silence letting the cinematic chord decay",
+      "transition_out": "End of video"
+    }
+  ]
+}

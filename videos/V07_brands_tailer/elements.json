@@ -1,0 +1,905 @@
+{
+  "video_id": "V07_brands_tailer",
+  "title": "BrandsTailer — Tired of Poor Marketing? (High-Pace Corporate 3D Motion Promo)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_sec": 17.8
+  },
+  "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel",
+  "color_palette": {
+    "backgrounds": [
+      "#FC4C1C",
+      "#FEFCFD",
+      "#FBFBFB",
+      "#0F4A9F",
+      "#FFFFFF"
+    ],
+    "primary": [
+      "#0F4A9F",
+      "#FC4C1C",
+      "#FFFFFF",
+      "#01409E"
+    ],
+    "accents": [
+      "#FF5E34",
+      "#F04B23",
+      "#333333",
+      "#00D4FF",
+      "#FF2E93",
+      "#FFD23F",
+      "#D99279"
+    ],
+    "text": [
+      "#FFFFFF",
+      "#0F4A9F",
+      "#01409E",
+      "#F04B23",
+      "#9BAAC7"
+    ],
+    "effects": [
+      "#4873B5",
+      "#94AED2",
+      "#DAE1ED",
+      "#B3C1D9",
+      "#5B79AB",
+      "#0B397C",
+      "#FEC6B8"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Confident, authoritative commercial male baritone voiceover with crisp studio compression, punchy agency-pitch rhythm, rhetorical hook questions shifting into bold declarative statements and an urgent CTA",
+    "music_genre": "Upbeat Corporate Electronic / Tech-Trap Percussive Motion Beat (crisp electronic kick, driving sub-bass, rhythmic synth plucks and transition risers)",
+    "bpm_estimate": 126,
+    "full_transcript": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.15,
+        "text": "Tired of poor marketing?",
+        "delivery": "Punchy, provocative rhetorical hook emphasizing 'poor marketing?'"
+      },
+      {
+        "t_start": 2.2,
+        "t_end": 3.5,
+        "text": "Tons of strategies,",
+        "delivery": "Brisk, escalating cadence building frustration momentum"
+      },
+      {
+        "t_start": 3.55,
+        "t_end": 4.7,
+        "text": "zero results?",
+        "delivery": "Sharp, emphatic punch landing hard on 'zero' and rising on 'results?'"
+      },
+      {
+        "t_start": 4.75,
+        "t_end": 5.65,
+        "text": "Got a vision?",
+        "delivery": "Crisp aspirational pivot with intrigued upward inflection"
+      },
+      {
+        "t_start": 5.7,
+        "t_end": 7.4,
+        "text": "We shape brands,",
+        "delivery": "Confident, grounded declarative authority emphasizing 'brands'"
+      },
+      {
+        "t_start": 7.45,
+        "t_end": 8.55,
+        "text": "we craft impact.",
+        "delivery": "Decisive, percussive emphasis landing solidly on 'impact'"
+      },
+      {
+        "t_start": 8.6,
+        "t_end": 10.1,
+        "text": "We manage your social media,",
+        "delivery": "Smooth, energetic service-listing flow"
+      },
+      {
+        "t_start": 10.15,
+        "t_end": 10.75,
+        "text": "ads,",
+        "delivery": "Ultra-fast staccato accent synchronized to the eagle flash"
+      },
+      {
+        "t_start": 10.8,
+        "t_end": 12.9,
+        "text": "and brand presence end-to-end.",
+        "delivery": "Expansive, assured phrasing stretching smoothly across 'end-to-end'"
+      },
+      {
+        "t_start": 12.95,
+        "t_end": 14.7,
+        "text": "And make your brand unforgettable.",
+        "delivery": "Climactic, resonant baritone authority spotlighting 'unforgettable'"
+      },
+      {
+        "t_start": 14.75,
+        "t_end": 17.6,
+        "text": "DM us to grow your brand today.",
+        "delivery": "Direct, welcoming yet urgent call-to-action closing cleanly on 'today'"
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.45,
+        "type": "double_whoosh",
+        "trigger": "Two 3D ₹500 cash bundles swooping in from opposite corners with directional motion blur"
+      },
+      {
+        "time_sec": 2.25,
+        "type": "hard_cut_bass_hit",
+        "trigger": "High-contrast chromatic hard cut from vibrant orange to white dot-grid studio"
+      },
+      {
+        "time_sec": 2.45,
+        "type": "arrow_zip_impact",
+        "trigger": "3D blue arrow zipping horizontally past clipboard and striking target bullseye"
+      },
+      {
+        "time_sec": 3.25,
+        "type": "camera_flypast_whoosh",
+        "trigger": "Rapid 3D camera push-through accelerating past clipboard, target and spinning gear"
+      },
+      {
+        "time_sec": 3.75,
+        "type": "heavy_pop_thud",
+        "trigger": "Monumental 3D royal-blue numeral '0' popping into center with soft drop shadow"
+      },
+      {
+        "time_sec": 4.5,
+        "type": "portal_zoom_whoosh",
+        "trigger": "Exponential camera fly-through diving straight through the hollow center of '0'"
+      },
+      {
+        "time_sec": 5.75,
+        "type": "glass_glide_whoosh",
+        "trigger": "Giant 3D glass lightbulb gliding across frame over 'got a vision?'"
+      },
+      {
+        "time_sec": 7.5,
+        "type": "panel_wipe_whoosh",
+        "trigger": "Royal-blue panel wipe sweeping across lightbulb scene into 'We craft impact'"
+      },
+      {
+        "time_sec": 7.8,
+        "type": "bullseye_impact_hit",
+        "trigger": "Punchy low-end hit synced with 'impact' text and dart-pierced 3D target"
+      },
+      {
+        "time_sec": 8.4,
+        "type": "horizontal_whip_whoosh",
+        "trigger": "High-speed horizontal whip-pan from blue target scene to white social media smartphone scene"
+      },
+      {
+        "time_sec": 8.85,
+        "type": "bubble_pop_burst",
+        "trigger": "Playful glossy pop-swoosh accenting 3D social icons and glowing neon ribbons"
+      },
+      {
+        "time_sec": 10.05,
+        "type": "vertical_whip_whoosh",
+        "trigger": "High-speed vertical whip-pan shooting smartphone out top and pulling bald eagle up from bottom"
+      },
+      {
+        "time_sec": 10.4,
+        "type": "staccato_flash_hit",
+        "trigger": "Sharp percussive hit on 'Ads' flash with eagle clutching 3D Meta infinity symbol"
+      },
+      {
+        "time_sec": 13.0,
+        "type": "deep_bass_drop",
+        "trigger": "High-contrast hard cut from white 'brand presence' to royal-blue brain-in-open-cage climax"
+      },
+      {
+        "time_sec": 14.75,
+        "type": "clean_flash_cut_chime",
+        "trigger": "Abrupt hard cut to pure white end card as orange vertical logo cursor appears"
+      },
+      {
+        "time_sec": 15.75,
+        "type": "ui_card_pop_cascade",
+        "trigger": "Staggered expansion and pop-in of blue hero card, charcoal CTA button and orange contact pills"
+      },
+      {
+        "time_sec": 17.0,
+        "type": "logo_pop_typewriter",
+        "trigger": "BrandsTailer 'B' emblem pop-in and typewriter cursor revealing 'DIGITAL MARKETING COMPANY'"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V07-01",
+      "name": "Vibrant Orange Corporate Dot-Grid Studio",
+      "description": "Saturated vermilion-orange solid backdrop overlaid with a subtle, radially faded light geometric square-and-dot grid centered in the frame.",
+      "lighting": "Flat, high-energy commercial studio illumination with soft directional ambient shadows cast beneath floating 3D objects",
+      "depth_layers": [
+        "Solid orange background plane (#FC4C1C)",
+        "Subtle semi-transparent radial dot-grid texture",
+        "Centered white kinetic typography plane",
+        "Foreground floating 3D cash bundles with soft drop shadows",
+        "Top-left persistent white brand watermark"
+      ],
+      "colors_hex": [
+        "#FC4C1C",
+        "#FD4C1C",
+        "#FC572A",
+        "#FB4C1C"
+      ]
+    },
+    {
+      "id": "ENV-V07-02",
+      "name": "Clean Warm-White Dot-Grid Studio",
+      "description": "Bright off-white minimalist studio canvas (#FEFCFD) featuring a crisp pale-grey radial architectural dot-grid that grounds floating 3D objects and kinetic typography.",
+      "lighting": "Bright, diffuse high-key studio softbox lighting generating clean contact and directional drop shadows",
+      "depth_layers": [
+        "Off-white studio backdrop (#FEFCFD)",
+        "Subtle pale-grey radial dot-grid",
+        "Midground 3D floating objects / typography",
+        "Foreground blurred fly-past objects / glass refraction layer",
+        "Top-left persistent full-color brand watermark"
+      ],
+      "colors_hex": [
+        "#FEFCFD",
+        "#FDFCFD",
+        "#EBEDF3",
+        "#DAE1ED"
+      ]
+    },
+    {
+      "id": "ENV-V07-03",
+      "name": "Deep Royal-Blue Authority Dot-Grid Studio",
+      "description": "Rich institutional royal-blue backdrop (#0F4A9F) with subtle lighter-blue radial dot-grid and localized floor/contact shadowing for hero 3D metaphors.",
+      "lighting": "Controlled dramatic studio spotlighting with cool specular rim highlights on 3D target, metallic cage and cobalt brain",
+      "depth_layers": [
+        "Royal-blue background plane (#0F4A9F)",
+        "Subtle pale-blue radial dot-grid",
+        "Upper-third white kinetic typography",
+        "Lower-half 3D hero object with grounded studio shadow",
+        "Top-left persistent white brand watermark"
+      ],
+      "colors_hex": [
+        "#0F4A9F",
+        "#0B397C",
+        "#114A9E",
+        "#5B79AB"
+      ]
+    },
+    {
+      "id": "ENV-V07-04",
+      "name": "Cool Ice-White Social & Ads Dot-Grid Studio",
+      "description": "Ultra-clean neutral ice-white canvas (#FBFBFB) with faint architectural dot-grid designed to let vivid multicolored 3D social icons, neon ribbons, photographic cutouts and royal-blue type pop at maximum contrast.",
+      "lighting": "Crisp neutral high-key studio lighting with colorful specular bounce from neon ribbons and glossy 3D icons",
+      "depth_layers": [
+        "Ice-white background plane (#FBFBFB)",
+        "Faint radial dot-grid",
+        "Upper/center royal-blue kinetic typography",
+        "Live-action photographic cutouts + 3D icon/neon overlays",
+        "Top-left persistent full-color brand watermark"
+      ],
+      "colors_hex": [
+        "#FBFBFB",
+        "#FAFBFB",
+        "#FBFBFA",
+        "#F0F1F6"
+      ]
+    },
+    {
+      "id": "ENV-V07-05",
+      "name": "Pure White Conversion End-Card Canvas",
+      "description": "Grid-free absolute pure white (#FFFFFF) layout canvas framing the animated BrandsTailer master logo and three stacked high-contrast UI conversion blocks.",
+      "lighting": "Flat modern UI/UX presentation lighting with zero ambient shadow noise",
+      "depth_layers": [
+        "Pure white flat background (#FFFFFF)",
+        "Animated master wordmark, emblem and typewriter subtitle",
+        "Stacked UI blocks: royal-blue hero card, charcoal CTA pill, vibrant orange contact card",
+        "Outlined white contact pill badges with circular icons"
+      ],
+      "colors_hex": [
+        "#FFFFFF",
+        "#01409E",
+        "#333333",
+        "#F04B23"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V07-01",
+      "name": "Persistent Top-Left BrandsTailer Watermark",
+      "category": "logo",
+      "appearance": "Compact agency logo locked at top-left corner featuring the stylized 'B' tag mark, 'Brands Tailer' wordmark, thin divider rule and 'DIGITAL MARKETING COMPANY' tagline; dynamically toggles between all-white (on orange/blue backgrounds) and blue+orange full-color (on white backgrounds).",
+      "motion": "Static corner anchor across Scenes 1–10; switches color palette instantaneously on background cuts and is briefly overlapped by the giant 3D lightbulb screw base in Scene 5.",
+      "scenes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    },
+    {
+      "id": "OBJ-V07-02",
+      "name": "3D Indian Rupee ₹500 Cash Bundle (Top-Right)",
+      "category": "3d_object",
+      "appearance": "Photorealistic stacked bundle of stone-grey/beige ₹500 Indian Rupee banknotes bound with a white paper strap, angled diagonally in the upper-right quadrant with a soft projected shadow.",
+      "motion": "Swoops rapidly inward from top-right edge (0.50s–1.00s) with heavy directional motion blur, then hovers in gentle zero-gravity float until the 2.25s hard cut.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V07-03",
+      "name": "3D Indian Rupee ₹500 Cash Bundle (Bottom-Left)",
+      "category": "3d_object",
+      "appearance": "Matching 3D stack of ₹500 Indian Rupee notes showing crisp '₹500' denomination and serial number '336048', tilted in counter-diagonal opposition at lower-left.",
+      "motion": "Glides rapidly upward-right from bottom-left corner (0.45s–1.00s) with directional motion blur, balancing OBJ-V07-02 in subtle continuous floating drift.",
+      "scenes": [1]
+    },
+    {
+      "id": "OBJ-V07-04",
+      "name": "3D Blue Strategy Checklist Clipboard",
+      "category": "3d_object",
+      "appearance": "Glossy royal-blue 3D clipboard holding a white checklist sheet with four blue circular checkmarks and horizontal line bars, tilted in clean isometric perspective.",
+      "motion": "Settles into left-midground on the 2.25s cut, holds briefly as the arrow passes in front, then accelerates rapidly up-left past camera with radial/velocity motion blur (3.00s–3.55s).",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V07-05",
+      "name": "3D White-and-Blue Bullseye Target (Strategy)",
+      "category": "3d_object",
+      "appearance": "Smooth white and royal-blue concentric 3D target disc positioned beside the clipboard with soft studio drop shadow.",
+      "motion": "Receives the incoming 3D arrow strike at 2.50s, then scales massively toward camera and sweeps out the top-left edge during the 3.00s–3.60s fly-past zoom.",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V07-06",
+      "name": "3D Kinetic Blue Arrow",
+      "category": "3d_object",
+      "appearance": "Sleek royal-blue 3D arrow stretched by intense horizontal motion blur.",
+      "motion": "Zips horizontally from far left across the clipboard (2.25s) and strikes straight into the bullseye center (2.50s).",
+      "scenes": [2]
+    },
+    {
+      "id": "OBJ-V07-07",
+      "name": "3D Metallic White/Silver Gear",
+      "category": "3d_object",
+      "appearance": "Eight-toothed glossy white/silver 3D mechanical cogwheel with soft ambient occlusion and realistic drop shadow.",
+      "motion": "Slides in spinning from lower-right (2.50s), nests in foreground between clipboard and target (2.75s–3.00s), then zooms dramatically past the lens exiting top-left at 3.75s.",
+      "scenes": [2, 3]
+    },
+    {
+      "id": "OBJ-V07-08",
+      "name": "Monumental 3D Royal-Blue Numeral '0'",
+      "category": "3d_object",
+      "appearance": "Large extruded matte-satin royal-blue (#0F4A9F) 3D digit '0' centered in frame with a deep soft drop shadow cast toward bottom-right.",
+      "motion": "Fades and scales into center (3.75s–4.00s), holds briefly for emphasis, then scales exponentially toward camera (4.25s–4.75s) acting as a portal fly-through whose hollow white center becomes Scene 4.",
+      "scenes": [3, 4]
+    },
+    {
+      "id": "OBJ-V07-09",
+      "name": "Monumental 3D Glass Lightbulb",
+      "category": "3d_object",
+      "appearance": "Photorealistic giant clear-glass incandescent bulb with cool blue-white specular refractions, delicate interior wire filament, and a glossy royal-blue metallic screw cap overlapping the top-left frame edge.",
+      "motion": "Fades in softly over 'got a vision?' (5.75s), glides smoothly toward the left third of frame (6.00s–7.25s) acting as a 3D foreground matte that uncovers 'We shape brands' behind its right glass contour.",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V07-10",
+      "name": "3D Deep-Blue Bullseye Target with Pierced Dart",
+      "category": "3d_object",
+      "appearance": "Thick 3D concentric target in deep navy (#0B397C) and pearlescent white tilted in 3/4 perspective on the lower half, pierced dead-center by a sleek metallic dark-blue 3D dart/arrow with translucent flights.",
+      "motion": "Revealed inside the royal-blue color-block wipe (7.50s–7.75s), floats subtly in 3D space (7.75s–8.25s), then whips rapidly out the left edge with strong horizontal motion blur (8.35s–8.65s).",
+      "scenes": [6]
+    },
+    {
+      "id": "OBJ-V07-11",
+      "name": "Live-Action Hand Holding Instagram-Feed Smartphone",
+      "category": "ui_mockup",
+      "appearance": "Photographic cutout of a black-sleeved hand entering from lower-right, gripping a modern bezel-less smartphone displaying an Instagram-style 3x3 lifestyle/fashion/food photo grid with top UI header.",
+      "motion": "Enters fast from the right on the horizontal whip-pan deceleration (8.55s–9.00s), holds rock-steady for readability (9.00s–9.75s), then shoots straight up out the top edge during the vertical whip-pan (10.00s–10.25s).",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V07-12",
+      "name": "3D Multicolor Social Media Icons Burst",
+      "category": "3d_object",
+      "appearance": "Vibrant glossy 3D cluster erupting from the smartphone screen: blue Facebook 'f' cube, purple/pink Messenger bubble, red notification bell, heart, blue thumbs-up, smiling/love yellow 3D emojis and glossy orange/magenta spheres.",
+      "motion": "Rides locked to the smartphone's horizontal whip-pan arrival (8.55s–9.00s) and vertical whip-pan exit (10.00s–10.25s), creating an explosive depth burst above the UI screen.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V07-13",
+      "name": "Glowing Cyan-Magenta Holographic Light Ribbons",
+      "category": "particle",
+      "appearance": "Translucent luminous energy ribbons blending electric cyan (#00D4FF), cobalt blue and magenta swirling horizontally around the base of the 3D social icons.",
+      "motion": "Shimmers smoothly across the phone-to-icon emergence zone during the Scene 7 hold and stretches with vertical blur on exit.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V07-14",
+      "name": "Bald Eagle Cutout Holding 3D Blue Meta Infinity Loop",
+      "category": "cutout",
+      "appearance": "Hyper-realistic close-up photographic cutout of an American bald eagle head (crisp white feathers, fierce golden eye, hooked yellow beak) entering from lower-right while clutching a glossy 3D royal-blue Meta infinity loop (∞) in its beak.",
+      "motion": "Rockets upward from bottom edge in continuity with the Scene 7 vertical whip-pan (10.15s–10.50s), hits peak visual punch on 'Ads' at 10.50s, and clears instantaneously by 10.75s.",
+      "scenes": [8]
+    },
+    {
+      "id": "OBJ-V07-15",
+      "name": "3D Silver Metallic Birdcage with Open Door",
+      "category": "3d_object",
+      "appearance": "Classic cylindrical brushed-silver/chrome 3D birdcage with top hanging ring, detailed vertical bars, grounded floor shadow and its right-side gate swung wide open at 90 degrees.",
+      "motion": "Appears instantaneously on the 13.00s hard cut into royal blue and holds grounded as an architectural frame for the floating 3D brain until the 14.75s cut.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V07-16",
+      "name": "3D Cobalt-Blue Anatomical Brain",
+      "category": "3d_object",
+      "appearance": "Highly sculpted 3D human brain in saturated cobalt-blue with cool specular rim lighting nestled inside the open silver birdcage.",
+      "motion": "Performs a subtle organic breathing/floating micro-oscillation inside the open cage (13.00s–14.74s), visualizing liberated creativity and unforgettable brand recall.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V07-17",
+      "name": "Animated BrandsTailer Master Logo Reveal",
+      "category": "logo",
+      "appearance": "Full centered agency identity: blue+orange stylized 'B' emblem above bicolor 'BrandsTailer' wordmark (#01409E + #F04B23) and uppercase 'DIGITAL MARKETING COMPANY' subtitle.",
+      "motion": "Orange vertical stroke draws an L-tick (14.75s–15.25s), sweeps left-to-right writing 'BrandsTailer' (15.75s–16.75s), 'B' emblem pops in above at 17.00s, and a black vertical cursor types/reveals 'DIGITAL MARKETING COMPANY' (17.00s–17.50s).",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V07-18",
+      "name": "Royal-Blue Rounded Hero CTA Card",
+      "category": "ui_mockup",
+      "appearance": "Wide rounded-rectangle UI card in royal blue (#01409E) housing centered white text 'Let's grow your / brand together'.",
+      "motion": "Expands vertically from a slim horizontal bar at 15.75s into full card height by 16.00s with ease-out snap as its interior typography fades to 100% opacity.",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V07-19",
+      "name": "Charcoal Pill CTA Button ('DM us today')",
+      "category": "ui_mockup",
+      "appearance": "Sleek dark-charcoal (#333333) stadium pill button centered beneath the blue card with crisp bold white label 'DM us today'.",
+      "motion": "Fades and pops smoothly from translucent grey (15.75s) to solid dark charcoal (16.00s), anchoring the primary conversion action.",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V07-20",
+      "name": "Vibrant Orange Contact Card with 3 Staggered Pills",
+      "category": "ui_mockup",
+      "appearance": "Large rounded-rectangle card in vibrant brand orange (#FF5E34 / #F04B23) containing three stacked white-outlined pill badges with circular white icons: phone (+91 7905611477), email (contact@brandstailer.com) and globe (www.brandstailer.com).",
+      "motion": "Card fades in from soft peach (#FEC6B8 at 15.75s) to saturated orange (16.00s), triggering a crisp staggered cascade of contact pills at 16.00s (phone), 16.25s (email) and 16.50s–16.75s (website).",
+      "scenes": [11]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V07-01",
+      "role": "Hook Question Headline (White on Orange)",
+      "font_style": "Clean Geometric Sans-Serif (Montserrat / Poppins style) pairing smaller Regular/Medium line 1 ('Tired of') with large ExtraBold + Light line 2 ('poor marketing?')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Word-by-word sequential opacity fade-in with subtle upward settle synced to voiceover",
+      "animation_out": "Hard cut at 2.25s",
+      "layering": "Centered midground plane sitting cleanly between the two floating foreground cash bundles"
+    },
+    {
+      "id": "TYP-V07-02",
+      "role": "Nested Portal Micro-Emphasis ('results?')",
+      "font_style": "Geometric Sans-Serif Bold, compact lowercase centered inside the negative interior space of the 3D '0'",
+      "color_hex": "#0F4A9F",
+      "animation_in": "Crisp opacity fade-in inside the hollow core of '0' (3.95s–4.15s)",
+      "animation_out": "Scales rapidly toward camera and fades out during the 4.50s–4.75s portal zoom-through",
+      "layering": "Locked to center Z-axis inside OBJ-V07-08"
+    },
+    {
+      "id": "TYP-V07-03",
+      "role": "Light-Studio Mixed-Weight Headline ('Tons of strategies' / 'got a vision?')",
+      "font_style": "Geometric Sans-Serif pairing Regular setup words with ExtraBold focal nouns ('strategies', 'vision?')",
+      "color_hex": "#0F4A9F",
+      "animation_in": "Staggered word opacity fade-in with subtle forward micro-zoom",
+      "animation_out": "Scene 2 zooms up-left with camera fly-past; Scene 4 is softly faded/overlaid by the entering 3D glass lightbulb",
+      "layering": "Centered above 3D objects (Scene 2) or solo centered on white dot-grid (Scene 4)"
+    },
+    {
+      "id": "TYP-V07-04",
+      "role": "Object-Masked Split Headline ('We shape / brands')",
+      "font_style": "Left-aligned Geometric Sans-Serif stacking smaller Regular 'We shape' over large ExtraBold 'brands'",
+      "color_hex": "#0F4A9F",
+      "animation_in": "3D Z-space matte reveal emerging horizontally from behind the glass lightbulb contour (6.25s–6.75s)",
+      "animation_out": "Wiped cleanly by the royal-blue color-block panel at 7.50s",
+      "layering": "Positioned behind OBJ-V07-09 glass bulb on the Z-axis, creating true foreground-background occlusion"
+    },
+    {
+      "id": "TYP-V07-05",
+      "role": "Authority Headline on Royal Blue ('We craft / impact')",
+      "font_style": "Centered Geometric Sans-Serif stacking Regular 'We craft' over oversized ExtraBold 'impact'",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Progressive two-line opacity fade-in synced to 'we craft' (7.75s) and 'impact' (8.00s–8.25s)",
+      "animation_out": "Horizontal whip-pan smear exiting left (8.35s–8.60s)",
+      "layering": "Upper-third text layer over ENV-V07-03 above the 3D target"
+    },
+    {
+      "id": "TYP-V07-06",
+      "role": "Service Feature Headline ('We manage / your social media' & 'Ads')",
+      "font_style": "Geometric Sans-Serif ExtraBold primary line ('We manage', 'Ads') paired with smaller Regular/SemiBold descriptor ('your social media')",
+      "color_hex": "#0F4A9F",
+      "animation_in": "Rapid word-by-word fade-in synchronized with whip-pan arrival",
+      "animation_out": "High-speed vertical whip-pan blur upward (Scene 7) / quick clear exit (Scene 8)",
+      "layering": "Upper-third clean plane above smartphone/icon burst (Scene 7) and eagle beak (Scene 8)"
+    },
+    {
+      "id": "TYP-V07-07",
+      "role": "Kinetic Push-In Statement ('brand / presence')",
+      "font_style": "High-scale-contrast centered Geometric Sans-Serif: oversized ExtraBold 'brand' tightly stacked above small Regular 'presence'",
+      "color_hex": "#0F4A9F",
+      "animation_in": "Two-beat opacity fade-in (11.00s–11.25s) followed by continuous smooth scale push-in across 1.75s",
+      "animation_out": "Abrupt high-contrast hard cut to royal blue at 13.00s",
+      "layering": "Solo centered typographic hero on ENV-V07-04"
+    },
+    {
+      "id": "TYP-V07-08",
+      "role": "Climax Statement on Royal Blue ('make your brand / unforgettable')",
+      "font_style": "Centered Geometric Sans-Serif stacking small Regular 'make your brand' over bold wide-impact 'unforgettable'",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Smooth progressive word fade-in from 13.00s to 13.75s",
+      "animation_out": "Flash hard cut to pure white end card at 14.75s",
+      "layering": "Upper-middle plane anchored cleanly above the silver birdcage"
+    },
+    {
+      "id": "TYP-V07-09",
+      "role": "End-Card UI Conversion Copy & Contact Badges",
+      "font_style": "Clean UI Sans-Serif: Regular + ExtraBold headline in blue card ('Let's grow your / brand together'), SemiBold pill CTA ('DM us today') and crisp Regular tabular/contact strings inside white-outlined pills",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Staggered opacity fade and vertical card expansion cascade (15.75s–16.75s)",
+      "animation_out": "Holds static until final frame (17.80s)",
+      "layering": "Nested cleanly inside UI card containers OBJ-V07-18, OBJ-V07-19 and OBJ-V07-20"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V07-01",
+      "subject": "American Bald Eagle (Scene 8 Meta Ads Visual Metaphor)",
+      "expression_state": "Razor-sharp predatory focus — golden-yellow iris locked intensely forward under a lowered brow ridge, hooked yellow beak clamping firmly onto the 3D blue Meta infinity symbol",
+      "expression_motion": "Photographic cutout animated with high-velocity vertical snap-in and slight motion blur, amplifying fierce precision and instantaneous visual impact",
+      "emotional_meaning": "Communicates laser-targeted ad precision, eagle-eyed analytics, dominance and relentless ROI in paid advertising (Meta Ads)",
+      "time_range": "10.10s–10.74s"
+    },
+    {
+      "id": "EXP-V07-02",
+      "subject": "Live-Action Male Hand Holding Smartphone (Scene 7 Social Media Showcase)",
+      "expression_state": "Confident, upright single-handed presentation grip in a crisp black sleeve displaying the live Instagram grid squarely toward the viewer",
+      "expression_motion": "Snaps smoothly into frame via horizontal whip-pan deceleration, holds with assured stability while 3D social icons erupt upward, then sweeps vertically out of frame",
+      "emotional_meaning": "Signals hands-on professional mastery, effortless control and creative vitality over the client's social media channels",
+      "time_range": "8.55s–10.25s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V07-01",
+      "name": "Dual Diagonal Cash Swoop & Zero-G Float",
+      "category": "object",
+      "description": "Two 3D ₹500 cash bundles fly inward from opposite corners (top-right and bottom-left) with heavy directional motion blur before settling into subtle zero-gravity floating hover.",
+      "easing": "Ease-Out Quint (entry) -> Sine Wave (float)",
+      "duration_sec": 1.8,
+      "time_range": "0.45s–2.24s"
+    },
+    {
+      "id": "MOT-V07-02",
+      "name": "Chromatic Hard Cut (Orange to White)",
+      "category": "transition",
+      "description": "Instantaneous high-energy cut jumping from vibrant orange (#FC4C1C, brightness 129.6) to bright white dot-grid (#FEFCFD, brightness 242.3, diff=122.21).",
+      "easing": "Step / Instantaneous",
+      "duration_sec": 0.03,
+      "time_range": "2.24s–2.27s"
+    },
+    {
+      "id": "MOT-V07-03",
+      "name": "3D Arrow Strike & Spinning Gear Pop-In",
+      "category": "object",
+      "description": "Blue 3D arrow streaks horizontally across clipboard into target bullseye while white 3D gear rolls/rotates into foreground from the right edge.",
+      "easing": "Ease-Out Cubic",
+      "duration_sec": 0.65,
+      "time_range": "2.25s–2.90s"
+    },
+    {
+      "id": "MOT-V07-04",
+      "name": "3D Camera Fly-Past Zoom-Through (Strategy to Zero)",
+      "category": "camera",
+      "description": "Aggressive forward camera acceleration scaling the clipboard, target, spinning gear and 'Tons of strategies' text massively up-left past the lens with radial motion blur.",
+      "easing": "Ease-In Quart",
+      "duration_sec": 0.75,
+      "time_range": "3.00s–3.75s"
+    },
+    {
+      "id": "MOT-V07-05",
+      "name": "3D Numeral '0' Pop-In & Shadow Settle",
+      "category": "object",
+      "description": "Giant royal-blue 3D digit '0' fades and scales into center frame with expanding soft drop shadow as the residual gear clears top-left.",
+      "easing": "Ease-Out Back (subtle)",
+      "duration_sec": 0.45,
+      "time_range": "3.75s–4.20s"
+    },
+    {
+      "id": "MOT-V07-06",
+      "name": "Portal Zoom-Through (Inside Numeral '0')",
+      "category": "transition",
+      "description": "Exponential camera dive straight through the hollow white center of the giant blue '0', pushing its curved blue ring out all four frame edges to reveal 'got a vision?' inside.",
+      "easing": "Ease-In Expo",
+      "duration_sec": 0.5,
+      "time_range": "4.25s–4.75s"
+    },
+    {
+      "id": "MOT-V07-07",
+      "name": "Glass Lightbulb Glide & 3D Matte Text Reveal",
+      "category": "object",
+      "description": "Monumental translucent glass bulb fades in over 'got a vision?' and glides smoothly leftward, physically uncovering 'We shape / brands' emerging from behind its right glass silhouette.",
+      "easing": "Ease-Out Cubic",
+      "duration_sec": 1.65,
+      "time_range": "5.75s–7.40s"
+    },
+    {
+      "id": "MOT-V07-08",
+      "name": "Royal-Blue Color-Block Wipe",
+      "category": "transition",
+      "description": "Solid royal-blue vertical panel carrying the 3D dart-pierced target opens and sweeps across the white lightbulb frame, completing full blue takeover by 7.75s (diff=107.97).",
+      "easing": "Ease-In-Out Cubic",
+      "duration_sec": 0.3,
+      "time_range": "7.45s–7.75s"
+    },
+    {
+      "id": "MOT-V07-09",
+      "name": "High-Speed Horizontal Whip-Pan + Background Color Morph",
+      "category": "transition",
+      "description": "Ultra-fast lateral camera pan right-to-left with intense horizontal motion blur sweeping out the blue target while pulling in the smartphone and 3D social burst, smoothly interpolating background color from #0F4A9F through #4873B5 and #94AED2 to #FBFBFB.",
+      "easing": "Ease-In-Out Quint",
+      "duration_sec": 0.65,
+      "time_range": "8.25s–8.90s"
+    },
+    {
+      "id": "MOT-V07-10",
+      "name": "High-Speed Vertical Whip-Pan (Smartphone to Eagle)",
+      "category": "transition",
+      "description": "Snappy upward vertical camera whip throwing 'We manage your social media' and the smartphone out the top frame with vertical motion blur while launching the bald eagle + Meta infinity loop upward from below.",
+      "easing": "Ease-In-Out Quart",
+      "duration_sec": 0.55,
+      "time_range": "9.95s–10.50s"
+    },
+    {
+      "id": "MOT-V07-11",
+      "name": "Quick Whip-Clear Flash Exit",
+      "category": "transition",
+      "description": "Abrupt exit clearing the eagle and 'Ads' text into a crisp white beat at 10.75s before 'brand presence' fades in.",
+      "easing": "Ease-In Cubic",
+      "duration_sec": 0.25,
+      "time_range": "10.50s–10.75s"
+    },
+    {
+      "id": "MOT-V07-12",
+      "name": "Continuous Kinetic Text Push-In & Hard Cut to Royal Blue",
+      "category": "text",
+      "description": "Steady slow scale-up push-in on 'brand presence' (telemetry blue pixel coverage climbs linearly from 3.9% to 5.5%) culminating in a dramatic hard cut to deep royal blue at 13.00s (diff=158.99).",
+      "easing": "Linear (push-in) -> Step (hard cut)",
+      "duration_sec": 2.0,
+      "time_range": "11.00s–13.00s"
+    },
+    {
+      "id": "MOT-V07-13",
+      "name": "3D Brain Organic Pulse & Flash-Clean Cut to Pure White",
+      "category": "transition",
+      "description": "Subtle floating/breathing pulse of the cobalt 3D brain inside the open cage terminated by the highest-contrast hard cut of the video (diff=165.22) into pure #FFFFFF at 14.75s.",
+      "easing": "Sine Wave (pulse) -> Step (hard cut)",
+      "duration_sec": 1.75,
+      "time_range": "13.00s–14.75s"
+    },
+    {
+      "id": "MOT-V07-14",
+      "name": "Logo Cursor Sweep & Typewriter Subtitle Reveal",
+      "category": "text",
+      "description": "Orange vertical stroke ticks down, sweeps left-to-right writing 'BrandsTailer', triggers the 'B' emblem pop-in above (17.00s), and hands off to a black cursor typing 'DIGITAL MARKETING COMPANY' (17.00s–17.50s).",
+      "easing": "Ease-In-Out Cubic (sweep) + Linear (typewriter)",
+      "duration_sec": 2.75,
+      "time_range": "14.75s–17.50s"
+    },
+    {
+      "id": "MOT-V07-15",
+      "name": "End-Card UI Staggered Expansion Cascade",
+      "category": "object",
+      "description": "Coordinated UI reveal: royal-blue hero card expands vertically, charcoal 'DM us today' pill fades in, orange contact card saturates in and fires three white-outlined contact pills sequentially (phone 16.00s, email 16.25s, website 16.50s).",
+      "easing": "Ease-Out Quint",
+      "duration_sec": 1.1,
+      "time_range": "15.70s–16.80s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 2.24,
+      "f_start": 0,
+      "f_end": 67,
+      "environment_id": "ENV-V07-01",
+      "narration": "Tired of poor marketing?",
+      "on_screen_text": "Tired of / poor marketing?",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-02",
+        "OBJ-V07-03"
+      ],
+      "movements": "White hook headline fades in word-by-word at center while two 3D ₹500 cash stacks swoop in from top-right and bottom-left with heavy directional motion blur (0.45s–1.00s), then hover in zero-gravity float.",
+      "expressions": "None (object metaphor of wasted ad spend)",
+      "transition_out": "Chromatic Hard Cut (MOT-V07-02) from vibrant orange (#FC4C1C) to bright white dot-grid (#FEFCFD) at 2.25s (diff=122.21)"
+    },
+    {
+      "scene_no": 2,
+      "t_start": 2.25,
+      "t_end": 3.74,
+      "f_start": 68,
+      "f_end": 111,
+      "environment_id": "ENV-V07-02",
+      "narration": "Tons of strategies,",
+      "on_screen_text": "Tons / of strategies",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-04",
+        "OBJ-V07-05",
+        "OBJ-V07-06",
+        "OBJ-V07-07"
+      ],
+      "movements": "Blue 3D arrow streaks horizontally across the checklist clipboard into the 3D target bullseye (2.25s–2.50s) as a white 3D gear rolls in spinning from right; at 3.00s camera accelerates forward in a 3D fly-past zoom sending all objects and text past lens top-left with motion blur.",
+      "expressions": "None (corporate strategy iconography)",
+      "transition_out": "3D Camera Fly-Past Zoom-Through (MOT-V07-04) clearing the gear out top-left as the numeral '0' emerges"
+    },
+    {
+      "scene_no": 3,
+      "t_start": 3.75,
+      "t_end": 4.74,
+      "f_start": 112,
+      "f_end": 141,
+      "environment_id": "ENV-V07-02",
+      "narration": "zero results?",
+      "on_screen_text": "0 / results?",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-07",
+        "OBJ-V07-08"
+      ],
+      "movements": "Monumental royal-blue 3D numeral '0' pops into center with soft drop shadow as 'results?' fades inside its hollow core (3.75s–4.20s); from 4.25s to 4.75s camera dives exponentially through the hollow center of '0'.",
+      "expressions": "None (bold numerical punchline)",
+      "transition_out": "Portal Zoom-Through (MOT-V07-06) flying straight through the white interior of '0' into Scene 4 (diff=87.16)"
+    },
+    {
+      "scene_no": 4,
+      "t_start": 4.75,
+      "t_end": 5.74,
+      "f_start": 142,
+      "f_end": 171,
+      "environment_id": "ENV-V07-02",
+      "narration": "Got a vision?",
+      "on_screen_text": "got a vision?",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-08"
+      ],
+      "movements": "Minimalist 1-second typographic breather emerging directly inside the cleared white portal of '0'; 'got a vision?' fades in cleanly with subtle continuous forward micro-zoom.",
+      "expressions": "None (aspirational minimalist pause)",
+      "transition_out": "Glass Lightbulb Overlay Glide (MOT-V07-07) fading and sweeping across the headline at 5.75s"
+    },
+    {
+      "scene_no": 5,
+      "t_start": 5.75,
+      "t_end": 7.49,
+      "f_start": 172,
+      "f_end": 224,
+      "environment_id": "ENV-V07-02",
+      "narration": "We shape brands,",
+      "on_screen_text": "We shape / brands",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-09"
+      ],
+      "movements": "Monumental 3D glass lightbulb with royal-blue screw cap (overlapping top-left watermark) fades in and glides smoothly leftward, physically uncovering 'We shape / brands' emerging from behind its right glass contour in Z-space.",
+      "expressions": "None (ideation / illumination metaphor)",
+      "transition_out": "Royal-Blue Color-Block Wipe (MOT-V07-08) sweeping across the lightbulb into Scene 6 at 7.50s–7.75s (diff=107.97)"
+    },
+    {
+      "scene_no": 6,
+      "t_start": 7.5,
+      "t_end": 8.5,
+      "f_start": 225,
+      "f_end": 254,
+      "environment_id": "ENV-V07-03",
+      "narration": "we craft impact.",
+      "on_screen_text": "We craft / impact",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-10"
+      ],
+      "movements": "Deep-blue 3D target pierced dead-center by a metallic dart settles inside the royal-blue studio while 'We craft / impact' fades in boldly above; at 8.25s camera initiates a high-velocity horizontal whip-pan right-to-left with background color morph.",
+      "expressions": "None (precision impact iconography)",
+      "transition_out": "High-Speed Horizontal Whip-Pan + Background Color Morph (MOT-V07-09) from #0F4A9F to #FBFBFB (diffs 38.02–69.38)"
+    },
+    {
+      "scene_no": 7,
+      "t_start": 8.5,
+      "t_end": 10.09,
+      "f_start": 255,
+      "f_end": 302,
+      "environment_id": "ENV-V07-04",
+      "narration": "We manage your social media,",
+      "on_screen_text": "We manage / your social media",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-11",
+        "OBJ-V07-12",
+        "OBJ-V07-13"
+      ],
+      "movements": "Live-action hand gripping an Instagram-feed smartphone surrounded by a vibrant 3D social icon burst and glowing cyan-magenta light ribbons whips in from right, decelerates to a crisp ~0.75s readability hold while 'We manage your social media' fades in, then launches straight upward.",
+      "expressions": "Confident upright presentation hand grip (EXP-V07-02) showcasing full command of social channels",
+      "transition_out": "High-Speed Vertical Whip-Pan Ascendente (MOT-V07-10) shooting smartphone out top and pulling eagle up from bottom (diff=61.93)"
+    },
+    {
+      "scene_no": 8,
+      "t_start": 10.1,
+      "t_end": 10.74,
+      "f_start": 303,
+      "f_end": 321,
+      "environment_id": "ENV-V07-04",
+      "narration": "ads,",
+      "on_screen_text": "Ads",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-14"
+      ],
+      "movements": "Ultra-fast 0.64s staccato beat: bald eagle clutching the 3D blue Meta infinity loop rockets upward from bottom edge peaking sharply at 10.50s beneath bold 'Ads' typography, then clears immediately.",
+      "expressions": "Fierce, razor-focused predatory eagle gaze (EXP-V07-01) conveying paid-ads precision and targeting dominance",
+      "transition_out": "Quick Whip-Clear Flash Exit (MOT-V07-11) into a clean white beat at 10.75s (diff=32.96)"
+    },
+    {
+      "scene_no": 9,
+      "t_start": 10.75,
+      "t_end": 12.99,
+      "f_start": 322,
+      "f_end": 389,
+      "environment_id": "ENV-V07-04",
+      "narration": "and brand presence end-to-end.",
+      "on_screen_text": "brand / presence",
+      "elements": [
+        "OBJ-V07-01"
+      ],
+      "movements": "Clean minimalist typographic breather: 'brand' fades in at 11.00s followed by nested 'presence' at 11.25s, then undergoes a smooth continuous scale push-in across 1.75s building climactic momentum.",
+      "expressions": "None (minimalist typographic tension builder)",
+      "transition_out": "High-Contrast Hard Cut (MOT-V07-12) from ice-white (#FBFBFB) to deep royal blue (#0F4A9F) at 13.00s (diff=158.99)"
+    },
+    {
+      "scene_no": 10,
+      "t_start": 13.0,
+      "t_end": 14.74,
+      "f_start": 390,
+      "f_end": 441,
+      "environment_id": "ENV-V07-03",
+      "narration": "And make your brand unforgettable.",
+      "on_screen_text": "make your brand / unforgettable",
+      "elements": [
+        "OBJ-V07-01",
+        "OBJ-V07-15",
+        "OBJ-V07-16"
+      ],
+      "movements": "Dramatic royal-blue climax revealing a sculpted cobalt 3D brain gently breathing/levitating inside a chrome birdcage with its right gate wide open; 'make your brand / unforgettable' fades in progressively above (13.00s–13.75s).",
+      "expressions": "None (surrealist creative liberation metaphor)",
+      "transition_out": "Flash-Clean Hard Cut (MOT-V07-13) to absolute pure white (#FFFFFF) at 14.75s (diff=165.22 — peak of video)"
+    },
+    {
+      "scene_no": 11,
+      "t_start": 14.75,
+      "t_end": 17.8,
+      "f_start": 442,
+      "f_end": 533,
+      "environment_id": "ENV-V07-05",
+      "narration": "DM us to grow your brand today.",
+      "on_screen_text": "BrandsTailer / DIGITAL MARKETING COMPANY / Let's grow your brand together / DM us today / +91 7905611477 / contact@brandstailer.com / www.brandstailer.com",
+      "elements": [
+        "OBJ-V07-17",
+        "OBJ-V07-18",
+        "OBJ-V07-19",
+        "OBJ-V07-20"
+      ],
+      "movements": "Orange vertical stroke draws an L-tick and sweeps right writing 'BrandsTailer' (14.75s–16.75s); simultaneously (15.75s–16.75s) royal-blue hero card expands vertically, charcoal 'DM us today' pill fades in, and orange contact card fires 3 white-outlined contact pills in cascade; at 17.00s–17.50s the 'B' emblem pops above and a black cursor types 'DIGITAL MARKETING COMPANY', holding steady until 17.80s.",
+      "expressions": "None (clean corporate UI conversion end card)",
+      "transition_out": "Static final hold to end of video (17.80s / f0533)"
+    }
+  ]
+}

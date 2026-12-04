@@ -1,0 +1,1294 @@
+{
+  "version": "v2",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "total_duration": 32.94,
+  "key_sync_points": {
+    "s4_feature_times": {
+      "calendarios": 9.2546,
+      "paineis": 10.0358,
+      "atividades": 10.5827
+    },
+    "t_music_stop": 21.266,
+    "t_wipe_start": 21.186,
+    "t_sharp_click": 21.426,
+    "t_bell": 25.682,
+    "t_neon_on": 25.952
+  },
+  "scenes": [
+    {
+      "scene": "S1",
+      "id": "b1_empty_wall",
+      "t_start": 0.0,
+      "t_voice_start": 0.2,
+      "t_voice_end": 2.552,
+      "t_end": 2.552,
+      "word_count": 7
+    },
+    {
+      "scene": "S2",
+      "id": "b2_pain",
+      "t_start": 2.552,
+      "t_voice_start": 2.772,
+      "t_voice_end": 5.916,
+      "t_end": 5.916,
+      "word_count": 9
+    },
+    {
+      "scene": "S3",
+      "id": "b3_imagine",
+      "t_start": 5.916,
+      "t_voice_start": 6.136,
+      "t_voice_end": 8.896,
+      "t_end": 8.896,
+      "word_count": 7
+    },
+    {
+      "scene": "S4",
+      "id": "b4_features",
+      "t_start": 8.896,
+      "t_voice_start": 9.076,
+      "t_voice_end": 12.772,
+      "t_end": 12.772,
+      "word_count": 8
+    },
+    {
+      "scene": "S5",
+      "id": "b5_alive",
+      "t_start": 12.772,
+      "t_voice_start": 12.992,
+      "t_voice_end": 15.392,
+      "t_end": 15.392,
+      "word_count": 7
+    },
+    {
+      "scene": "S6",
+      "id": "b6_months",
+      "t_start": 15.392,
+      "t_voice_start": 15.612,
+      "t_voice_end": 18.924,
+      "t_end": 18.924,
+      "word_count": 10
+    },
+    {
+      "scene": "S7A",
+      "id": "b7a_who",
+      "t_start": 18.924,
+      "t_voice_start": 19.174,
+      "t_voice_end": 21.166,
+      "t_end": 21.166,
+      "word_count": 5
+    },
+    {
+      "scene": "S7B",
+      "id": "b7b_secret",
+      "t_start": 21.166,
+      "t_voice_start": 21.786,
+      "t_voice_end": 25.602,
+      "t_end": 25.602,
+      "word_count": 8
+    },
+    {
+      "scene": "S8",
+      "id": "b8_finale",
+      "t_start": 25.602,
+      "t_voice_start": 26.182,
+      "t_voice_end": 31.342,
+      "t_end": 32.942,
+      "word_count": 19
+    }
+  ],
+  "audio_clips": [
+    {
+      "id": "b1_empty_wall",
+      "scene": "S1",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b1_empty_wall.mp3",
+      "t_start": 0.2,
+      "t_end": 2.552,
+      "duration": 2.352,
+      "text": "Olha essa parede vazia na sua sala!"
+    },
+    {
+      "id": "b2_pain",
+      "scene": "S2",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b2_pain.mp3",
+      "t_start": 2.772,
+      "t_end": 5.916,
+      "duration": 3.144,
+      "text": "Cansou de virar a madrugada recortando tudo do zero?"
+    },
+    {
+      "id": "b3_imagine",
+      "scene": "S3",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b3_imagine.mp3",
+      "t_start": 6.136,
+      "t_end": 8.896,
+      "duration": 2.76,
+      "text": "Imagina transformar a sua sala em minutos!"
+    },
+    {
+      "id": "b4_features",
+      "scene": "S4",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b4_features.mp3",
+      "t_start": 9.076,
+      "t_end": 12.772,
+      "duration": 3.696,
+      "text": "Com calendários, painéis e atividades prontinhos pra encantar!"
+    },
+    {
+      "id": "b5_alive",
+      "scene": "S5",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b5_alive.mp3",
+      "t_start": 12.992,
+      "t_end": 15.392,
+      "duration": 2.4,
+      "text": "Cada detalhe ganha vida na sua parede!"
+    },
+    {
+      "id": "b6_months",
+      "scene": "S6",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b6_months.mp3",
+      "t_start": 15.612,
+      "t_end": 18.924,
+      "duration": 3.312,
+      "text": "Os meses já estão correndo, e algo incrível tá chegando!"
+    },
+    {
+      "id": "b7a_who",
+      "scene": "S7A",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b7a_who.mp3",
+      "t_start": 19.174,
+      "t_end": 21.166,
+      "duration": 1.992,
+      "text": "Mas... que perfil é esse?"
+    },
+    {
+      "id": "b7b_secret",
+      "scene": "S7B",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b7b_secret.mp3",
+      "t_start": 21.786,
+      "t_end": 25.602,
+      "duration": 3.816,
+      "text": "Calma! Ainda é segredo. Só marca no calendário!"
+    },
+    {
+      "id": "b8_finale",
+      "scene": "S8",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\teaser_2027_v2\\audio\\b8_finale.mp3",
+      "t_start": 26.182,
+      "t_end": 31.342,
+      "duration": 5.16,
+      "text": "Primeiro de janeiro de dois mil e vinte e sete! A sua sala nunca mais vai ser a mesma!"
+    }
+  ],
+  "words": [
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c0",
+      "chunk_start": 0.2446,
+      "chunk_end": 1.244,
+      "word_idx": 0,
+      "text": "Olha",
+      "t_start": 0.2446,
+      "t_end": 0.5236,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c0",
+      "chunk_start": 0.2446,
+      "chunk_end": 1.244,
+      "word_idx": 1,
+      "text": "essa",
+      "t_start": 0.5237,
+      "t_end": 0.7022,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c0",
+      "chunk_start": 0.2446,
+      "chunk_end": 1.244,
+      "word_idx": 2,
+      "text": "parede",
+      "t_start": 0.7022,
+      "t_end": 1.104,
+      "highlight": true
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c1",
+      "chunk_start": 1.104,
+      "chunk_end": 1.9806,
+      "word_idx": 0,
+      "text": "vazia",
+      "t_start": 1.104,
+      "t_end": 1.5727,
+      "highlight": true
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c1",
+      "chunk_start": 1.104,
+      "chunk_end": 1.9806,
+      "word_idx": 1,
+      "text": "na",
+      "t_start": 1.5727,
+      "t_end": 1.662,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c1",
+      "chunk_start": 1.104,
+      "chunk_end": 1.9806,
+      "word_idx": 2,
+      "text": "sua",
+      "t_start": 1.662,
+      "t_end": 1.8406,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "b1_empty_wall_c2",
+      "chunk_start": 1.8406,
+      "chunk_end": 2.3601,
+      "word_idx": 0,
+      "text": "sala",
+      "t_start": 1.8406,
+      "t_end": 2.2201,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c0",
+      "chunk_start": 2.8162,
+      "chunk_end": 3.7859,
+      "word_idx": 0,
+      "text": "Cansou",
+      "t_start": 2.8162,
+      "t_end": 3.2698,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c0",
+      "chunk_start": 2.8162,
+      "chunk_end": 3.7859,
+      "word_idx": 1,
+      "text": "de",
+      "t_start": 3.2698,
+      "t_end": 3.3583,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c0",
+      "chunk_start": 2.8162,
+      "chunk_end": 3.7859,
+      "word_idx": 2,
+      "text": "virar",
+      "t_start": 3.3583,
+      "t_end": 3.6459,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c1",
+      "chunk_start": 3.6459,
+      "chunk_end": 4.9916,
+      "word_idx": 0,
+      "text": "a",
+      "t_start": 3.6459,
+      "t_end": 3.668,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c1",
+      "chunk_start": 3.6459,
+      "chunk_end": 4.9916,
+      "word_idx": 1,
+      "text": "madrugada",
+      "t_start": 3.668,
+      "t_end": 4.2322,
+      "highlight": true
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c1",
+      "chunk_start": 3.6459,
+      "chunk_end": 4.9916,
+      "word_idx": 2,
+      "text": "recortando",
+      "t_start": 4.2322,
+      "t_end": 4.8516,
+      "highlight": true
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c2",
+      "chunk_start": 4.8517,
+      "chunk_end": 5.7439,
+      "word_idx": 0,
+      "text": "tudo",
+      "t_start": 4.8517,
+      "t_end": 5.1503,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c2",
+      "chunk_start": 4.8517,
+      "chunk_end": 5.7439,
+      "word_idx": 1,
+      "text": "do",
+      "t_start": 5.1503,
+      "t_end": 5.2499,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "b2_pain_c2",
+      "chunk_start": 4.8517,
+      "chunk_end": 5.7439,
+      "word_idx": 2,
+      "text": "zero",
+      "t_start": 5.2499,
+      "t_end": 5.6039,
+      "highlight": true
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c0",
+      "chunk_start": 6.1806,
+      "chunk_end": 7.6376,
+      "word_idx": 0,
+      "text": "Imagina",
+      "t_start": 6.1806,
+      "t_end": 6.7945,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c0",
+      "chunk_start": 6.1806,
+      "chunk_end": 7.6376,
+      "word_idx": 1,
+      "text": "transformar",
+      "t_start": 6.7945,
+      "t_end": 7.453,
+      "highlight": true
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c0",
+      "chunk_start": 6.1806,
+      "chunk_end": 7.6376,
+      "word_idx": 2,
+      "text": "a",
+      "t_start": 7.453,
+      "t_end": 7.4976,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c1",
+      "chunk_start": 7.4976,
+      "chunk_end": 8.1733,
+      "word_idx": 0,
+      "text": "sua",
+      "t_start": 7.4976,
+      "t_end": 7.6762,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c1",
+      "chunk_start": 7.4976,
+      "chunk_end": 8.1733,
+      "word_idx": 1,
+      "text": "sala",
+      "t_start": 7.6762,
+      "t_end": 7.9887,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c1",
+      "chunk_start": 7.4976,
+      "chunk_end": 8.1733,
+      "word_idx": 2,
+      "text": "em",
+      "t_start": 7.9887,
+      "t_end": 8.0333,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "b3_imagine_c2",
+      "chunk_start": 8.0333,
+      "chunk_end": 8.709,
+      "word_idx": 0,
+      "text": "minutos",
+      "t_start": 8.0333,
+      "t_end": 8.569,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c0",
+      "chunk_start": 9.1206,
+      "chunk_end": 10.6446,
+      "word_idx": 0,
+      "text": "Com",
+      "t_start": 9.1206,
+      "t_end": 9.2545,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c0",
+      "chunk_start": 9.1206,
+      "chunk_end": 10.6446,
+      "word_idx": 1,
+      "text": "calendários",
+      "t_start": 9.2546,
+      "t_end": 9.9131,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c0",
+      "chunk_start": 9.1206,
+      "chunk_end": 10.6446,
+      "word_idx": 2,
+      "text": "painéis",
+      "t_start": 10.0358,
+      "t_end": 10.5046,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c1",
+      "chunk_start": 10.5046,
+      "chunk_end": 11.8387,
+      "word_idx": 0,
+      "text": "e",
+      "t_start": 10.5046,
+      "t_end": 10.5827,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c1",
+      "chunk_start": 10.5046,
+      "chunk_end": 11.8387,
+      "word_idx": 1,
+      "text": "atividades",
+      "t_start": 10.5827,
+      "t_end": 11.1184,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c1",
+      "chunk_start": 10.5046,
+      "chunk_end": 11.8387,
+      "word_idx": 2,
+      "text": "prontinhos",
+      "t_start": 11.1184,
+      "t_end": 11.6987,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c2",
+      "chunk_start": 11.6987,
+      "chunk_end": 12.5865,
+      "word_idx": 0,
+      "text": "pra",
+      "t_start": 11.6987,
+      "t_end": 11.8885,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "b4_features_c2",
+      "chunk_start": 11.6987,
+      "chunk_end": 12.5865,
+      "word_idx": 1,
+      "text": "encantar",
+      "t_start": 11.8885,
+      "t_end": 12.4465,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c0",
+      "chunk_start": 13.0366,
+      "chunk_end": 14.2146,
+      "word_idx": 0,
+      "text": "Cada",
+      "t_start": 13.0366,
+      "t_end": 13.3156,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c0",
+      "chunk_start": 13.0366,
+      "chunk_end": 14.2146,
+      "word_idx": 1,
+      "text": "detalhe",
+      "t_start": 13.3157,
+      "t_end": 13.7844,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c0",
+      "chunk_start": 13.0366,
+      "chunk_end": 14.2146,
+      "word_idx": 2,
+      "text": "ganha",
+      "t_start": 13.7844,
+      "t_end": 14.0746,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c1",
+      "chunk_start": 14.0746,
+      "chunk_end": 14.7503,
+      "word_idx": 0,
+      "text": "vida",
+      "t_start": 14.0746,
+      "t_end": 14.3647,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c1",
+      "chunk_start": 14.0746,
+      "chunk_end": 14.7503,
+      "word_idx": 1,
+      "text": "na",
+      "t_start": 14.3647,
+      "t_end": 14.454,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c1",
+      "chunk_start": 14.0746,
+      "chunk_end": 14.7503,
+      "word_idx": 2,
+      "text": "sua",
+      "t_start": 14.454,
+      "t_end": 14.6103,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "b5_alive_c2",
+      "chunk_start": 14.6103,
+      "chunk_end": 15.2079,
+      "word_idx": 0,
+      "text": "parede",
+      "t_start": 14.6103,
+      "t_end": 15.0679,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c0",
+      "chunk_start": 15.6577,
+      "chunk_end": 16.4614,
+      "word_idx": 0,
+      "text": "Os",
+      "t_start": 15.6577,
+      "t_end": 15.8125,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c0",
+      "chunk_start": 15.6577,
+      "chunk_end": 16.4614,
+      "word_idx": 1,
+      "text": "meses",
+      "t_start": 15.8125,
+      "t_end": 16.1997,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c0",
+      "chunk_start": 15.6577,
+      "chunk_end": 16.4614,
+      "word_idx": 2,
+      "text": "já",
+      "t_start": 16.1997,
+      "t_end": 16.3214,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c1",
+      "chunk_start": 16.3214,
+      "chunk_end": 17.3795,
+      "word_idx": 0,
+      "text": "estão",
+      "t_start": 16.3214,
+      "t_end": 16.5316,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c1",
+      "chunk_start": 16.3214,
+      "chunk_end": 17.3795,
+      "word_idx": 1,
+      "text": "correndo",
+      "t_start": 16.5316,
+      "t_end": 16.974,
+      "highlight": true
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c1",
+      "chunk_start": 16.3214,
+      "chunk_end": 17.3795,
+      "word_idx": 2,
+      "text": "e",
+      "t_start": 17.1621,
+      "t_end": 17.2395,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c2",
+      "chunk_start": 17.2395,
+      "chunk_end": 18.2866,
+      "word_idx": 0,
+      "text": "algo",
+      "t_start": 17.2395,
+      "t_end": 17.4608,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c2",
+      "chunk_start": 17.2395,
+      "chunk_end": 18.2866,
+      "word_idx": 1,
+      "text": "incrível",
+      "t_start": 17.4608,
+      "t_end": 18.0692,
+      "highlight": true
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c2",
+      "chunk_start": 17.2395,
+      "chunk_end": 18.2866,
+      "word_idx": 2,
+      "text": "tá",
+      "t_start": 18.0692,
+      "t_end": 18.1466,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "b6_months_c3",
+      "chunk_start": 18.1466,
+      "chunk_end": 18.7402,
+      "word_idx": 0,
+      "text": "chegando",
+      "t_start": 18.1466,
+      "t_end": 18.6002,
+      "highlight": true
+    },
+    {
+      "scene": "S7A",
+      "chunk_id": "b7a_who_c0",
+      "chunk_start": 19.2219,
+      "chunk_end": 20.5058,
+      "word_idx": 0,
+      "text": "Mas",
+      "t_start": 19.2219,
+      "t_end": 19.6346,
+      "highlight": false
+    },
+    {
+      "scene": "S7A",
+      "chunk_id": "b7a_who_c0",
+      "chunk_start": 19.2219,
+      "chunk_end": 20.5058,
+      "word_idx": 1,
+      "text": "que",
+      "t_start": 19.8587,
+      "t_end": 19.953,
+      "highlight": false
+    },
+    {
+      "scene": "S7A",
+      "chunk_id": "b7a_who_c0",
+      "chunk_start": 19.2219,
+      "chunk_end": 20.5058,
+      "word_idx": 2,
+      "text": "perfil",
+      "t_start": 19.953,
+      "t_end": 20.3658,
+      "highlight": true
+    },
+    {
+      "scene": "S7A",
+      "chunk_id": "b7a_who_c1",
+      "chunk_start": 20.3658,
+      "chunk_end": 20.9657,
+      "word_idx": 0,
+      "text": "é",
+      "t_start": 20.3658,
+      "t_end": 20.4483,
+      "highlight": false
+    },
+    {
+      "scene": "S7A",
+      "chunk_id": "b7a_who_c1",
+      "chunk_start": 20.3658,
+      "chunk_end": 20.9657,
+      "word_idx": 1,
+      "text": "esse",
+      "t_start": 20.4483,
+      "t_end": 20.8257,
+      "highlight": true
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c0",
+      "chunk_start": 21.8418,
+      "chunk_end": 23.2108,
+      "word_idx": 0,
+      "text": "Calma",
+      "t_start": 21.8418,
+      "t_end": 22.3105,
+      "highlight": true
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c0",
+      "chunk_start": 21.8418,
+      "chunk_end": 23.2108,
+      "word_idx": 1,
+      "text": "Ainda",
+      "t_start": 22.6244,
+      "t_end": 23.0373,
+      "highlight": false
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c0",
+      "chunk_start": 21.8418,
+      "chunk_end": 23.2108,
+      "word_idx": 2,
+      "text": "é",
+      "t_start": 23.0373,
+      "t_end": 23.0708,
+      "highlight": false
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c1",
+      "chunk_start": 23.0708,
+      "chunk_end": 24.7733,
+      "word_idx": 0,
+      "text": "segredo",
+      "t_start": 23.0708,
+      "t_end": 23.6289,
+      "highlight": true
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c1",
+      "chunk_start": 23.0708,
+      "chunk_end": 24.7733,
+      "word_idx": 1,
+      "text": "Só",
+      "t_start": 23.9302,
+      "t_end": 24.2315,
+      "highlight": false
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c1",
+      "chunk_start": 23.0708,
+      "chunk_end": 24.7733,
+      "word_idx": 2,
+      "text": "marca",
+      "t_start": 24.2315,
+      "t_end": 24.6333,
+      "highlight": false
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c2",
+      "chunk_start": 24.6333,
+      "chunk_end": 25.4318,
+      "word_idx": 0,
+      "text": "no",
+      "t_start": 24.6333,
+      "t_end": 24.7115,
+      "highlight": false
+    },
+    {
+      "scene": "S7B",
+      "chunk_id": "b7b_secret_c2",
+      "chunk_start": 24.6333,
+      "chunk_end": 25.4318,
+      "word_idx": 1,
+      "text": "calendário",
+      "t_start": 24.7115,
+      "t_end": 25.2918,
+      "highlight": true
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c0",
+      "chunk_start": 26.2275,
+      "chunk_end": 27.3561,
+      "word_idx": 0,
+      "text": "Primeiro",
+      "t_start": 26.2275,
+      "t_end": 26.682,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c0",
+      "chunk_start": 26.2275,
+      "chunk_end": 27.3561,
+      "word_idx": 1,
+      "text": "de",
+      "t_start": 26.682,
+      "t_end": 26.7388,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c0",
+      "chunk_start": 26.2275,
+      "chunk_end": 27.3561,
+      "word_idx": 2,
+      "text": "janeiro",
+      "t_start": 26.7388,
+      "t_end": 27.2161,
+      "highlight": true
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c1",
+      "chunk_start": 27.2161,
+      "chunk_end": 27.9583,
+      "word_idx": 0,
+      "text": "de",
+      "t_start": 27.2161,
+      "t_end": 27.307,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c1",
+      "chunk_start": 27.2161,
+      "chunk_end": 27.9583,
+      "word_idx": 1,
+      "text": "dois",
+      "t_start": 27.307,
+      "t_end": 27.5456,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c1",
+      "chunk_start": 27.2161,
+      "chunk_end": 27.9583,
+      "word_idx": 2,
+      "text": "mil",
+      "t_start": 27.5456,
+      "t_end": 27.8183,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c2",
+      "chunk_start": 27.8184,
+      "chunk_end": 28.2424,
+      "word_idx": 0,
+      "text": "e",
+      "t_start": 27.8184,
+      "t_end": 27.8865,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c2",
+      "chunk_start": 27.8184,
+      "chunk_end": 28.2424,
+      "word_idx": 1,
+      "text": "vinte",
+      "t_start": 27.8865,
+      "t_end": 28.0797,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c2",
+      "chunk_start": 27.8184,
+      "chunk_end": 28.2424,
+      "word_idx": 2,
+      "text": "e",
+      "t_start": 28.0797,
+      "t_end": 28.1024,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c3",
+      "chunk_start": 28.1025,
+      "chunk_end": 29.3459,
+      "word_idx": 0,
+      "text": "sete",
+      "t_start": 28.1025,
+      "t_end": 28.5684,
+      "highlight": true
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c3",
+      "chunk_start": 28.1025,
+      "chunk_end": 29.3459,
+      "word_idx": 1,
+      "text": "A",
+      "t_start": 28.8763,
+      "t_end": 28.9786,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c3",
+      "chunk_start": 28.1025,
+      "chunk_end": 29.3459,
+      "word_idx": 2,
+      "text": "sua",
+      "t_start": 28.9786,
+      "t_end": 29.2059,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c4",
+      "chunk_start": 29.2059,
+      "chunk_end": 30.4595,
+      "word_idx": 0,
+      "text": "sala",
+      "t_start": 29.2059,
+      "t_end": 29.5809,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c4",
+      "chunk_start": 29.2059,
+      "chunk_end": 30.4595,
+      "word_idx": 1,
+      "text": "nunca",
+      "t_start": 29.5809,
+      "t_end": 30.0354,
+      "highlight": true
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c4",
+      "chunk_start": 29.2059,
+      "chunk_end": 30.4595,
+      "word_idx": 2,
+      "text": "mais",
+      "t_start": 30.0354,
+      "t_end": 30.3195,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c5",
+      "chunk_start": 30.3195,
+      "chunk_end": 30.7663,
+      "word_idx": 0,
+      "text": "vai",
+      "t_start": 30.3195,
+      "t_end": 30.4218,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c5",
+      "chunk_start": 30.3195,
+      "chunk_end": 30.7663,
+      "word_idx": 1,
+      "text": "ser",
+      "t_start": 30.4218,
+      "t_end": 30.5922,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c5",
+      "chunk_start": 30.3195,
+      "chunk_end": 30.7663,
+      "word_idx": 2,
+      "text": "a",
+      "t_start": 30.5922,
+      "t_end": 30.6263,
+      "highlight": false
+    },
+    {
+      "scene": "S8",
+      "chunk_id": "b8_finale_c6",
+      "chunk_start": 30.6263,
+      "chunk_end": 31.1754,
+      "word_idx": 0,
+      "text": "mesma",
+      "t_start": 30.6263,
+      "t_end": 31.0354,
+      "highlight": true
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.04,
+      "type": "whoosh_punch",
+      "gain": 0.55,
+      "pan": 0.0,
+      "label": "S1 intro snap"
+    },
+    {
+      "time_sec": 0.85,
+      "type": "paper_flip",
+      "gain": 0.65,
+      "pan": -0.1,
+      "label": "S1 calendar 3D flip"
+    },
+    {
+      "time_sec": 1.35,
+      "type": "tape_pop",
+      "gain": 0.68,
+      "pan": 0.0,
+      "label": "S1 calendar sticks to wall"
+    },
+    {
+      "time_sec": 2.552,
+      "type": "whoosh_up",
+      "gain": 0.52,
+      "pan": 0.0,
+      "label": "S2 slide transition"
+    },
+    {
+      "time_sec": 3.122,
+      "type": "scissors_snip",
+      "gain": 0.58,
+      "pan": -0.2,
+      "label": "S2 snip 1"
+    },
+    {
+      "time_sec": 3.822,
+      "type": "scissors_snip",
+      "gain": 0.55,
+      "pan": 0.2,
+      "label": "S2 snip 2"
+    },
+    {
+      "time_sec": 4.422,
+      "type": "ui_pop",
+      "gain": 0.52,
+      "pan": -0.15,
+      "label": "S2 pill 1"
+    },
+    {
+      "time_sec": 4.822,
+      "type": "ui_pop",
+      "gain": 0.52,
+      "pan": 0.15,
+      "label": "S2 pill 2"
+    },
+    {
+      "time_sec": 5.222,
+      "type": "ui_pop",
+      "gain": 0.56,
+      "pan": 0.0,
+      "label": "S2 pill 3"
+    },
+    {
+      "time_sec": 5.916,
+      "type": "whoosh_punch",
+      "gain": 0.55,
+      "pan": 0.0,
+      "label": "S3 burgundy cut"
+    },
+    {
+      "time_sec": 6.686,
+      "type": "ui_ding",
+      "gain": 0.45,
+      "pan": 0.0,
+      "label": "S3 eye focus"
+    },
+    {
+      "time_sec": 8.896,
+      "type": "whoosh_up",
+      "gain": 0.5,
+      "pan": 0.0,
+      "label": "S4 cream cut"
+    },
+    {
+      "time_sec": 9.255,
+      "type": "ui_pop",
+      "gain": 0.62,
+      "pan": -0.25,
+      "label": "S4 word pop: calendarios"
+    },
+    {
+      "time_sec": 10.036,
+      "type": "ui_pop",
+      "gain": 0.62,
+      "pan": 0.25,
+      "label": "S4 word pop: paineis"
+    },
+    {
+      "time_sec": 10.583,
+      "type": "ui_pop",
+      "gain": 0.62,
+      "pan": 0.0,
+      "label": "S4 word pop: atividades"
+    },
+    {
+      "time_sec": 12.772,
+      "type": "whoosh_punch",
+      "gain": 0.55,
+      "pan": 0.0,
+      "label": "S5 panel cut"
+    },
+    {
+      "time_sec": 13.242,
+      "type": "paper_flip",
+      "gain": 0.42,
+      "pan": -0.25,
+      "label": "S5 piece land"
+    },
+    {
+      "time_sec": 13.542,
+      "type": "paper_flip",
+      "gain": 0.42,
+      "pan": 0.25,
+      "label": "S5 piece land"
+    },
+    {
+      "time_sec": 13.842,
+      "type": "paper_flip",
+      "gain": 0.42,
+      "pan": -0.15,
+      "label": "S5 piece land"
+    },
+    {
+      "time_sec": 14.142,
+      "type": "paper_flip",
+      "gain": 0.42,
+      "pan": 0.15,
+      "label": "S5 piece land"
+    },
+    {
+      "time_sec": 15.392,
+      "type": "whoosh_punch",
+      "gain": 0.52,
+      "pan": 0.0,
+      "label": "S6 cascade start"
+    },
+    {
+      "time_sec": 15.572,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": -0.28,
+      "label": "S6 flip 1"
+    },
+    {
+      "time_sec": 15.792,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": 0.28,
+      "label": "S6 flip 2"
+    },
+    {
+      "time_sec": 16.012,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": -0.28,
+      "label": "S6 flip 3"
+    },
+    {
+      "time_sec": 16.232,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": 0.28,
+      "label": "S6 flip 4"
+    },
+    {
+      "time_sec": 16.452,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": -0.28,
+      "label": "S6 flip 5"
+    },
+    {
+      "time_sec": 16.672,
+      "type": "paper_flip",
+      "gain": 0.44,
+      "pan": 0.28,
+      "label": "S6 flip 6"
+    },
+    {
+      "time_sec": 16.942,
+      "type": "riser_reveal",
+      "gain": 0.55,
+      "pan": 0.0,
+      "label": "S6 blurred logo reveal"
+    },
+    {
+      "time_sec": 21.186,
+      "type": "paper_wipe",
+      "gain": 0.65,
+      "pan": 0.0,
+      "label": "S7 giant calendar wipe"
+    },
+    {
+      "time_sec": 21.426,
+      "type": "sharp_click",
+      "gain": 0.92,
+      "pan": 0.0,
+      "label": "S7 ONE SHARP CLICK"
+    },
+    {
+      "time_sec": 25.602,
+      "type": "paper_flip",
+      "gain": 0.52,
+      "pan": 0.0,
+      "label": "S8 date card flip"
+    },
+    {
+      "time_sec": 25.682,
+      "type": "school_bell",
+      "gain": 0.46,
+      "pan": 0.0,
+      "label": "S8 school bell"
+    }
+  ]
+}

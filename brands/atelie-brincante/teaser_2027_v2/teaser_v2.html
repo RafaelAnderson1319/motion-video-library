@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Teaser V2 01.01.2027</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 720px; height: 1280px; overflow: hidden;
+    background: #22040B;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage {
+    position: relative; width: 720px; height: 1280px;
+    overflow: hidden; background: #651424;
+    perspective: 1400px;
+  }
+  .scene {
+    position: absolute; inset: 0;
+    opacity: 0; transform-style: preserve-3d;
+    overflow: hidden;
+  }
+
+  /* ---- SHARED BACKDROPS & GRIDS ---- */
+  .bg-burgundy-wall {
+    position: absolute; inset: -30px;
+    background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat;
+  }
+  .bg-vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, rgba(101,20,36,0.08) 12%, rgba(36,4,12,0.58) 72%, rgba(16,1,5,0.88) 100%);
+  }
+  .bg-cream-studio {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, #FBF0DF 0%, #FBF0DF 68%, #F2DEC6 100%);
+  }
+  .dot-grid {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(101,20,36,0.13) 1.5px, transparent 1.5px);
+    background-size: 32px 32px;
+  }
+  .line-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(101,20,36,0.065) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(101,20,36,0.065) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .dark-organic-bg {
+    position: absolute; inset: -60px;
+    background:
+      radial-gradient(circle at 24% 28%, rgba(255,88,37,0.42) 0%, transparent 48%),
+      radial-gradient(circle at 78% 72%, rgba(101,20,36,0.95) 0%, transparent 55%),
+      linear-gradient(155deg, #4B0C1A 0%, #24040B 55%, #651424 100%);
+  }
+
+  /* ---- SCENE 1: Orange Flash -> Burgundy Wall + 3D Calendar + Neon Outline ---- */
+  #s1-orange-flash {
+    position: absolute; inset: 0;
+    background: #FF5825;
+    display: flex; align-items: center; justify-content: center;
+    z-index: 20;
+  }
+  #s1-flash-label {
+    font-family: Georgia, serif; font-size: 72px; font-weight: 700;
+    color: #FFF4EC; letter-spacing: -1px;
+  }
+  #s1-cal-wrap {
+    position: absolute; left: 50%; top: 41%;
+    width: 440px; height: 440px; margin: -220px 0 0 -220px;
+    transform-style: preserve-3d;
+  }
+  #s1-cal-card {
+    position: relative; width: 100%; height: 100%;
+    border-radius: 18px; overflow: hidden;
+    box-shadow: 0 34px 72px rgba(14,1,5,0.75);
+    background: #651424;
+  }
+  #s1-cal-card img {
+    width: 118%; height: 118%; margin: -9% 0 0 -9%; object-fit: cover; display: block;
+  }
+  #s1-neon-svg {
+    position: absolute; inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px);
+    overflow: visible;
+  }
+
+  /* ---- SCENE 2: Cream Studio + 3D Scissors (seamless multiply) + Falling Pain Pills into Trash ---- */
+  #s2-scissors-wrap {
+    position: absolute; left: 50%; top: 30%;
+    width: 440px; height: 440px; margin: -220px 0 0 -220px;
+  }
+  #s2-scissors-wrap img {
+    width: 100%; height: 100%; object-fit: contain;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+  }
+  .pain-pill {
+    position: absolute; left: 50%;
+    padding: 16px 34px; border-radius: 999px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 27px; font-weight: 700; letter-spacing: -0.3px;
+    white-space: nowrap;
+    box-shadow: 0 14px 32px rgba(101,20,36,0.22);
+    transform: translate(-50%, 0);
+    opacity: 0;
+  }
+  .pain-pill.burg { background: #651424; color: #FFF4EC; border: 2px solid #8A1E34; }
+  .pain-pill.oran { background: #FF5825; color: #FFF4EC; }
+  #s2-trash {
+    position: absolute; left: 50%; top: 69%;
+    width: 130px; height: 130px; margin-left: -65px;
+    opacity: 0.92;
+  }
+
+  /* ---- SCENE 3: Deep Burgundy Organic + Animated Blinking Eye + 3 Orbiting Glowing Badges ---- */
+  #s3-eye-wrap {
+    position: absolute; left: 50%; top: 43%;
+    width: 340px; height: 210px; margin: -105px 0 0 -170px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .s3-badge {
+    position: absolute; width: 136px; height: 136px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #FFF4EC 0%, #FFC4A3 55%, #FF5825 100%);
+    box-shadow: 0 18px 45px rgba(16,1,5,0.6), 0 0 32px rgba(255,88,37,0.55);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0;
+  }
+
+  /* ---- SCENE 4: Cream Studio + 3D Craft Kit + Exact Word-Synced Feature Pills & Dashed Arrows ---- */
+  #s4-kit-wrap {
+    position: absolute; left: 50%; top: 42%;
+    width: 520px; height: 520px; margin: -260px 0 0 -260px;
+  }
+  #s4-kit-wrap img {
+    width: 100%; height: 100%; object-fit: contain;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 60%, transparent 75%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 60%, transparent 75%);
+  }
+  .feat-badge {
+    position: absolute;
+    padding: 15px 30px; border-radius: 16px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 28px; font-weight: 800; letter-spacing: -0.2px;
+    box-shadow: 0 16px 34px rgba(101,20,36,0.24);
+    opacity: 0;
+  }
+  .feat-badge.orange { background: #FF5825; color: #FFF4EC; }
+  .feat-badge.burgundy { background: #651424; color: #FFF4EC; }
+  #s4-arrows { position: absolute; inset: 0; }
+
+  /* ---- SCENE 5: Burgundy Wall + Assembling 3D Wall Panel + Bursting Paper Pieces ---- */
+  #s5-panel-wrap {
+    position: absolute; left: 50%; top: 41%;
+    width: 510px; height: 730px; margin: -365px 0 0 -255px;
+    border-radius: 26px; overflow: hidden;
+    box-shadow: 0 36px 88px rgba(14,1,5,0.82), 0 0 55px rgba(255,88,37,0.26);
+    opacity: 0;
+  }
+  #s5-panel-wrap img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); }
+  #s5-pieces { position: absolute; inset: 0; }
+  .cut-piece {
+    position: absolute;
+    filter: drop-shadow(0 14px 18px rgba(16,2,6,0.62));
+  }
+
+  /* ---- SCENE 6 & 7: Rapid Calendar Flip Cascade + Heavily Blurred Official Logo + Giant Wipe ---- */
+  #s67-logo-stage {
+    position: absolute; left: 50%; top: 41%;
+    width: 440px; height: 440px; margin: -220px 0 0 -220px;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0;
+  }
+  #s67-halo {
+    position: absolute; width: 410px; height: 410px; border-radius: 50%;
+    border: 5px solid #FF5825;
+    box-shadow:
+      0 0 26px rgba(255,88,37,0.95),
+      0 0 68px rgba(255,88,37,0.68),
+      0 0 130px rgba(255,88,37,0.38),
+      inset 0 0 42px rgba(255,88,37,0.45);
+  }
+  #s67-disc {
+    position: absolute; width: 344px; height: 344px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,244,236,0.95) 0%, rgba(255,244,236,0.78) 65%, rgba(255,196,163,0) 100%);
+    filter: blur(18px);
+  }
+  #s67-logo {
+    position: relative; width: 300px; height: 300px; object-fit: contain;
+    /* Official logo untouched — STRICTLY blurred & unreadable! */
+    filter: blur(21px);
+  }
+  .flip-page {
+    position: absolute; left: 50%; top: 41%;
+    width: 340px; height: 370px; margin: -185px 0 0 -170px;
+    border-radius: 16px; background: #FFF4EC;
+    border: 3px solid #FFC4A3;
+    box-shadow: 0 24px 55px rgba(12,1,4,0.72);
+    overflow: hidden; opacity: 0;
+  }
+  .fp-top { height: 54px; background: #FF5825; border-bottom: 4px dotted #FFF4EC; }
+  .fp-grid {
+    display: grid; grid-template-columns: repeat(7, 1fr);
+    gap: 8px 4px; padding: 20px 16px;
+    font-family: Georgia, serif; font-size: 20px; font-weight: 700; text-align: center;
+  }
+  #s7-wipe-page {
+    position: absolute; left: 50%; top: 43%;
+    width: 680px; height: 820px; margin: -410px 0 0 -340px;
+    border-radius: 24px; background: #FFF4EC;
+    border: 5px solid #FFC4A3;
+    box-shadow: -40px 0 100px rgba(10,1,4,0.9), 40px 0 100px rgba(10,1,4,0.9);
+    overflow: hidden; opacity: 0; z-index: 30;
+  }
+  #s7-wipe-page .fp-top { height: 100px; }
+  #s7-wipe-page .fp-grid { font-size: 36px; gap: 22px 10px; padding: 38px 28px; }
+
+  /* ---- SCENE 8: FINALE — 100% SOLID OPAQUE 3D CALENDAR DATE PLAQUE (ZERO TRANSPARENCY BUG!) ---- */
+  #s8-bg-panel {
+    position: absolute; inset: 0;
+    background: url("assets/wall_panel_3d_craft.jpg") center/cover no-repeat;
+    opacity: 0.16; filter: blur(8px) brightness(0.6);
+  }
+  #s8-top-logo-wrap {
+    position: absolute; left: 50%; top: 18%;
+    width: 220px; height: 220px; margin: -110px 0 0 -110px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s8-top-halo {
+    position: absolute; inset: -14px; border-radius: 50%;
+    border: 3px solid rgba(255,88,37,0.75);
+    background: radial-gradient(circle, rgba(255,244,236,0.68) 0%, rgba(255,88,37,0.34) 55%, rgba(101,20,36,0) 78%);
+    filter: blur(12px);
+  }
+  #s8-top-logo {
+    position: relative; width: 175px; height: 175px; object-fit: contain;
+    filter: blur(19px);
+  }
+  /* 100% SOLID OPAQUE PHYSICAL CALENDAR CARD — NO ALPHA BLEED POSSIBLE! */
+  #s8-card-wrap {
+    position: absolute; left: 50%; top: 52%;
+    width: 576px; height: 390px; margin: -195px 0 0 -288px;
+    transform-style: preserve-3d;
+  }
+  #s8-card-solid {
+    position: relative; width: 100%; height: 100%;
+    border-radius: 26px;
+    background-color: #2B0610; /* 100% SOLID OPAQUE DEEP BURGUNDY! */
+    border: 4px solid #FF5825;
+    box-shadow:
+      0 36px 90px rgba(8,1,3,0.92),
+      0 0 42px rgba(255,88,37,0.62);
+    overflow: hidden;
+  }
+  #s8-card-header {
+    position: relative; width: 100%; height: 86px;
+    background-color: #FF5825; /* 100% SOLID VIBRANT ORANGE! */
+    border-bottom: 5px solid #FFC4A3;
+    display: flex; align-items: center; justify-content: space-evenly;
+    padding: 0 72px;
+  }
+  .s8-ring {
+    width: 24px; height: 48px; border-radius: 12px;
+    background: linear-gradient(180deg, #FFF4EC 0%, #FFC4A3 65%, #D67A4B 100%);
+    border: 2px solid #651424;
+    box-shadow: 0 6px 12px rgba(20,2,6,0.55);
+    transform: translateY(-10px);
+  }
+  #s8-card-body {
+    position: relative; width: 100%; height: 304px;
+    background-color: #2B0610; /* 100% SOLID OPAQUE — uniform color across entire date panel! */
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s8-neon-date {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 88px; font-weight: 700; letter-spacing: 3px;
+    color: #FFF4EC;
+    text-shadow:
+      0 0 8px #FFF4EC,
+      0 0 24px #FF5825,
+      0 0 54px #FF5825,
+      0 0 105px rgba(255,88,37,0.95);
+  }
+
+  /* ---- Z4: KINETIC WORD-SYNCED SUBTITLES (LOCKED TO WORDBOUNDARY!) ---- */
+  #kinetic-caption {
+    position: absolute; left: 36px; right: 36px; bottom: 130px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 10px 14px;
+    z-index: 50;
+    min-height: 110px;
+  }
+  .k-word {
+    display: inline-block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 46px; font-weight: 700; line-height: 1.15;
+    padding: 5px 12px; border-radius: 14px;
+    transition: none;
+    will-change: transform, opacity;
+  }
+  .k-word.on-dark {
+    color: #FFF4EC;
+    text-shadow: 0 5px 22px rgba(14,1,5,0.92);
+  }
+  .k-word.on-dark.hl {
+    background: #FF5825; color: #FFF4EC;
+    box-shadow: 0 10px 28px rgba(255,88,37,0.52);
+    text-shadow: none;
+  }
+  .k-word.on-light {
+    color: #651424;
+    text-shadow: 0 4px 16px rgba(101,20,36,0.12);
+  }
+  .k-word.on-light.hl {
+    background: #FF5825; color: #FFF4EC;
+    box-shadow: 0 10px 26px rgba(255,88,37,0.38);
+    text-shadow: none;
+  }
+
+  #dust-canvas { position: absolute; inset: 0; z-index: 42; pointer-events: none; }
+  #fade-overlay { position: absolute; inset: 0; background: #180208; opacity: 0; z-index: 70; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1: Orange Intro Snap -> Burgundy Wall + 3D Calendar + Neon Outline -->
+  <div id="scene-S1" class="scene">
+    <div class="bg-burgundy-wall" id="s1-bg"></div>
+    <div class="bg-vignette"></div>
+    <div id="s1-cal-wrap">
+      <div id="s1-cal-card"><img src="assets/calendar_page_3d.jpg" alt="" /></div>
+      <svg id="s1-neon-svg" viewBox="0 0 488 488">
+        <defs>
+          <filter id="neon-f" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="8" result="b1" />
+            <feGaussianBlur stdDeviation="16" result="b2" />
+            <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+        <rect id="s1-neon-rect" x="22" y="22" width="444" height="444" rx="20" ry="20"
+          fill="none" stroke="#FF5825" stroke-width="6"
+          stroke-dasharray="1776" stroke-dashoffset="1776" filter="url(#neon-f)" />
+        <rect id="s1-neon-core" x="22" y="22" width="444" height="444" rx="20" ry="20"
+          fill="none" stroke="#FFF4EC" stroke-width="2"
+          stroke-dasharray="1776" stroke-dashoffset="1776" />
+      </svg>
+    </div>
+    <div id="s1-orange-flash"><div id="s1-flash-label">Atenção!</div></div>
+  </div>
+
+  <!-- S2: Cream Studio + 3D Craft Scissors + Dropping Pain Pills into Trash -->
+  <div id="scene-S2" class="scene">
+    <div class="bg-cream-studio"></div>
+    <div class="dot-grid"></div>
+    <div id="s2-scissors-wrap"><img src="assets/craft_scissors_3d.jpg" alt="" /></div>
+    <div id="s2-pill-1" class="pain-pill burg">Horas recortando</div>
+    <div id="s2-pill-2" class="pain-pill oran">Sem tempo pra criar</div>
+    <div id="s2-pill-3" class="pain-pill burg">Mural sempre igual</div>
+    <svg id="s2-trash" viewBox="0 0 120 120">
+      <rect x="28" y="34" width="64" height="72" rx="10" fill="#651424"/>
+      <rect x="20" y="22" width="80" height="11" rx="5" fill="#FF5825"/>
+      <rect x="46" y="13" width="28" height="9" rx="4" fill="#FF5825"/>
+      <line x1="46" y1="48" x2="46" y2="92" stroke="#FFF4EC" stroke-width="6" stroke-linecap="round"/>
+      <line x1="60" y1="48" x2="60" y2="92" stroke="#FFF4EC" stroke-width="6" stroke-linecap="round"/>
+      <line x1="74" y1="48" x2="74" y2="92" stroke="#FFF4EC" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- S3: Deep Burgundy Organic + Blinking Eye + 3 Orbiting Glowing Badges -->
+  <div id="scene-S3" class="scene">
+    <div class="dark-organic-bg" id="s3-bg"></div>
+    <div id="s3-eye-wrap">
+      <svg id="s3-eye-svg" width="340" height="200" viewBox="0 0 340 200">
+        <defs>
+          <clipPath id="eye-clip">
+            <path id="eye-lid-path" d="M20,100 Q170,-10 320,100 Q170,210 20,100 Z"/>
+          </clipPath>
+        </defs>
+        <path id="eye-sclera" d="M20,100 Q170,-10 320,100 Q170,210 20,100 Z" fill="#FFF4EC" />
+        <g clip-path="url(#eye-clip)">
+          <g id="eye-iris-group">
+            <circle cx="170" cy="100" r="56" fill="#FF5825"/>
+            <circle cx="170" cy="100" r="30" fill="#651424"/>
+            <circle cx="152" cy="82" r="11" fill="#FFF4EC" opacity="0.95"/>
+            <circle cx="186" cy="112" r="5" fill="#FFC4A3" opacity="0.8"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <!-- 3 icon badges -->
+    <div id="s3-b1" class="s3-badge" style="left:82px; top:200px;">
+      <svg width="64" height="64" viewBox="0 0 64 64"><rect x="10" y="14" width="44" height="40" rx="8" fill="#651424"/><rect x="10" y="14" width="44" height="14" rx="6" fill="#FF5825"/><circle cx="22" cy="38" r="4" fill="#FFF4EC"/><circle cx="32" cy="38" r="4" fill="#FFF4EC"/><circle cx="42" cy="38" r="4" fill="#FFF4EC"/></svg>
+    </div>
+    <div id="s3-b2" class="s3-badge" style="right:82px; top:200px;">
+      <svg width="64" height="64" viewBox="0 0 64 64"><polygon points="32,8 39,24 56,26 43,38 46,55 32,46 18,55 21,38 8,26 25,24" fill="#651424"/></svg>
+    </div>
+    <div id="s3-b3" class="s3-badge" style="left:292px; top:665px;">
+      <svg width="64" height="64" viewBox="0 0 64 64"><path d="M16 48 L46 18 L52 24 L22 54 L12 56 Z" fill="#651424"/><circle cx="46" cy="18" r="6" fill="#FFF4EC"/></svg>
+    </div>
+  </div>
+
+  <!-- S4: Cream Studio + 3D Craft Kit + Exact Word-Synced Pills & Dashed Arrows -->
+  <div id="scene-S4" class="scene">
+    <div class="bg-cream-studio"></div>
+    <div class="line-grid"></div>
+    <div id="s4-kit-wrap"><img src="assets/classroom_craft_cluster_3d.jpg" alt="" /></div>
+    <svg id="s4-arrows" viewBox="0 0 720 1280">
+      <path id="s4-arr-1" d="M195,245 Q215,310 275,355" fill="none" stroke="#FF5825" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" opacity="0"/>
+      <path id="s4-arr-2" d="M535,280 Q505,345 455,390" fill="none" stroke="#651424" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" opacity="0"/>
+      <path id="s4-arr-3" d="M360,835 Q360,785 360,730" fill="none" stroke="#FF5825" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" opacity="0"/>
+    </svg>
+    <div id="s4-f1" class="feat-badge orange" style="left:64px; top:175px;">Calendários</div>
+    <div id="s4-f2" class="feat-badge burgundy" style="right:64px; top:215px;">Painéis 3D</div>
+    <div id="s4-f3" class="feat-badge orange" style="left:50%; top:830px; transform:translateX(-50%);">Atividades</div>
+  </div>
+
+  <!-- S5: Burgundy Wall + Flying Cutouts -> 3D Wall Panel -->
+  <div id="scene-S5" class="scene">
+    <div class="bg-burgundy-wall" id="s5-bg"></div>
+    <div class="bg-vignette"></div>
+    <div id="s5-panel-wrap"><img src="assets/wall_panel_3d_craft.jpg" alt="" /></div>
+    <div id="s5-pieces"></div>
+  </div>
+
+  <!-- S6 & S7: Rapid Calendar Flip Cascade -> Blurred Logo -> Pull Focus -> Giant Wipe + Click -->
+  <div id="scene-S67" class="scene">
+    <div class="bg-burgundy-wall" id="s67-bg"></div>
+    <div class="bg-vignette"></div>
+    <div id="s67-logo-stage">
+      <div id="s67-halo"></div>
+      <div id="s67-disc"></div>
+      <img id="s67-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s6-pages"></div>
+    <div id="s7-wipe-page">
+      <div class="fp-top"></div>
+      <div class="fp-grid" id="s7-wipe-grid"></div>
+    </div>
+  </div>
+
+  <!-- S8: FINALE — 100% SOLID OPAQUE 3D CALENDAR DATE CARD (01.01.2027) -->
+  <div id="scene-S8" class="scene">
+    <div class="bg-burgundy-wall"></div>
+    <div id="s8-bg-panel"></div>
+    <div class="bg-vignette"></div>
+    <div id="s8-top-logo-wrap">
+      <div id="s8-top-halo"></div>
+      <img id="s8-top-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s8-card-wrap">
+      <div id="s8-card-solid">
+        <div id="s8-card-header">
+          <div class="s8-ring"></div><div class="s8-ring"></div>
+          <div class="s8-ring"></div><div class="s8-ring"></div>
+        </div>
+        <div id="s8-card-body">
+          <div id="s8-neon-date">01.01.2027</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="dust-canvas" width="720" height="1280"></canvas>
+  <div id="kinetic-caption"></div>
+  <div id="fade-overlay"></div>
+</div>
+
+<script>
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const norm = (t, t0, t1) => clamp((t - t0) / Math.max(0.0001, t1 - t0), 0, 1);
+const easeOutExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const easeInOutQuart = x => x < 0.5 ? 8*x*x*x*x : 1 - Math.pow(-2*x + 2, 4)/2;
+const easeOutQuint = x => 1 - Math.pow(1 - x, 5);
+const easeOutCubic = x => 1 - Math.pow(1 - x, 3);
+function springOut(x, zeta = 0.58, omega = 13.5) {
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  const wd = omega * Math.sqrt(Math.max(0.01, 1 - zeta * zeta));
+  const f = (u) => 1 - Math.exp(-zeta*omega*u)*(Math.cos(wd*u)+(zeta/Math.sqrt(1-zeta*zeta))*Math.sin(wd*u));
+  return f(x) / f(1);
+}
+
+// Deterministic dust
+let seed = 202702;
+const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const dust = Array.from({ length: 54 }, () => ({
+  x: rand() * 720, y: rand() * 1280, r: 1.5 + rand() * 3.8,
+  vx: (rand() - 0.4) * 18, vy: -(12 + rand() * 24), phase: rand() * 6.28,
+  alpha: 0.16 + rand() * 0.44,
+  color: rand() > 0.4 ? '#FFF4EC' : (rand() > 0.5 ? '#FFC4A3' : '#FF5825')
+}));
+
+// Build calendar grids (NUMBERS ONLY!)
+function fillGrid(el, days, offset) {
+  let h = '';
+  for (let i = 0; i < offset; i++) h += '<div></div>';
+  for (let d = 1; d <= days; d++) {
+    const wk = ((offset + d - 1) % 7 === 0);
+    h += `<div style="color:${wk ? '#FF5825' : '#651424'}">${d}</div>`;
+  }
+  el.innerHTML = h;
+}
+fillGrid(document.getElementById('s7-wipe-grid'), 31, 5);
+
+const s6PagesLayer = document.getElementById('s6-pages');
+const s6Pages = [];
+const mDays = [31, 28, 31, 30, 31, 30];
+const mOffs = [5, 1, 1, 4, 6, 2];
+for (let i = 0; i < 6; i++) {
+  const d = document.createElement('div');
+  d.className = 'flip-page';
+  d.innerHTML = `<div class="fp-top"></div><div class="fp-grid"></div>`;
+  fillGrid(d.querySelector('.fp-grid'), mDays[i], mOffs[i]);
+  s6PagesLayer.appendChild(d);
+  s6Pages.push({ el: d, idx: i, ang: (i / 6) * Math.PI * 2 });
+}
+
+// Scene 5 flying paper pieces
+const s5Layer = document.getElementById('s5-pieces');
+const starSVG = (c, sz) => `<svg width="${sz}" height="${sz}" viewBox="0 0 100 100"><polygon points="50,6 63,36 96,38 71,59 79,92 50,74 21,92 29,59 4,38 37,36" fill="${c}" stroke="#FFF4EC" stroke-width="4"/></svg>`;
+const cloudSVG = (sz) => `<svg width="${sz}" height="${Math.round(sz*0.64)}" viewBox="0 0 180 115"><path d="M36 98 H144 C162 98 174 86 174 70 C174 55 162 44 147 44 C144 23 126 8 104 8 C84 8 68 20 62 37 C56 34 50 33 44 33 C24 33 8 49 8 68 C8 85 20 98 36 98 Z" fill="#FFF4EC" stroke="#FFC4A3" stroke-width="4"/></svg>`;
+const s5Specs = [
+  { html: cloudSVG(155), sx: -220, sy: 240, tx: 145, ty: 400, r0: -28, r1: -3, off: 0.15 },
+  { html: cloudSVG(145), sx: 840, sy: 260, tx: 420, ty: 420, r0: 28, r1: 4, off: 0.30 },
+  { html: starSVG('#FF5825', 86), sx: -120, sy: 680, tx: 155, ty: 560, r0: -120, r1: -10, off: 0.45 },
+  { html: starSVG('#FFC4A3', 78), sx: 840, sy: 700, tx: 490, ty: 550, r0: 130, r1: 12, off: 0.60 },
+  { html: starSVG('#FFF4EC', 64), sx: 360, sy: -100, tx: 330, ty: 200, r0: -90, r1: 0, off: 0.75 },
+];
+const s5Pieces = s5Specs.map(sp => {
+  const el = document.createElement('div');
+  el.className = 'cut-piece';
+  el.innerHTML = sp.html;
+  s5Layer.appendChild(el);
+  return { ...sp, el };
+});
+
+let TL = null;
+let SC = {};
+let CHUNKS = [];
+let READY = false;
+
+async function init() {
+  const resp = await fetch('master_timeline.json');
+  TL = await resp.json();
+  TL.scenes.forEach(s => { SC[s.scene] = s; });
+
+  // Group words by chunk_id
+  const map = new Map();
+  for (const w of TL.words) {
+    if (!map.has(w.chunk_id)) {
+      map.set(w.chunk_id, {
+        id: w.chunk_id, scene: w.scene,
+        start: w.chunk_start, end: w.chunk_end, words: []
+      });
+    }
+    map.get(w.chunk_id).words.push(w);
+  }
+  CHUNKS = Array.from(map.values());
+  READY = true;
+  window.renderFrame(0);
+}
+window.isReady = () => READY && Array.from(document.images).every(im => im.complete && im.naturalWidth > 0);
+
+const elS1 = document.getElementById('scene-S1');
+const elS2 = document.getElementById('scene-S2');
+const elS3 = document.getElementById('scene-S3');
+const elS4 = document.getElementById('scene-S4');
+const elS5 = document.getElementById('scene-S5');
+const elS67 = document.getElementById('scene-S67');
+const elS8 = document.getElementById('scene-S8');
+const capBox = document.getElementById('kinetic-caption');
+const dustCanvas = document.getElementById('dust-canvas');
+const dCtx = dustCanvas.getContext('2d');
+const fadeOv = document.getElementById('fade-overlay');
+
+let lastChunkId = null;
+
+function renderKineticCaption(t, activeScene) {
+  // Hide captions during clean final hold of 01.01.2027 after narrator finishes!
+  if (t > SC.S8.t_voice_end + 0.15) {
+    capBox.innerHTML = '';
+    lastChunkId = null;
+    return;
+  }
+  const active = CHUNKS.find(c => t >= c.start - 0.04 && t <= c.end);
+  if (!active) {
+    capBox.innerHTML = '';
+    lastChunkId = null;
+    return;
+  }
+  const isLightBg = (activeScene === 'S2' || activeScene === 'S4');
+  const clsBase = isLightBg ? 'on-light' : 'on-dark';
+
+  if (lastChunkId !== active.id) {
+    capBox.innerHTML = active.words.map((w, i) =>
+      `<span class="k-word ${clsBase}${w.highlight ? ' hl' : ''}" id="kw-${i}">${w.text}</span>`
+    ).join('');
+    lastChunkId = active.id;
+  }
+  active.words.forEach((w, i) => {
+    const sp = document.getElementById(`kw-${i}`);
+    if (!sp) return;
+    const p = norm(t, w.t_start - 0.04, w.t_start + 0.14);
+    const e = springOut(p, 0.56, 15.0);
+    const spoken = t >= w.t_start - 0.04;
+    const isCurrent = t >= w.t_start - 0.04 && t <= w.t_end + 0.08;
+    // Dead-centered karaoke style: upcoming words sit softly at 0.30, spoken words pop cleanly to 1.0!
+    const op = spoken ? lerp(0.35, 1.0, clamp(p * 2.2, 0, 1)) : 0.28;
+    const sc = spoken ? (isCurrent ? lerp(0.92, 1.06, e) : 1.0) : 0.94;
+    const ty = spoken ? lerp(10, 0, easeOutExpo(p)) : 6;
+    sp.style.opacity = op.toFixed(3);
+    sp.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) scale(${sc.toFixed(4)})`;
+    // Only light up highlight pill box once the word is actually spoken!
+    if (w.highlight) {
+      if (spoken) sp.classList.add('hl');
+      else sp.classList.remove('hl');
+    }
+  });
+}
+
+function drawDust(t, isDark) {
+  dCtx.clearRect(0, 0, 720, 1280);
+  if (!isDark) return;
+  for (const p of dust) {
+    const x = ((p.x + p.vx * t + Math.sin(t * 1.1 + p.phase) * 16) % 760 + 760) % 760 - 20;
+    const y = ((p.y + p.vy * t) % 1320 + 1320) % 1320 - 20;
+    const pulse = 0.6 + 0.4 * Math.sin(t * 2.2 + p.phase);
+    dCtx.save();
+    dCtx.globalAlpha = p.alpha * pulse;
+    dCtx.shadowColor = '#FF5825';
+    dCtx.shadowBlur = 8;
+    dCtx.fillStyle = p.color;
+    dCtx.beginPath();
+    dCtx.arc(x, y, p.r, 0, Math.PI * 2);
+    dCtx.fill();
+    dCtx.restore();
+  }
+}
+
+window.renderFrame = function(t) {
+  if (!TL) return;
+  const kp = TL.key_sync_points;
+
+  // Determine active scene (snappy cuts!)
+  let activeScene = 'S8';
+  for (const s of TL.scenes) {
+    if (t >= s.t_start && t < s.t_end) { activeScene = s.scene; break; }
+  }
+  elS1.style.opacity = activeScene === 'S1' ? '1' : '0';
+  elS2.style.opacity = activeScene === 'S2' ? '1' : '0';
+  elS3.style.opacity = activeScene === 'S3' ? '1' : '0';
+  elS4.style.opacity = activeScene === 'S4' ? '1' : '0';
+  elS5.style.opacity = activeScene === 'S5' ? '1' : '0';
+  elS67.style.opacity = (activeScene === 'S6' || activeScene === 'S7A' || activeScene === 'S7B') ? '1' : '0';
+  elS8.style.opacity = activeScene === 'S8' ? '1' : '0';
+
+  // ==================== S1: Orange Flash -> Burgundy Wall + 3D Calendar + Neon Outline ====================
+  if (activeScene === 'S1') {
+    const s = SC.S1;
+    const fl = document.getElementById('s1-orange-flash');
+    const flP = easeOutExpo(norm(t, 0.24, 0.56));
+    fl.style.transform = `translate3d(0, ${lerp(0, -1280, flP).toFixed(1)}px, 0)`;
+    const bgScale = lerp(1.08, 1.0, easeOutCubic(norm(t, 0.24, 2.55)));
+    document.getElementById('s1-bg').style.transform = `scale(${bgScale.toFixed(4)})`;
+
+    // Calendar 3D flip synced to s1 paper_flip (t_voice_start + 0.65) and sticks at +1.15!
+    const tFlip = s.t_voice_start + 0.62;
+    const tStick = s.t_voice_start + 1.15;
+    const fp = norm(t, tFlip, tStick);
+    const eFlip = springOut(fp, 0.62, 12.5);
+    const cw = document.getElementById('s1-cal-wrap');
+    cw.style.opacity = norm(t, tFlip, tFlip + 0.14).toFixed(3);
+    cw.style.transform = `translate3d(${lerp(-380, 0, easeOutExpo(fp)).toFixed(1)}px, ${lerp(-90, 0, easeOutExpo(fp)).toFixed(1)}px, ${lerp(220, 0, easeOutExpo(fp)).toFixed(1)}px) rotateY(${lerp(-85, 0, eFlip).toFixed(1)}deg) rotateZ(${lerp(-14, -1.5, eFlip).toFixed(1)}deg) scale(${lerp(0.75, 1.0, eFlip).toFixed(4)})`;
+
+    // Neon outline ignites right on tStick!
+    const np = easeOutExpo(norm(t, tStick, tStick + 0.72));
+    document.getElementById('s1-neon-rect').setAttribute('stroke-dashoffset', (1776 * (1 - np)).toFixed(1));
+    document.getElementById('s1-neon-core').setAttribute('stroke-dashoffset', (1776 * (1 - np)).toFixed(1));
+  }
+
+  // ==================== S2: Cream Studio + 3D Scissors + Pain Pills into Trash ====================
+  if (activeScene === 'S2') {
+    const s = SC.S2;
+    const inP = easeOutExpo(norm(t, s.t_start, s.t_start + 0.38));
+    elS2.style.transform = `translate3d(0, ${lerp(180, 0, inP).toFixed(1)}px, 0)`;
+
+    // 3D scissors spring in + snip pulses locked EXACTLY to +0.35s & +1.05s SFX!
+    const scIn = springOut(norm(t, s.t_start + 0.05, s.t_start + 0.55), 0.55, 13.0);
+    const sn1 = Math.sin(norm(t, s.t_voice_start + 0.35, s.t_voice_start + 0.55) * Math.PI);
+    const sn2 = Math.sin(norm(t, s.t_voice_start + 1.05, s.t_voice_start + 1.25) * Math.PI);
+    const snipBoost = 1 + 0.11 * (sn1 + sn2);
+    const snipRot = -6 * sn1 + 6 * sn2 + Math.sin(t * 2.5) * 2;
+    document.getElementById('s2-scissors-wrap').style.transform = `scale(${(scIn * snipBoost).toFixed(4)}) rotate(${snipRot.toFixed(2)}deg)`;
+
+    // 3 pain pills drop into trash on EXACT ui_pop timestamps (+1.65, +2.05, +2.45)
+    const pills = [
+      { id: 's2-pill-1', t0: s.t_voice_start + 1.65, yEnd: 650, rot: -4 },
+      { id: 's2-pill-2', t0: s.t_voice_start + 2.05, yEnd: 720, rot: 3 },
+      { id: 's2-pill-3', t0: s.t_voice_start + 2.45, yEnd: 790, rot: -2 },
+    ];
+    pills.forEach(pl => {
+      const el = document.getElementById(pl.id);
+      const p = norm(t, pl.t0, pl.t0 + 0.42);
+      const e = springOut(p, 0.58, 14.0);
+      el.style.opacity = norm(t, pl.t0, pl.t0 + 0.08).toFixed(3);
+      el.style.top = `${lerp(520, pl.yEnd, e).toFixed(1)}px`;
+      el.style.transform = `translate(-50%, 0) scale(${lerp(0.65, 1.0, e).toFixed(3)}) rotate(${pl.rot}deg)`;
+    });
+    const trP = springOut(norm(t, s.t_voice_start + 1.50, s.t_voice_start + 1.95), 0.6, 13);
+    document.getElementById('s2-trash').style.transform = `scale(${trP.toFixed(3)})`;
+  }
+
+  // ==================== S3: Burgundy Organic + Animated Blinking Eye + 3 Badges ====================
+  if (activeScene === 'S3') {
+    const s = SC.S3;
+    const loc = t - s.t_start;
+    document.getElementById('s3-bg').style.transform = `scale(${(1.0 + 0.06 * Math.sin(loc * 1.4)).toFixed(4)}) rotate(${(loc * 2.5).toFixed(2)}deg)`;
+
+    // Eye open + natural blink at +1.35s + pupil tracking left -> right -> down!
+    const openP = springOut(norm(loc, 0.05, 0.55), 0.62, 13.0);
+    const blinkPhase = Math.sin(norm(loc, 1.25, 1.48) * Math.PI);
+    const lidScaleY = openP * (1 - 0.88 * blinkPhase);
+    document.getElementById('s3-eye-wrap').style.transform = `scale(1, ${Math.max(0.06, lidScaleY).toFixed(3)})`;
+
+    // Pupil looks at badge 1 (left), badge 2 (right), badge 3 (bottom)
+    let gx = 0, gy = 0;
+    if (loc < 1.1) { gx = lerp(0, -34, easeOutCubic(norm(loc, 0.35, 0.75))); gy = lerp(0, -18, easeOutCubic(norm(loc, 0.35, 0.75))); }
+    else if (loc < 2.0) { gx = lerp(-34, 36, easeInOutQuart(norm(loc, 1.1, 1.55))); gy = -18; }
+    else { gx = lerp(36, 0, easeInOutQuart(norm(loc, 2.0, 2.45))); gy = lerp(-18, 22, easeInOutQuart(norm(loc, 2.0, 2.45))); }
+    document.getElementById('eye-iris-group').setAttribute('transform', `translate(${gx.toFixed(1)}, ${gy.toFixed(1)})`);
+
+    [
+      { id: 's3-b1', t0: 0.40 },
+      { id: 's3-b2', t0: 1.15 },
+      { id: 's3-b3', t0: 1.95 },
+    ].forEach(b => {
+      const el = document.getElementById(b.id);
+      const e = springOut(norm(loc, b.t0, b.t0 + 0.42), 0.52, 14.0);
+      el.style.opacity = norm(loc, b.t0, b.t0 + 0.10).toFixed(3);
+      el.style.transform = `scale(${e.toFixed(4)}) translateY(${(Math.sin(t * 3 + b.t0) * 6).toFixed(1)}px)`;
+    });
+  }
+
+  // ==================== S4: Cream Studio + 3D Craft Kit + EXACT Word-Synced Feature Pills ====================
+  if (activeScene === 'S4') {
+    const s = SC.S4;
+    const inP = easeOutExpo(norm(t, s.t_start, s.t_start + 0.36));
+    elS4.style.transform = `translate3d(0, ${lerp(160, 0, inP).toFixed(1)}px, 0)`;
+
+    const kitP = springOut(norm(t, s.t_start + 0.04, s.t_start + 0.62), 0.58, 12.0);
+    const kitFloat = Math.sin((t - s.t_start) * 2.4) * 7;
+    document.getElementById('s4-kit-wrap').style.transform = `scale(${kitP.toFixed(4)}) translate3d(0, ${kitFloat.toFixed(1)}px, 0) rotate(${(Math.sin(t*1.6)*1.8).toFixed(2)}deg)`;
+
+    const ft = kp.s4_feature_times;
+    const feats = [
+      { id: 's4-f1', arr: 's4-arr-1', t0: ft.calendarios || (s.t_voice_start + 0.2), baseTf: '' },
+      { id: 's4-f2', arr: 's4-arr-2', t0: ft.paineis || (s.t_voice_start + 0.9), baseTf: '' },
+      { id: 's4-f3', arr: 's4-arr-3', t0: ft.atividades || (s.t_voice_start + 1.5), baseTf: 'translateX(-50%) ' },
+    ];
+    feats.forEach(f => {
+      const p = norm(t, f.t0 - 0.04, f.t0 + 0.34);
+      const e = springOut(p, 0.52, 15.0);
+      const el = document.getElementById(f.id);
+      el.style.opacity = norm(t, f.t0 - 0.04, f.t0 + 0.08).toFixed(3);
+      el.style.transform = `${f.baseTf}scale(${lerp(0.55, 1.0, e).toFixed(4)})`;
+      document.getElementById(f.arr).style.opacity = easeOutCubic(p).toFixed(3);
+    });
+  }
+
+  // ==================== S5: Burgundy Wall + Flying Pieces -> 3D Wall Panel ====================
+  if (activeScene === 'S5') {
+    const s = SC.S5;
+    const loc = t - s.t_start;
+    const panP = easeOutExpo(norm(loc, 0.35, 1.45));
+    const pw = document.getElementById('s5-panel-wrap');
+    pw.style.opacity = panP.toFixed(3);
+    pw.style.transform = `scale(${lerp(0.84, 1.0, panP).toFixed(4)})`;
+    pw.style.filter = `blur(${lerp(6, 2.2, panP).toFixed(2)}px)`;
+
+    s5Pieces.forEach(pc => {
+      const p = norm(loc, pc.off, pc.off + 0.72);
+      const e = springOut(p, 0.65, 12.5);
+      const fade = 1 - easeOutCubic(norm(loc, 1.15, 1.95)) * 0.72;
+      pc.el.style.opacity = (norm(loc, pc.off, pc.off + 0.12) * fade).toFixed(3);
+      pc.el.style.transform = `translate3d(${lerp(pc.sx, pc.tx, e).toFixed(1)}px, ${lerp(pc.sy, pc.ty, e).toFixed(1)}px, 0) rotate(${lerp(pc.r0, pc.r1, e).toFixed(1)}deg)`;
+    });
+  }
+
+  // ==================== S6 & S7: Cascade -> Blurred Logo -> Pull Focus -> Wipe + Click ====================
+  if (activeScene === 'S6' || activeScene === 'S7A' || activeScene === 'S7B') {
+    const s6 = SC.S6;
+    const s7a = SC.S7A;
+    const s7b = SC.S7B;
+
+    // 6 calendar flips synced to s6 paper_flip SFX (s6.t_start + 0.18 + k*0.22), then swirl out at +1.55!
+    const swirlP = easeInOutQuart(norm(t, s6.t_start + 1.48, s6.t_start + 2.35));
+    s6Pages.forEach(pg => {
+      const t0 = s6.t_start + 0.16 + pg.idx * 0.22;
+      if (t < t0 || t > s6.t_start + 2.55) { pg.el.style.opacity = '0'; return; }
+      const fp = easeOutCubic(norm(t, t0, t0 + 0.34));
+      const rad = swirlP * (480 + (pg.idx % 2) * 120);
+      const ang = pg.ang + swirlP * 2.4;
+      const op = norm(t, t0, t0 + 0.08) * (1 - easeOutCubic(norm(t, s6.t_start + 1.95, s6.t_start + 2.45)));
+      pg.el.style.opacity = op.toFixed(3);
+      pg.el.style.transform = `translate3d(${(Math.cos(ang)*rad).toFixed(1)}px, ${(Math.sin(ang)*rad).toFixed(1)}px, 0) rotateY(${(lerp(95, -10, fp) + swirlP*130).toFixed(1)}deg) rotateZ(${((pg.idx - 2.5)*5 + swirlP*80).toFixed(1)}deg) scale(${(lerp(0.75, 1.0, fp) * lerp(1, 0.5, swirlP)).toFixed(3)})`;
+    });
+
+    // Blurred official logo reveal at s6.t_start + 1.55s!
+    const revP = springOut(norm(t, s6.t_start + 1.52, s6.t_start + 2.35), 0.62, 11.0);
+    const pullP = easeInOutQuart(norm(t, s7a.t_start, kp.t_sharp_click));
+    const snapBack = easeOutExpo(norm(t, kp.t_sharp_click, kp.t_sharp_click + 0.18));
+
+    // STRICTLY UNREADABLE BLUR ALWAYS: 21px -> teases to 11.5px -> snaps straight back to 24px!
+    let blurPx = 21.0;
+    let scExtra = 1.0;
+    if (t >= s7a.t_start && t < kp.t_sharp_click) {
+      blurPx = lerp(21.0, 11.5, pullP);
+      scExtra = lerp(1.0, 1.18, pullP);
+    } else if (t >= kp.t_sharp_click) {
+      blurPx = lerp(11.5, 24.0, snapBack);
+      scExtra = lerp(1.18, 0.92, snapBack);
+    }
+    const ls = document.getElementById('s67-logo-stage');
+    ls.style.opacity = norm(t, s6.t_start + 1.52, s6.t_start + 1.85).toFixed(3);
+    ls.style.transform = `scale(${(lerp(0.65, 1.0, revP) * scExtra).toFixed(4)})`;
+    document.getElementById('s67-logo').style.filter = `blur(${blurPx.toFixed(2)}px)`;
+    const hp = 1 + 0.04 * Math.sin(t * 4.0);
+    document.getElementById('s67-halo').style.transform = `scale(${hp.toFixed(4)})`;
+
+    // Giant foreground calendar wipe crossing dead center EXACTLY at kp.t_sharp_click!
+    const wpEl = document.getElementById('s7-wipe-page');
+    const w0 = kp.t_wipe_start;
+    const w1 = kp.t_sharp_click + 0.24; // center is right at t_sharp_click!
+    if (t >= w0 && t <= w1) {
+      const wp = easeInOutQuart(norm(t, w0, w1));
+      wpEl.style.opacity = '1';
+      wpEl.style.transform = `translate3d(${lerp(-840, 840, wp).toFixed(1)}px, 0, 240px) rotateY(${lerp(24, -24, wp).toFixed(1)}deg) rotateZ(${lerp(-6, 6, wp).toFixed(1)}deg)`;
+    } else {
+      wpEl.style.opacity = '0';
+    }
+  }
+
+  // ==================== S8: FINALE — 100% SOLID OPAQUE 3D CALENDAR DATE CARD ====================
+  if (activeScene === 'S8') {
+    const s = SC.S8;
+    const flipP = norm(t, s.t_start, s.t_start + 0.58);
+    const eFlip = springOut(flipP, 0.64, 12.0);
+    const cw = document.getElementById('s8-card-wrap');
+    cw.style.opacity = norm(t, s.t_start, s.t_start + 0.14).toFixed(3);
+    cw.style.transform = `translate3d(0, ${lerp(140, 0, easeOutExpo(flipP)).toFixed(1)}px, 0) rotateX(${lerp(-74, 0, eFlip).toFixed(2)}deg) scale(${lerp(0.82, 1.0, eFlip).toFixed(4)})`;
+
+    // Top blurred logo gently fades in cleanly ABOVE the card (zero overlap!)
+    document.getElementById('s8-top-logo-wrap').style.opacity = easeOutCubic(norm(t, s.t_start + 0.1, s.t_start + 0.6)).toFixed(3);
+
+    // Sharp neon ignition right at kp.t_neon_on, then holds ROCK-STILL!
+    let neon = 0.25;
+    if (t >= kp.t_neon_on && t < kp.t_neon_on + 0.28) {
+      const f = (t - kp.t_neon_on) / 0.28;
+      neon = f < 0.3 ? 1.0 : (f < 0.5 ? 0.35 : 1.0);
+    } else if (t >= kp.t_neon_on + 0.28) {
+      neon = 1.0;
+    }
+    const nd = document.getElementById('s8-neon-date');
+    nd.style.opacity = lerp(0.35, 1.0, neon).toFixed(3);
+    nd.style.textShadow = `0 0 ${(8*neon).toFixed(1)}px #FFF4EC, 0 0 ${(24*neon).toFixed(1)}px #FF5825, 0 0 ${(54*neon).toFixed(1)}px #FF5825, 0 0 ${(105*neon).toFixed(1)}px rgba(255,88,37,0.95)`;
+  }
+
+  const isDark = !(activeScene === 'S2' || activeScene === 'S4');
+  drawDust(t, isDark);
+  renderKineticCaption(t, activeScene);
+
+  // Clean fade-out last 0.75s
+  const fo = t > TL.total_duration - 0.75 ? easeInOutQuart(norm(t, TL.total_duration - 0.75, TL.total_duration)) : 0;
+  fadeOv.style.opacity = fo.toFixed(4);
+};
+
+init();
+</script>
+</body>
+</html>

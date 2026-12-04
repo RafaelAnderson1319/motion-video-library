@@ -1,0 +1,662 @@
+[
+  {
+    "id": "TYP-V01-01",
+    "role": "Monumental Hook Display (Condensed Sans)",
+    "font_style": "Ultra-condensed heavy grotesque sans-serif (Bebas/Anton/Impact style), uppercase, tight tracking",
+    "color_hex": "#623341",
+    "animation_in": "Vertical slide-up ('BUY') or horizontal left-to-right wipe/slide ('STRANGERS')",
+    "animation_out": "Swept left via camera whip-pan or hard cut",
+    "layering": "Behind 3D mask in Scene 1 (z=1) for depth; in front of suit lapel in Scene 2 (z=3)",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V01-02",
+    "role": "Geometric Bold Callout ('THEY BUY', 'Vision')",
+    "font_style": "Bold geometric sans-serif, wide/clean proportions, uppercase ('THEY BUY') or title case ('Vision')",
+    "color_hex": "#4C3B41",
+    "animation_in": "Staggered non-linear character pop-in ('U' -> 'HEY U' -> 'THEY BUY') or opacity/scale pop inside HUD brackets",
+    "animation_out": "Whip-pan exit or hard cut",
+    "layering": "Foreground overlay (z=2 to z=4)",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V01-03",
+    "role": "Editorial Luxury Serif Keywords ('Brands', 'Recognizable', 'Identities', 'Strategy', 'Content')",
+    "font_style": "Classic high-contrast editorial serif (Playfair Display / Bodoni / Times style), title case, medium-to-heavy weight",
+    "color_hex": "#63343F",
+    "animation_in": "Slide-in with scene, staggered line reveal ('Identities'), or motion-blur snap ('Strategy')",
+    "animation_out": "Hard cut, jump-cut, or camera sweep",
+    "layering": "Behind 3D Chess King cross in Scene 7 (z=2) for 3D depth masking; clean foreground in Scenes 5, 6, 9",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V01-04",
+    "role": "Small Dark Connector Labels ('From', 'from', 'they', 'Coding Clave Media', 'Turns', 'into', 'Through')",
+    "font_style": "Clean small sans-serif or classic regular/bold serif, title case or lowercase",
+    "color_hex": "#1A1A1A",
+    "animation_in": "Enters paired immediately ahead of or synchronized with primary burgundy keyword",
+    "animation_out": "Exits with parent text group",
+    "layering": "Paired directly above primary keyword",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V01-05",
+    "role": "Endcard CTA Headline ('LET'S TALK TODAY')",
+    "font_style": "Condensed extra-bold sans-serif (Impact/Oswald Heavy style), uppercase",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Elastic horizontal skew-stretch / slide-in from left (13.67s-14.00s)",
+    "animation_out": "Smooth global fade-out to black (17.30s-17.90s)",
+    "layering": "Emissive foreground over pure black void",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V01-06",
+    "role": "Endcard Contact Details ('+1 954-249-2955', 'www.codingclave.us')",
+    "font_style": "Clean geometric sans-serif regular/medium, legible tracking",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Horizontal optical light-streak / anisotropic glow blur resolve synced to 808 kicks",
+    "animation_out": "Smooth global fade-out to black (17.30s-17.90s)",
+    "layering": "Emissive foreground over pure black void",
+    "source_video": "V01_coding_clave"
+  },
+  {
+    "id": "TYP-V02-01",
+    "role": "Conectivo / Subtítulo Editorial",
+    "font_style": "Serif clássica itálica regular (alto contraste de hastes, estilo Playfair Display / Bodoni / Cormorant Italic), corpo pequeno-médio.",
+    "color_hex": "#191919",
+    "animation_in": "Blur-in + Fade-in suave (0.25s-0.35s)",
+    "animation_out": "Blur-out + Fade-out suave (0.25s-0.35s)",
+    "layering": "Primeiro plano (Z3), alinhada à esquerda ou centralizada acima da palavra-chave.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-02",
+    "role": "Palavra-Chave de Destaque Primário",
+    "font_style": "Serif editorial Bold Italic grande (estilo Playfair Display Bold Italic / Didot Bold Italic).",
+    "color_hex": "#191919",
+    "animation_in": "Blur-in + Fade-in com leve atraso (stagger) após o conectivo",
+    "animation_out": "Blur-out + Fade-out ou corte seco (Cena 5)",
+    "layering": "Primeiro plano (Z3), âncora visual da frase ('you're', 'Doctor', 'Clinics', 'Spoken', 'Brian', 'Visual', 'Design', 'Web Rank Studio').",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-03",
+    "role": "Palavra-Chave de Destaque Secundário (Cinza Editorial)",
+    "font_style": "Serif editorial Bold Italic grande, mesmo desenho de TYP-V02-02 em tom cinza grafite para criar hierarquia tonal.",
+    "color_hex": "#686868",
+    "animation_in": "Blur-in + Fade-in suave",
+    "animation_out": "Blur-out + Fade-out suave",
+    "layering": "Primeiro plano (Z3) em 'Vocabulary.', 'Brands' e 'Expectations'; plano intermediário (Z2, parcialmente atrás do cerebelo) em 'read visual'.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-04",
+    "role": "Texto Eco / Fantasma de Background",
+    "font_style": "Serif Bold Italic extra-grande repetida em duas fileiras horizontais ('Doctor Doctor').",
+    "color_hex": "#DFDFDF",
+    "animation_in": "Fade-in suave sincronizado com a Cena 2",
+    "animation_out": "Fade-out suave",
+    "layering": "Plano de fundo intermediário (Z1), atrás do ícone médico.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-05",
+    "role": "Demonstração Metalinguística — 'Playful Fonts'",
+    "font_style": "Fonte manuscrita / cartoon casual irregular (traço espontâneo, bordas orgânicas, tom lúdico/informal).",
+    "color_hex": "#191919",
+    "animation_in": "Blur-in + Fade-in (4.75s-5.25s)",
+    "animation_out": "Blur-out + Fade-out (8.50s-8.85s)",
+    "layering": "Primeiro plano (Z3), centralizada logo acima do Card do Hospital Vermelho.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-06",
+    "role": "Demonstração Metalinguística — 'Calm Blue text'",
+    "font_style": "Sans-serif geométrica Bold Italic limpa e moderna (estilo Montserrat / Poppins Bold Italic).",
+    "color_hex": "#328FE5",
+    "animation_in": "Blur-in + Fade-in (7.00s-7.50s)",
+    "animation_out": "Blur-out + Fade-out (8.50s-8.85s)",
+    "layering": "Primeiro plano (Z3), centralizada logo acima do Card do Lréte Hospital.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V02-07",
+    "role": "Legenda Typewriter de Apoio",
+    "font_style": "Serif itálica corpo pequeno ('Without single word Spoken.').",
+    "color_hex": "#191919",
+    "animation_in": "Typewriter progressivo caractere por caractere (19.00s-20.50s)",
+    "animation_out": "Corte/slide rápido na transição do endcard (20.75s)",
+    "layering": "Primeiro plano (Z3), posicionada logo acima da borda superior do card do Rolls-Royce.",
+    "source_video": "V02_visual_vocabulary"
+  },
+  {
+    "id": "TYP-V03-01",
+    "role": "Editorial Concept / Accent Word (Serif Italic)",
+    "font_style": "Classic high-contrast Serif Italic, uppercase (e.g., Playfair Display / Times-inspired editorial italic)",
+    "color_hex": "#5DDCD3",
+    "animation_in": "Smooth opacity fade + slight horizontal/vertical glide or blur-in",
+    "animation_out": "Quick opacity fade or wipe with scene exit",
+    "layering": "Paired directly above or alongside white sans headline; occasionally interleaved behind 3D hero object (Scene 1 'YEARS')",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "TYP-V03-02",
+    "role": "Primary Impact Headline (Bold Sans)",
+    "font_style": "Geometric/Neo-Grotesque Sans-Serif ExtraBold, uppercase, tight tracking",
+    "color_hex": "#FDFDFC",
+    "animation_in": "Slide-in with motion blur, scale pop, or per-character wave bounce ('BULLSEYE', 'PERFORMS')",
+    "animation_out": "Fade, scale-down, or directional wipe with scene",
+    "layering": "Foreground headline layer; in Scene 1 'TO BUILD' sits behind the 3D hourglass column for real Z-depth",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "TYP-V03-03",
+    "role": "Cyan Highlight Box Keyword",
+    "font_style": "Bold uppercase Sans-Serif inside solid neon-cyan rectangular badge (#3CD5CD / #5DDCD3); dark charcoal text (#181D22) on 'DAYS', 'TEST', 'KEEP' and pure white text (#FDFDFC) on finale 'REMEMBER'",
+    "color_hex": "#3CD5CD",
+    "animation_in": "Box wipes/slides in horizontally or tilts into level alignment ('TEST' in Scene 8)",
+    "animation_out": "Wipes out with transition or scales down cleanly",
+    "layering": "Top foreground anchor element driving eye hierarchy",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "TYP-V03-04",
+    "role": "Monumental Studio Watermark ('YINETS' & Scene 1 'YEARS')",
+    "font_style": "Massive condensed/bold Sans-Serif uppercase",
+    "color_hex": "#2E3338",
+    "animation_in": "Persistent low-opacity ambient backdrop reveal",
+    "animation_out": "Subtle crossfade between scenes",
+    "layering": "Deep background layer directly over gridlines and strictly behind all 3D props and foreground text",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "TYP-V03-05",
+    "role": "Transition Kinetic Flash & Ambient Out-of-Focus Letters",
+    "font_style": "Oversized white bold sans kinetic flash (Scene 5->6) and scattered blurred sans letters (Scene 13)",
+    "color_hex": "#FAFAFA",
+    "animation_in": "Rapid high-velocity horizontal sweep (Scene 5->6) or gentle parallax fade-in behind blueprint (Scene 13)",
+    "animation_out": "Instant flash clear or dissolve into finale",
+    "layering": "Full-frame foreground transition sweep (5->6) or defocused background layer (13)",
+    "source_video": "V03_ninety_days_brand"
+  },
+  {
+    "id": "TYP-V04-01",
+    "role": "Manifesto Hero Display ('Speed', 'Is', 'Life.', 'Speed Is Life.')",
+    "font_style": "Neo-Grotesque Bold (Manrope / Neue Haas Unica Bold), tracking apertado (-0.04em), Title Case com ponto final",
+    "color_hex": "#000000",
+    "animation_in": "Pop-in staccato instantâneo no beat (0.40s–2.20s) e fechamento lateral convergente (15.40s–16.20s)",
+    "animation_out": "Split horizontal divergente para as margens (3.00s), push-out lateral pelo zoom (5.80s) e fade-out suave de opacidade (16.80s–17.00s)",
+    "layering": "Primeiro plano absoluto sobre o canvas branco, atuando como parêntese lateral do carrossel",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-02",
+    "role": "HUD Editorial Fixo de 4 Cantos",
+    "font_style": "Neo-Grotesque Light/Regular micro (10–12pt equivalente), tracking neutro",
+    "color_hex": "#000000",
+    "animation_in": "Presente desde o frame 0; troca instantânea de polaridade (#000000 <-> #FFFFFF) conforme luminância do cenário",
+    "animation_out": "Fade-out conjunto no encerramento (16.80s–17.20s)",
+    "layering": "Camada de overlay global mais alta nas bordas seguras",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-03",
+    "role": "Tipografia de Brand Guidelines ('Manrope / Haass / unica' + códigos HEX)",
+    "font_style": "Mistura demonstrativa de Manrope Bold + Neue Haas Unica Light/Regular + micro-labels monoespaçados/tabulares",
+    "color_hex": "#000000",
+    "animation_in": "Reveal vertical em cascata linha a linha dentro do card central (3.20s–3.80s)",
+    "animation_out": "Redução de escala acompanhando o slide do card para a esquerda",
+    "layering": "Integrada à superfície do card de guidelines (com labels brancos dentro das faixas Red/Black/Gray)",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-04",
+    "role": "Slogan Hero Sobreposto ('Every second counts. So does your connection.')",
+    "font_style": "Neo-Grotesque SemiBold/Bold centralizada, entrelinha compacta (leading 1.05)",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Zoom-in contínuo embutido no Poster 3D central (5.80s–6.00s)",
+    "animation_out": "Hard cut no beat (6.60s)",
+    "layering": "Sobreposta diretamente à frente do logo 3D glossy vermelho",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-05",
+    "role": "Headline de Produto em Fundo Escuro/Vermelho ('Smart Speed, Smart Life' / 'A Smart SIM, Endless Speed')",
+    "font_style": "Neo-Grotesque Regular/Light combinada com Bold para contraste enfático, alinhamento à esquerda, entrelinha fechada",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Reveal progressivo palavra por palavra / linha por linha sincronizado às subdivisões do beat",
+    "animation_out": "Hard cut no beat",
+    "layering": "Terço superior esquerdo sobre cenários vermelhos e pretos",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-06",
+    "role": "Copy Editorial Técnico ('Solution design is the process...' / 'Distances disappear...')",
+    "font_style": "Neo-Grotesque Regular corpo pequeno editorial, alinhamento à esquerda, entrelinha confortável",
+    "color_hex": "#000000",
+    "animation_in": "Fade-in limpo e rápido (na Cena 9 entra em branco #FFFFFF sob 'Speed Is Life.')",
+    "animation_out": "Hard cut no beat",
+    "layering": "Integrada ao painel de vidro estriado (Cena 8) e sob a headline dos iPhones (Cena 9)",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-07",
+    "role": "Tipografia de Interface iOS & Social UI (Notificação 5G, Dynamic Island, Instagram)",
+    "font_style": "SF Pro / System Sans-Serif Semibold & Regular (horário '9:41', 'Arianet App Is Updated', '347 Likes')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Wipe/type-in horizontal dentro de notificações glassmorphism e fade-in na expansão da Dynamic Island",
+    "animation_out": "Hard cut / flash cut",
+    "layering": "Aninhada dentro dos componentes de UI mobile",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V04-08",
+    "role": "Assinatura Dinâmica Itálica ('Speed Is Life.' na Cena 10)",
+    "font_style": "Neo-Grotesque Bold Italic de alta inclinação acompanhada do símbolo Arianet",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Cut-in simultâneo com a cena da mão segurando o smartphone",
+    "animation_out": "Hard cut no beat (10.00s)",
+    "layering": "Canto inferior direito da Cena 10",
+    "source_video": "V04_arianet_speed"
+  },
+  {
+    "id": "TYP-V05-01",
+    "role": "Primary Kinetic Voice-Sync Title (Light-on-Dark / Over-Collage)",
+    "font_style": "Swiss Neo-Grotesque Sans-Serif (Helvetica Neue / Inter) mixing Regular/Medium smaller top line with Bold larger bottom line and tight negative tracking",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Word-by-word opacity ramp (dim gray #767676 brightening to pure white #FFFFFF) with subtle micro-slide/blur settle synchronized to voiceover",
+    "animation_out": "Hard cut, poster whip-pan exit, or accelerated zoom-in push",
+    "layering": "Foreground over cutouts (Scenes 1, 2, 3, 8) and midground occluded behind CCTV camera in Scene 7B",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "TYP-V05-02",
+    "role": "Editorial Contrast Title (Dark-on-Light Poster)",
+    "font_style": "Swiss Sans-Serif pairing Fine/Light weight with Medium/Bold weight in asymmetric editorial lockups ('either / in movies', 'or animated / films', 'the thing you see')",
+    "color_hex": "#090909",
+    "animation_in": "Word-by-word fade-in from muted gray to deep black synchronized to narration",
+    "animation_out": "Clean fade-out (Scene 4 at 5.60s) or horizontal poster pan (Scenes 5-6)",
+    "layering": "Midground-foreground integrated directly into poster print hierarchy",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "TYP-V05-03",
+    "role": "Giant Motion-Blurred / Ghost Background Ticker",
+    "font_style": "Oversized Heavy/Bold Sans-Serif ('SKILLS' in Scene 2 with heavy directional blur; stacked 'implementing' in Scene 8 in translucent charcoal gray)",
+    "color_hex": "#4F4F50",
+    "animation_in": "Continuous horizontal parallax scroll already in motion upon scene entry",
+    "animation_out": "Hard cut with scene change",
+    "layering": "Deep background behind subjects (Scene 8) or blurred bottom ticker layer (Scene 2)",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "TYP-V05-04",
+    "role": "Brutalist Micro-Poster Metadata",
+    "font_style": "Tiny uppercase/lowercase technical Swiss sans-serif and monospace-like labels ('ARCH / VHS-073', 'OHH BABY', '# PORTAFOLIO', 'ALEX D'ANGELIS')",
+    "color_hex": "#090909",
+    "animation_in": "Static print texture moving organically with poster canvas",
+    "animation_out": "Exits with poster pan or cut",
+    "layering": "Background/surface layer printed onto poster margins",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "TYP-V05-05",
+    "role": "End Card Studio Wordmark",
+    "font_style": "All-lowercase Swiss Sans-Serif Medium-Bold with tight kerning ('miracle studios')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Instant hard-cut appearance into smooth continuous scale-down ease-out (13.00s-14.00s)",
+    "animation_out": "Static hold to end of video (15.10s)",
+    "layering": "Sole centered foreground element on pure black",
+    "source_video": "V05_miracle_studios"
+  },
+  {
+    "id": "TYP-V06-01",
+    "role": "Gancho Condensado Caixa Alta (Hook & Brands)",
+    "font_style": "Sans-serif condensada extra-bold caixa alta (estilo Anton / Impact / Bebas Bold)",
+    "color_hex": "#FFFFFF (sobre barra #751AA8 na Cena 1) / #751AA8 (sobre #FFFFFF na Cena 2)",
+    "animation_in": "Blur-in + fade-in (Cena 1) / Zoom-out elástico acompanhando o grid (Cena 2)",
+    "animation_out": "Fade-out escalonado para baixa opacidade",
+    "layering": "Text-behind-object na Cena 1 (parcialmente ocluído pelo cérebro halftone); abaixo do grid na Cena 2",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V06-02",
+    "role": "Headline Editorial Dual-Color (Fundo Claro)",
+    "font_style": "Serif itálico editorial clássico de alto contraste (estilo Playfair Display Italic / Instrument Serif Italic)",
+    "color_hex": "#751AA8 (palavra-chave) + #111111 (complemento)",
+    "animation_in": "Fade-in suave com leve blur-in ou revelação escalonada por linha",
+    "animation_out": "Corte seco ou limpeza rápida para o grid",
+    "layering": "Primeiro plano tipográfico acima de ghost echoes ou molduras visuais (Cenas 3, 5, 7, 9, 10, 12)",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V06-03",
+    "role": "Ghost Echo Monumental (Camada de Profundidade)",
+    "font_style": "Serif itálico editorial em escala display gigante (2x–3x o tamanho do título)",
+    "color_hex": "#E0DFE0 (sobre branco nas Cenas 3 e 5) / #B99DC3 e #A281B3 (sobre roxo nas Cenas 4 e 11)",
+    "animation_in": "Fade-in sutil simultâneo ao título principal",
+    "animation_out": "Corte seco ou fade-out",
+    "layering": "Atrás do objeto 3D/ilustração principal (efeito depth-sandwich)",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V06-04",
+    "role": "Headline Vertical Rotacionada -90°",
+    "font_style": "Serif itálico editorial gigante ('Motion') + médio ('bring') rotacionados -90° (leitura de baixo para cima)",
+    "color_hex": "#111111 ('Motion') + #751AA8 ('bring')",
+    "animation_in": "Snap-in abrupto no corte de 6.15s",
+    "animation_out": "Corte seco em 6.65s",
+    "layering": "Eixo vertical central emoldurado pelas 3 máscaras teatrais nos cantos opostos (Cena 6)",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V06-05",
+    "role": "Headline Branca Multiescala (Fundo Roxo)",
+    "font_style": "Serif itálico editorial com variação dramática de escala entre palavras ('Animated' / 'text' / 'Captures' / 'Eyes' / 'instantly'; 'it's' / 'Strategic')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Revelação escalonada palavra por palavra com slide-up e fade-in sincronizados à locução",
+    "animation_out": "Crossfade lavanda (Cena 8) ou fade-out suave (Cena 11)",
+    "layering": "Interage com o globo ocular P&B (Cena 8) e com o Rei de xadrez (Cena 11)",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V06-06",
+    "role": "Legenda Editorial Discreta & Copyright",
+    "font_style": "Serif itálico editorial pequeno, espaçamento limpo ('make complicated concepts clear', 'all right reserved')",
+    "color_hex": "#111111",
+    "animation_in": "Blur-in + fade-in suave",
+    "animation_out": "Corte seco (Cena 9) ou soft blur/fade-out (Cena 12)",
+    "layering": "Margem inferior central equilibrando o peso visual do elemento principal",
+    "source_video": "V06_motion_design_purple"
+  },
+  {
+    "id": "TYP-V07-01",
+    "role": "Hook Question Headline (White on Orange)",
+    "font_style": "Clean Geometric Sans-Serif (Montserrat / Poppins style) pairing smaller Regular/Medium line 1 ('Tired of') with large ExtraBold + Light line 2 ('poor marketing?')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Word-by-word sequential opacity fade-in with subtle upward settle synced to voiceover",
+    "animation_out": "Hard cut at 2.25s",
+    "layering": "Centered midground plane sitting cleanly between the two floating foreground cash bundles",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-02",
+    "role": "Nested Portal Micro-Emphasis ('results?')",
+    "font_style": "Geometric Sans-Serif Bold, compact lowercase centered inside the negative interior space of the 3D '0'",
+    "color_hex": "#0F4A9F",
+    "animation_in": "Crisp opacity fade-in inside the hollow core of '0' (3.95s–4.15s)",
+    "animation_out": "Scales rapidly toward camera and fades out during the 4.50s–4.75s portal zoom-through",
+    "layering": "Locked to center Z-axis inside OBJ-V07-08",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-03",
+    "role": "Light-Studio Mixed-Weight Headline ('Tons of strategies' / 'got a vision?')",
+    "font_style": "Geometric Sans-Serif pairing Regular setup words with ExtraBold focal nouns ('strategies', 'vision?')",
+    "color_hex": "#0F4A9F",
+    "animation_in": "Staggered word opacity fade-in with subtle forward micro-zoom",
+    "animation_out": "Scene 2 zooms up-left with camera fly-past; Scene 4 is softly faded/overlaid by the entering 3D glass lightbulb",
+    "layering": "Centered above 3D objects (Scene 2) or solo centered on white dot-grid (Scene 4)",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-04",
+    "role": "Object-Masked Split Headline ('We shape / brands')",
+    "font_style": "Left-aligned Geometric Sans-Serif stacking smaller Regular 'We shape' over large ExtraBold 'brands'",
+    "color_hex": "#0F4A9F",
+    "animation_in": "3D Z-space matte reveal emerging horizontally from behind the glass lightbulb contour (6.25s–6.75s)",
+    "animation_out": "Wiped cleanly by the royal-blue color-block panel at 7.50s",
+    "layering": "Positioned behind OBJ-V07-09 glass bulb on the Z-axis, creating true foreground-background occlusion",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-05",
+    "role": "Authority Headline on Royal Blue ('We craft / impact')",
+    "font_style": "Centered Geometric Sans-Serif stacking Regular 'We craft' over oversized ExtraBold 'impact'",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Progressive two-line opacity fade-in synced to 'we craft' (7.75s) and 'impact' (8.00s–8.25s)",
+    "animation_out": "Horizontal whip-pan smear exiting left (8.35s–8.60s)",
+    "layering": "Upper-third text layer over ENV-V07-03 above the 3D target",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-06",
+    "role": "Service Feature Headline ('We manage / your social media' & 'Ads')",
+    "font_style": "Geometric Sans-Serif ExtraBold primary line ('We manage', 'Ads') paired with smaller Regular/SemiBold descriptor ('your social media')",
+    "color_hex": "#0F4A9F",
+    "animation_in": "Rapid word-by-word fade-in synchronized with whip-pan arrival",
+    "animation_out": "High-speed vertical whip-pan blur upward (Scene 7) / quick clear exit (Scene 8)",
+    "layering": "Upper-third clean plane above smartphone/icon burst (Scene 7) and eagle beak (Scene 8)",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-07",
+    "role": "Kinetic Push-In Statement ('brand / presence')",
+    "font_style": "High-scale-contrast centered Geometric Sans-Serif: oversized ExtraBold 'brand' tightly stacked above small Regular 'presence'",
+    "color_hex": "#0F4A9F",
+    "animation_in": "Two-beat opacity fade-in (11.00s–11.25s) followed by continuous smooth scale push-in across 1.75s",
+    "animation_out": "Abrupt high-contrast hard cut to royal blue at 13.00s",
+    "layering": "Solo centered typographic hero on ENV-V07-04",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-08",
+    "role": "Climax Statement on Royal Blue ('make your brand / unforgettable')",
+    "font_style": "Centered Geometric Sans-Serif stacking small Regular 'make your brand' over bold wide-impact 'unforgettable'",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Smooth progressive word fade-in from 13.00s to 13.75s",
+    "animation_out": "Flash hard cut to pure white end card at 14.75s",
+    "layering": "Upper-middle plane anchored cleanly above the silver birdcage",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V07-09",
+    "role": "End-Card UI Conversion Copy & Contact Badges",
+    "font_style": "Clean UI Sans-Serif: Regular + ExtraBold headline in blue card ('Let's grow your / brand together'), SemiBold pill CTA ('DM us today') and crisp Regular tabular/contact strings inside white-outlined pills",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Staggered opacity fade and vertical card expansion cascade (15.75s–16.75s)",
+    "animation_out": "Holds static until final frame (17.80s)",
+    "layering": "Nested cleanly inside UI card containers OBJ-V07-18, OBJ-V07-19 and OBJ-V07-20",
+    "source_video": "V07_brands_tailer"
+  },
+  {
+    "id": "TYP-V08-01",
+    "role": "Hero Kinetic Statement (Fundo Crimson)",
+    "font_style": "Sans-serif geométrica moderna Bold / Extra-Bold (estilo Poppins / Montserrat / Plus Jakarta Sans), alternando reto e itálico tático ('Starts', 'This is where', 'BRANDS', 'Come alive', 'Trusted by Brands', 'WORLD WIDE')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Type-on horizontal, pop-in elástico, acendimento progressivo de cor ou whip-pan com zoom-out",
+    "animation_out": "Corte seco rítmico ou substituição direta por batida",
+    "layering": "Primeiro plano de alto contraste diretamente sobre o mesh gradient crimson/preto",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-02",
+    "role": "Editorial Oversized Statement ('Blank Space')",
+    "font_style": "Sans-serif geométrica Extra-Bold empilhada com entrelinha colada: linha 1 reta ('Blank'), linha 2 oblíqua/itálica ('Space')",
+    "color_hex": "#484848",
+    "animation_in": "Oversized zoom-in de impacto recuando em elastic zoom-out para escala editorial",
+    "animation_out": "Encolhe junto ao fundo branco transformado em cartão arredondado em queda",
+    "layering": "Centralizada sobre plano branco puro #FFFFFF",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-03",
+    "role": "UI Pill Label (Pílulas de Problemas)",
+    "font_style": "Sans-serif geométrica Bold em title/sentence case limpo ('Unclear Message', 'Inconsistent visuals', 'Low engagement')",
+    "color_hex": "#000000",
+    "animation_in": "Acompanha o pop/drop e empilhamento inclinado das pílulas glassmórficas",
+    "animation_out": "Varredura vertical sob a cortina branca puxada pelo cursor",
+    "layering": "Centralizada dentro de cápsulas branco-prata com brilho externo",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-04",
+    "role": "Editorial Selection Highlight ('Then Clarity Enters')",
+    "font_style": "Sans-serif geométrica combinando Medium Italic preto ('Then', 'Enters') com Extra-Bold reto branco ('Clarity') dentro de caixa vermelha",
+    "color_hex": "#111111",
+    "animation_in": "Revelação progressiva via arrasto de máscara pelo cursor + zoom-in de câmera",
+    "animation_out": "Corte seco no pico do zoom-in da caixa vermelha",
+    "layering": "Sobre fundo branco puro #FFFFFF, com destaque invertido em caixa #910000",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-05",
+    "role": "Pillar Icon Caption (4 Pilares do Olho)",
+    "font_style": "Sans-serif geométrica Medium/SemiBold pequena e nítida ('Identity', 'Movement', 'Story', 'Recognition')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Fade-in + scale-in simultâneo ao respectivo badge circular",
+    "animation_out": "Corte limpo no fechamento da piscada do olho",
+    "layering": "Ancorada imediatamente abaixo de cada badge nos 4 quadrantes",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-06",
+    "role": "KPI Metrics Display (+2500, 3.3x, +10000, +400)",
+    "font_style": "Números/siglas em Sans-serif Extra-Bold reto + rótulos em Bold Itálico ('Followers', 'impressions', 'Engagement')",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Revelação/digitação rápida sincronizada ao giro da esfera branca na onda",
+    "animation_out": "Substituição em sequência e varredura final pelo wipe líquido branco",
+    "layering": "À direita da esfera branca luminosa acima da faixa ondulada",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-07",
+    "role": "Dual-Weight Editorial Value Statement (Fundo Branco)",
+    "font_style": "Sans-serif geométrica bipeso: conector em Regular/Medium + palavra-chave em Extra-Bold ('More Reach', 'More Retention', 'More Trust', 'If You Want to Grow in 2026', 'Make Your Brand')",
+    "color_hex": "#940E10",
+    "animation_in": "Slide-in com wipe, escala gigante no termo central, word-by-word fade-in ou whip-slide blur",
+    "animation_out": "Directional motion blur horizontal ou cortina crimson descendente",
+    "layering": "Alto contraste carmesim sobre branco puro #FFFFFF",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V08-08",
+    "role": "Kinetic Climax Monumental Block ('MO / VE')",
+    "font_style": "Sans-serif geométrica Extra-Heavy caixa alta empilhada em grade 2×2 quadrada ultra-compacta",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Explosão com extrusão elástica e múltiplos ecos vermelhos-coral recolhendo em snap-back",
+    "animation_out": "Coberta pela cortina branca subindo de baixo para cima",
+    "layering": "Face branca frontal sobre camadas de extrusão coral #E53935 no mesh crimson",
+    "source_video": "V08_cynosure_designs"
+  },
+  {
+    "id": "TYP-V09-01",
+    "role": "Tipografia Cinética Palavra-por-Palavra (Fundo Escuro)",
+    "font_style": "Sans-Serif geométrica/neo-grotesca (Inter / Helvetica Neue / Poppins style) combinando pesos Thin, Regular, Bold e Italic na mesma frase",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Revelação caractere-por-caractere com micro-drop/slide vertical sincronizado a cada sílaba da locução",
+    "animation_out": "Corte seco com a troca de cena ou fade rápido",
+    "layering": "Primeiro plano de alta legibilidade, frequentemente acompanhado de leve soft glow branco em palavras de impacto",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-02",
+    "role": "Palavras-Chave de Destaque em Vermelho Carmim",
+    "font_style": "Sans-Serif Bold / Extra-Bold ou Italic Caixa Alta/Baixa ('waste', 'Ads', 'BECAUSE', 'HAPPENS.', 'Bio', 'post', 'Attention.', 'sale.', 'BRANDING', 'PROFILE', 'works.')",
+    "color_hex": "#E40202",
+    "animation_in": "Pop-in elástico ou expansão de caixa highlight vermelha com red neon glow sutil sobre fundos escuros",
+    "animation_out": "Corte seco ou transição de cor polar",
+    "layering": "Camada focal de máxima hierarquia semântica (alerta/dor nos Atos 1–2; autoridade/marca nos Atos 3–4)",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-03",
+    "role": "Contador Financeiro Dinâmico ('$151 -> $1,000')",
+    "font_style": "Sans-Serif Extra-Bold tabular caixa alta",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Number counter roll acelerado subindo de $151 para $842 até travar em $1,000",
+    "animation_out": "Corte seco em t=3.00s",
+    "layering": "Ancorado diretamente acima do card gráfico vermelho #E40202",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-04",
+    "role": "Destaque Gradiente Instagram ('INSTAGRAM')",
+    "font_style": "Sans-Serif Bold caixa alta com gradiente quente laranja-vermelho-magenta",
+    "color_hex": "#E40202",
+    "animation_in": "Digitação rápida caractere-por-caractere (INSTAGRA -> INSTAGRAM)",
+    "animation_out": "Corte seco Branco para Preto",
+    "layering": "Bloco editorial superior esquerdo sobre fundo off-white #EDEDED",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-05",
+    "role": "Tipografia Editorial Escura sobre Fundos Claros",
+    "font_style": "Sans-Serif mista Regular + Extra-Bold + Italic ('But', 'they', 'MISTAKE', 'WE RUN', 'Common QUESTIONS', 'Would you', 'running ads,')",
+    "color_hex": "#111111",
+    "animation_in": "Revelação progressiva letra-por-letra ou slide horizontal rápido sincronizado à fala",
+    "animation_out": "Corte seco ou blackout íris",
+    "layering": "Alto contraste direto sobre #FFFFFF, #EDEDED ou #EBE6E6",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-06",
+    "role": "Ghost Numeral em Depth Sandwich ('4s')",
+    "font_style": "Sans-Serif Extra-Bold gigante em cinza-prata metálico suave",
+    "color_hex": "#CCCCCC",
+    "animation_in": "Subida suave (rise-in) por trás dos cachos da estátua 3D vermelha de Davi",
+    "animation_out": "Corte seco Branco para Preto",
+    "layering": "Camada intermediária (text-behind-object) atrás da estátua 3D e na frente do grid claro",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-07",
+    "role": "Estatística Gigante Vermelha ('8\\10' e '5')",
+    "font_style": "Sans-Serif Extra-Bold display de alto impacto",
+    "color_hex": "#E40202",
+    "animation_in": "Entrada escalonada elástica ('8' depois '\\10' sobre lente fosca na Cena 11; '5' atrás de 'THINGS' na Cena 17)",
+    "animation_out": "Corte para branco (Cena 11) ou fechamento de íris preta (Cena 17)",
+    "layering": "Centro absoluto do quadro sobre disco frosted glass ou atrás de texto preto sobreposto",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-08",
+    "role": "Palavra-Impacto Isolada ('WRONG')",
+    "font_style": "Sans-Serif Bold caixa alta com red glow sutil",
+    "color_hex": "#E40202",
+    "animation_in": "Digitação ultra-rápida (WRON -> WRONG) seguida imediatamente por rabisco circular branco ao redor",
+    "animation_out": "Corte seco após 1.00s",
+    "layering": "Centro inferior logo abaixo do emoji 3D amarelo",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-09",
+    "role": "Tipografia Fina Elegante de Narração ('You run Ads.', 'your profile MAKES')",
+    "font_style": "Sans-Serif Light/Thin combinada com Italic",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Fade+slide suave palavra-por-palavra acompanhando o ritmo da frase",
+    "animation_out": "Corte ou push vertical",
+    "layering": "Cantos superior esquerdo ou direito equilibrando o peso dos mockups de celular",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-10",
+    "role": "Numerais Metálicos Prateados da Lista ('#1' a '#5')",
+    "font_style": "Sans-Serif Heavy/Black com preenchimento gradiente cromado prata-branco-cinza",
+    "color_hex": "#C7C6C4",
+    "animation_in": "Pop-in suave sobre a curva S branca no início de cada pilar (#1 a #5)",
+    "animation_out": "Fade-out suave dando lugar ao título específico do pilar ou zoom no celular",
+    "layering": "Cabeçalho padronizado do sistema modular escuro (Cenas 18 a 22)",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-11",
+    "role": "Rótulos de Fluxograma & Diagrama Radial ('show proof / Results / Testimonials' e 'same colors / same fonts / same vibe')",
+    "font_style": "Sans-Serif limpa combinando Regular, Italic e Bold em branco e vermelho",
+    "color_hex": "#FFFFFF",
+    "animation_in": "Aparição sequencial na ponta de cada conector (linha vertical ou seta pontilhada curva vermelha)",
+    "animation_out": "Corte seco ou polar flip",
+    "layering": "Organização esquemática conectada diretamente aos elementos visuais",
+    "source_video": "V09_social_heaven"
+  },
+  {
+    "id": "TYP-V09-12",
+    "role": "Assinatura de Marca & Tagline Final ('Social Heaven / for marketing that actually works.')",
+    "font_style": "Sans-Serif Bold grafite (#222222) no nome da marca + Sans-Serif Regular preto com destaque vermelho bold em 'works.'",
+    "color_hex": "#222222",
+    "animation_in": "Digitação progressiva limpa sincronizada à frase final da locução",
+    "animation_out": "Engolida pela vinheta elíptica preta final (f2280-f2310)",
+    "layering": "Centralizada logo abaixo do monograma oficial Social Heaven",
+    "source_video": "V09_social_heaven"
+  }
+]

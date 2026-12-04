@@ -1,0 +1,849 @@
+{
+  "video_id": "V04_arianet_speed",
+  "title": "Arianet — Speed Is Life. (Brand Identity & Telecom Product Showcase)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_sec": 17.67
+  },
+  "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase",
+  "color_palette": {
+    "backgrounds": [
+      "#FDFDFD",
+      "#FFFFFF",
+      "#F5F5F5",
+      "#000000",
+      "#050202",
+      "#230202",
+      "#450000",
+      "#7C1204",
+      "#B20000",
+      "#D51A01",
+      "#FEEEEE"
+    ],
+    "primary": [
+      "#F11601",
+      "#E7090A",
+      "#D51A01",
+      "#B20000",
+      "#000000",
+      "#FDFDFD"
+    ],
+    "accents": [
+      "#F92015",
+      "#F91700",
+      "#C01C15",
+      "#A20000",
+      "#E63D29",
+      "#ED9090",
+      "#A67D73",
+      "#22C55E"
+    ],
+    "text": [
+      "#000000",
+      "#FFFFFF",
+      "#595959",
+      "#969696",
+      "#645252"
+    ],
+    "effects": [
+      "#FCAC75",
+      "#F18761",
+      "#FCF9F9",
+      "#FBD7D7",
+      "#CACACA",
+      "#656565"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "none (music-driven)",
+    "music_genre": "Minimal Electronic / Lo-Fi UK Garage / Future Garage",
+    "bpm_estimate": 130,
+    "full_transcript": [],
+    "sfx_list": [
+      {
+        "time_sec": 0.4,
+        "type": "percussive_pulse",
+        "trigger": "Aparição staccato da palavra 'Speed'"
+      },
+      {
+        "time_sec": 0.8,
+        "type": "percussive_pulse",
+        "trigger": "Troca seca para 'Is'"
+      },
+      {
+        "time_sec": 1.4,
+        "type": "percussive_pulse",
+        "trigger": "Troca seca para 'Life.'"
+      },
+      {
+        "time_sec": 2.2,
+        "type": "kick_accent",
+        "trigger": "Consolidação do lockup 'Speed Is Life.'"
+      },
+      {
+        "time_sec": 3.0,
+        "type": "beat_drop_whoosh",
+        "trigger": "Split horizontal de 'Speed' e 'Life.' + abertura do Brand Guidelines Card"
+      },
+      {
+        "time_sec": 5.8,
+        "type": "riser_zoom_impact",
+        "trigger": "Zoom-in match-cut do Poster 3D glossy empurrando o texto lateral"
+      },
+      {
+        "time_sec": 6.6,
+        "type": "hard_kick_hit",
+        "trigger": "Corte explosivo para campanha humana 5G + abertura de notificação glassmorphism"
+      },
+      {
+        "time_sec": 7.4,
+        "type": "snare_cut_hit",
+        "trigger": "Corte seco para split-screen com light trails de velocidade"
+      },
+      {
+        "time_sec": 8.2,
+        "type": "kick_cut_ui_chime",
+        "trigger": "Corte para cascata de 3 iPhones e expansão da Dynamic Island"
+      },
+      {
+        "time_sec": 9.2,
+        "type": "beat_cut_hit",
+        "trigger": "Corte seco para mão humana segurando smartphone"
+      },
+      {
+        "time_sec": 10.0,
+        "type": "sub_bass_hit",
+        "trigger": "Corte seco para cartões SIM 3D sobre fundo preto"
+      },
+      {
+        "time_sec": 11.0,
+        "type": "beat_cut_ui_pop",
+        "trigger": "Corte seco para feed Instagram + explosão de corações no botão de like"
+      },
+      {
+        "time_sec": 12.0,
+        "type": "flash_sweep_transition",
+        "trigger": "Flash cut laranja-branco retornando ao canvas branco e carrossel"
+      },
+      {
+        "time_sec": 16.2,
+        "type": "outro_resolve",
+        "trigger": "Retração simétrica das palavras fechando novamente em 'Speed Is Life.'"
+      },
+      {
+        "time_sec": 17.2,
+        "type": "music_fade_out",
+        "trigger": "Fade-out suave da trilha acompanhando escurecimento global da tela"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V04-01",
+      "name": "Canvas Branco Minimalista Swiss Studio",
+      "description": "Palco branco puro de altíssimo brilho sem texturas, estruturado exclusivamente pelo HUD fixo nos 4 cantos para dar foco absoluto à tipografia cinética e ao carrossel de brand assets.",
+      "lighting": "Flat clinical studio white (uniforme, sem sombras globais; micro-sombras suaves apenas sob cards)",
+      "depth_layers": [
+        "Fundo branco plano (#FDFDFD)",
+        "Carrossel horizontal central em 2.5D com escala variável",
+        "Tipografia display 'Speed' / 'Life.' em primeiro plano",
+        "HUD editorial fixo nos 4 cantos"
+      ],
+      "colors_hex": [
+        "#FDFDFD",
+        "#FFFFFF",
+        "#000000",
+        "#E2E1E1"
+      ]
+    },
+    {
+      "id": "ENV-V04-02",
+      "name": "Hero Poster Branco-para-Vermelho Glossy",
+      "description": "Ambiente gráfico vertical com degradê suave de branco puro no topo para vermelho vibrante/coral na base, emoldurado por margem branca de galeria.",
+      "lighting": "Studio softbox superior + reflexo especular intenso no logo 3D central",
+      "depth_layers": [
+        "Margem externa branca (#FDFDFD)",
+        "Gradiente interno branco-para-vermelho (#FDFDFB -> #ED9090 -> #E7090A)",
+        "Texto de fundo e Logo 3D Arianet translúcido",
+        "4 ícones de aplicativos orbitando em profundidade",
+        "Slogan branco central sobreposto"
+      ],
+      "colors_hex": [
+        "#FDFDFD",
+        "#FDFDFB",
+        "#ED9090",
+        "#E7090A",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "ENV-V04-03",
+      "name": "Estúdio Editorial Vermelho Profundo (Campanha 5G)",
+      "description": "Cenário fotográfico cinematográfico em vermelho carmesim escuro com vinheta profunda, valorizando os dois modelos humanos e a notificação translúcida sobreposta.",
+      "lighting": "Key light frontal-lateral quente e suave nos rostos, rim light escuro separando silhuetas do fundo carmesim",
+      "depth_layers": [
+        "Fundo estúdio vermelho escuro (#7C1204 / #2D0A09)",
+        "Modelos humanos (homem grisalho à esquerda, mulher de capuz vermelho à direita)",
+        "Banner de notificação iOS glassmorphism flutuante no terço médio",
+        "HUD branco nos 4 cantos"
+      ],
+      "colors_hex": [
+        "#7C1204",
+        "#2D0A09",
+        "#C01C15",
+        "#262025",
+        "#A5796D"
+      ]
+    },
+    {
+      "id": "ENV-V04-04",
+      "name": "Split-Screen High-Velocity (Light Trails + Reeded Glass)",
+      "description": "Tela dividida 50/50 horizontalmente: metade superior dark/neon com rastros de luz de alta velocidade em curva; metade inferior clara/rosada com textura vertical de vidro estriado prismático.",
+      "lighting": "Neon streaks de alto contraste no topo; iluminação difusa luminosa através de vidro texturizado na base",
+      "depth_layers": [
+        "Metade superior: vídeo de light trails vermelhos/laranjas (#330401 / #F92015)",
+        "Metade inferior: vidro estriado branco-rosa (#FEEEEE / #FBD7D7 / #E24841)",
+        "Tipografia editorial branca (topo) e preta (base)"
+      ],
+      "colors_hex": [
+        "#330401",
+        "#F92015",
+        "#D1170D",
+        "#FEEEEE",
+        "#FBD7D7",
+        "#E24841"
+      ]
+    },
+    {
+      "id": "ENV-V04-05",
+      "name": "Ambiente Dark-Crimson de Cascata Mobile",
+      "description": "Fundo gradiente vertical de vermelho carmesim saturado para preto profundo, criando palco dramático para a pilha em cascata de 3 iPhones iluminados.",
+      "lighting": "Backlight vermelho difuso no topo e brilho OLED das telas dos iPhones na base",
+      "depth_layers": [
+        "Fundo gradiente carmesim escuro (#B20000 -> #450000 -> #0F0000)",
+        "Headline e subtítulo branco no terço superior",
+        "Pilha de 3 iPhones em planos sobrepostos (trás -> meio -> frente)",
+        "HUD branco nos 4 cantos"
+      ],
+      "colors_hex": [
+        "#B20000",
+        "#A20000",
+        "#450000",
+        "#0F0000",
+        "#020000"
+      ]
+    },
+    {
+      "id": "ENV-V04-06",
+      "name": "Estúdio Monocromático Vermelho Quente (Hardware em Mão)",
+      "description": "Cenário limpo de estúdio em gradiente vermelho-alaranjado vibrante, harmonizado com a manga vermelha do modelo para destacar o smartphone preto fosco em alto contraste.",
+      "lighting": "Luz lateral direcional modelando pele, dedos e reflexo especular nas 3 lentes da câmera",
+      "depth_layers": [
+        "Fundo gradiente vermelho vibrante (#D51A01 / #C51A02 / #961402)",
+        "Mão humana segurando smartphone em diagonal",
+        "Copy branco empilhado no topo esquerdo e assinatura 'Speed Is Life.' na base direita"
+      ],
+      "colors_hex": [
+        "#D51A01",
+        "#C51A02",
+        "#961402",
+        "#3F0B03",
+        "#9C7164"
+      ]
+    },
+    {
+      "id": "ENV-V04-07",
+      "name": "Palco Dark-Tech Preto Absoluto (SIM Cards 3D)",
+      "description": "Estúdio de hardware 3D em preto absoluto com aura luminosa vermelha sutil na porção inferior, maximizando o contraste do SIM card vermelho vivo e do chip dourado no cartão preto.",
+      "lighting": "Rim light vermelha inferior + luz de estúdio especular direcional nos chips metálicos 3D",
+      "depth_layers": [
+        "Fundo preto absoluto com glow vermelho profundo (#000000 / #230201 / #680B04)",
+        "SIM card preto 3D em segundo plano",
+        "SIM card vermelho 3D em primeiro plano",
+        "Headline branca minimalista no topo esquerdo"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#050202",
+        "#F11601",
+        "#680B04",
+        "#A67D73"
+      ]
+    },
+    {
+      "id": "ENV-V04-08",
+      "name": "Interface Social Instagram Feed + Palco Vermelho do Roteador",
+      "description": "Mockup de feed mobile estilo Instagram em branco/cinza claro sobre base escura lateral, abrigando uma imagem de produto de roteador Wi-Fi em ambiente vermelho futurista com light streaks.",
+      "lighting": "UI flat limpa ao redor + iluminação de produto vermelha/coral com raios de luz horizontais dentro do card",
+      "depth_layers": [
+        "Fundo dark do container lateral (#230202) e cards adjacentes",
+        "Card branco de interface social (#F5F5F5)",
+        "Arte interna vermelha com roteador Wi-Fi e light streaks",
+        "Camada de partículas de corações vermelhos flutuando sobre a barra de likes"
+      ],
+      "colors_hex": [
+        "#F5F5F5",
+        "#230202",
+        "#E63D29",
+        "#B32215",
+        "#ED7867"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V04-01",
+      "name": "Sistema HUD Fixo de 4 Cantos (Arianet / NEXA)",
+      "category": "graphic_shape",
+      "appearance": "Moldura editorial minimalista ancorada nos 4 cantos: 'Arianet Internet solutions' (topo esquerdo), símbolo geométrico Arianet (topo direito), ícone NEXA + 'Create Be Inspire / Nexa.Inc.co' (base esquerda) e '© Copyright 2025 NEXA Inc. All Rights Reserved.' (base direita). Inverte entre preto (#000000) e branco (#FFFFFF).",
+      "motion": "Estático em posição; alterna instantaneamente polaridade de cor nos hard cuts e desaparece nas cenas 11 e 12.",
+      "scenes": [1, 2, 3, 4, 5, 6, 7, 9, 10, 13, 14]
+    },
+    {
+      "id": "OBJ-V04-02",
+      "name": "Logomarca Geométrica Arianet (2D)",
+      "category": "logo",
+      "appearance": "Símbolo minimalista de duplo chevron/triângulo arredondado formando um 'A' estilizado que remete a sinal de Wi-Fi/velocidade. Aplicado em preto, branco ou vermelho.",
+      "motion": "Fixo no HUD superior direito, como assinatura ao lado de 'Speed Is Life.' e como avatar em notificações/posts.",
+      "scenes": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14]
+    },
+    {
+      "id": "OBJ-V04-03",
+      "name": "Card de Brand Guidelines (Tipografia & Paleta)",
+      "category": "ui_mockup",
+      "appearance": "Cartão editorial branco com cabeçalho de fontes ('Manrope', 'Haass', 'unica') e bloco inferior de barras de paleta empilhadas ('Red' com textura diagonal vermelha + HEX/RGB/CMYK, 'Black', 'Gray', 'Gray Light', 'White').",
+      "motion": "Expande do centro durante o split de 'Speed' e 'Life.' (3.00s–3.80s) com desdobramento vertical em acordeão das faixas de cor, depois encolhe e desliza para a esquerda no carrossel.",
+      "scenes": [4, 5]
+    },
+    {
+      "id": "OBJ-V04-04",
+      "name": "Logo 3D Arianet Vermelho Glossy/Translúcido",
+      "category": "3d_object",
+      "appearance": "Versão escultórica 3D da marca Arianet em material vidro/acrílico vermelho metálico brilhante (#E7090A) com refrações luminosas, reflexos especulares brancos e marca d'água 'We are Arianet / Arianet' em camadas.",
+      "motion": "Entra no carrossel (4.40s), avança em zoom-in match-cut (5.80s) para dominar a tela e mantém leve levitação/rotação sutil 3D até 6.60s.",
+      "scenes": [5, 6]
+    },
+    {
+      "id": "OBJ-V04-05",
+      "name": "Ícones de Apps Orbitando (Apple Music, WhatsApp, Gmail, Windows)",
+      "category": "icon",
+      "appearance": "4 ícones de aplicativos populares renderizados como blocos 3D/glass coloridos (Apple Music vermelho, WhatsApp verde, Gmail multicolorido, Windows 4 cores) dispostos ao redor do logo 3D central.",
+      "motion": "Flutuação orbital suave em parallax de profundidade em torno do logo 3D Arianet.",
+      "scenes": [5, 6]
+    },
+    {
+      "id": "OBJ-V04-06",
+      "name": "Card Escuro Auxiliar do Carrossel (Dark Tech Card)",
+      "category": "ui_mockup",
+      "appearance": "Poster vertical escuro/vermelho com grafismo diagonal luminoso exibido na lateral direita do primeiro carrossel para reforçar continuidade de portfólio.",
+      "motion": "Desliza pela direita em escala reduzida (5.20s–5.60s) e sai de quadro durante o zoom-in no poster central.",
+      "scenes": [5]
+    },
+    {
+      "id": "OBJ-V04-07",
+      "name": "Clipe Editorial — Casal 5G (Homem Grisalho e Mulher de Capuz Vermelho)",
+      "category": "video_clip",
+      "appearance": "Retrato live-action/fotográfico cinematográfico de dois modelos sobre fundo vermelho profundo: homem maduro de cabelo grisalho em camiseta escura à esquerda; mulher jovem de capuz/hijab vermelho segurando smartphone e sorrindo à direita.",
+      "motion": "Micro-movimento natural sutil de câmera/sujeitos durante 0.80s de exposição.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V04-08",
+      "name": "Notificação iOS Glassmorphism (Oferta 20% Off 5G SIM)",
+      "category": "ui_mockup",
+      "appearance": "Banner retangular arredondado translúcido com blur de fundo, rótulos '21:07' e 'From Arianet24', ícone circular vermelho Arianet e texto branco 'Special offer / 20% Off on 5G SIM Cards Now'.",
+      "motion": "Surge translúcido em 6.60s; ícone faz pop-in e texto sofre reveal progressivo horizontal entre 6.80s e 7.20s.",
+      "scenes": [7]
+    },
+    {
+      "id": "OBJ-V04-09",
+      "name": "Clipe de Light Trails de Alta Velocidade",
+      "category": "video_clip",
+      "appearance": "Feixes contínuos de luz neon vermelha e alaranjada curvando-se em alta velocidade sobre fundo escuro (#330401 / #F92015), simulando rodovia futurista / fluxo de dados em fibra óptica.",
+      "motion": "Fluxo veloz e contínuo para frente acompanhando a curva luminosa (aparece em tela cheia na metade superior na Cena 8 e em miniatura animada no carrossel da Cena 13).",
+      "scenes": [8, 13]
+    },
+    {
+      "id": "OBJ-V04-10",
+      "name": "Painel de Vidro Estriado (Reeded Glass Editorial Panel)",
+      "category": "graphic_shape",
+      "appearance": "Fundo gráfico translúcido de faixas verticais prismáticas em degradê branco-rosa para vermelho vivo na base (#FEEEEE -> #FBD7D7 -> #E24841), servindo de base editorial para o texto de Solution Design.",
+      "motion": "Leve deslocamento/refração sutil das faixas luminosas sob o texto.",
+      "scenes": [8, 13]
+    },
+    {
+      "id": "OBJ-V04-11",
+      "name": "Pilha em Cascata de 3 iPhones com Dynamic Island Animada",
+      "category": "ui_mockup",
+      "appearance": "Três mockups de iPhone com moldura preta fina, barra de status '9:41' e wallpaper vermelho abstrato empilhados em perspectiva vertical, exibindo 3 estágios de Dynamic Island: 'Arianet App in progress', 'Updated / Arianet App Is Updated' (com check verde) e card expandido completo com botões 'OK' e 'Settings'.",
+      "motion": "No iPhone frontal, a Dynamic Island sofre morphing/expansão fluida de pill preta (8.20s) para modal completo com botões (8.80s–9.00s).",
+      "scenes": [9]
+    },
+    {
+      "id": "OBJ-V04-12",
+      "name": "Mão Humana Segurando Smartphone (Câmera Tripla Pro)",
+      "category": "cutout",
+      "appearance": "Mão direita humana real com manga de blusa vermelha segurando diagonalmente um smartphone com capa preta fosca e módulo traseiro de 3 lentes claro/prateado.",
+      "motion": "Rotação lenta e firme de pulso no eixo diagonal, apresentando o aparelho e capturando reflexos de estúdio.",
+      "scenes": [10]
+    },
+    {
+      "id": "OBJ-V04-13",
+      "name": "Par de Cartões SIM 3D (Vermelho & Preto)",
+      "category": "3d_object",
+      "appearance": "Dois cartões SIM 3D chanfrados em planos sobrepostos: cartão frontal vermelho vivo (#F11601) com linhas de chip prateadas/brancas; cartão traseiro preto fosco (#000000) com chip metálico dourado/champagne reflexivo.",
+      "motion": "Slide e rotação 3D contínua em parallax entre os dois planos, destacando volume e brilho metálico dos contatos.",
+      "scenes": [11]
+    },
+    {
+      "id": "OBJ-V04-14",
+      "name": "Mockup de Post de Instagram (Arianet24.com) + Roteador Wi-Fi",
+      "category": "ui_mockup",
+      "appearance": "Card completo de feed Instagram (avatar vermelho, 'Arianet24.com', imagem de roteador Wi-Fi de 4 antenas em cenário vermelho com feixes de luz horizontais, ícones de like/comentário/share, contador '347 Likes' e skeleton lines), flanqueado por bordas de posts vizinhos.",
+      "motion": "Leve movimento ambiental dos light streaks no roteador + reveal progressivo de 'Smart Speed, Smart Life' dentro da arte.",
+      "scenes": [12]
+    },
+    {
+      "id": "OBJ-V04-15",
+      "name": "Partículas de Corações Vermelhos (Like Burst)",
+      "category": "particle",
+      "appearance": "Pequenos corações vetoriais vermelho vivo (#E63D29 / #F11601) emanando em cascata vertical a partir do ícone de curtida do post do Instagram.",
+      "motion": "Emissão rápida ascendente (11.20s–11.80s) com leve dispersão horizontal, variação de escala e fade-out no topo do trajeto.",
+      "scenes": [12]
+    },
+    {
+      "id": "OBJ-V04-16",
+      "name": "Flash / Light Leak Laranja-Branco de Transição",
+      "category": "graphic_shape",
+      "appearance": "Clarão luminoso quente em degradê âmbar-laranja para branco superexposto (#FCAC75, #F18761, #FCF9F9) cobrindo integralmente o frame.",
+      "motion": "Pico súbito de exposição em 12.00s (~4–6 frames) dissolvendo o feed social diretamente de volta ao canvas branco.",
+      "scenes": [12]
+    },
+    {
+      "id": "OBJ-V04-17",
+      "name": "Poster Editorial Vermelho-Escuro com Retrato Feminino",
+      "category": "ui_mockup",
+      "appearance": "Poster vertical de portfólio em vermelho escuro (#763C3B) exibindo duas telas dark lado a lado: à esquerda, retrato editorial da modelo de capuz vermelho segurando o celular; à direita, texto 'Every second counts. So does your connection.' sobre fundo preto.",
+      "motion": "Entra pela direita no carrossel final (13.00s), cresce ao atingir o centro com texto interno animando-se (13.40s–14.40s), desliza e colapsa durante o fechamento das palavras (15.40s–16.00s).",
+      "scenes": [13]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V04-01",
+      "role": "Manifesto Hero Display ('Speed', 'Is', 'Life.', 'Speed Is Life.')",
+      "font_style": "Neo-Grotesque Bold (Manrope / Neue Haas Unica Bold), tracking apertado (-0.04em), Title Case com ponto final",
+      "color_hex": "#000000",
+      "animation_in": "Pop-in staccato instantâneo no beat (0.40s–2.20s) e fechamento lateral convergente (15.40s–16.20s)",
+      "animation_out": "Split horizontal divergente para as margens (3.00s), push-out lateral pelo zoom (5.80s) e fade-out suave de opacidade (16.80s–17.00s)",
+      "layering": "Primeiro plano absoluto sobre o canvas branco, atuando como parêntese lateral do carrossel"
+    },
+    {
+      "id": "TYP-V04-02",
+      "role": "HUD Editorial Fixo de 4 Cantos",
+      "font_style": "Neo-Grotesque Light/Regular micro (10–12pt equivalente), tracking neutro",
+      "color_hex": "#000000",
+      "animation_in": "Presente desde o frame 0; troca instantânea de polaridade (#000000 <-> #FFFFFF) conforme luminância do cenário",
+      "animation_out": "Fade-out conjunto no encerramento (16.80s–17.20s)",
+      "layering": "Camada de overlay global mais alta nas bordas seguras"
+    },
+    {
+      "id": "TYP-V04-03",
+      "role": "Tipografia de Brand Guidelines ('Manrope / Haass / unica' + códigos HEX)",
+      "font_style": "Mistura demonstrativa de Manrope Bold + Neue Haas Unica Light/Regular + micro-labels monoespaçados/tabulares",
+      "color_hex": "#000000",
+      "animation_in": "Reveal vertical em cascata linha a linha dentro do card central (3.20s–3.80s)",
+      "animation_out": "Redução de escala acompanhando o slide do card para a esquerda",
+      "layering": "Integrada à superfície do card de guidelines (com labels brancos dentro das faixas Red/Black/Gray)"
+    },
+    {
+      "id": "TYP-V04-04",
+      "role": "Slogan Hero Sobreposto ('Every second counts. So does your connection.')",
+      "font_style": "Neo-Grotesque SemiBold/Bold centralizada, entrelinha compacta (leading 1.05)",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Zoom-in contínuo embutido no Poster 3D central (5.80s–6.00s)",
+      "animation_out": "Hard cut no beat (6.60s)",
+      "layering": "Sobreposta diretamente à frente do logo 3D glossy vermelho"
+    },
+    {
+      "id": "TYP-V04-05",
+      "role": "Headline de Produto em Fundo Escuro/Vermelho ('Smart Speed, Smart Life' / 'A Smart SIM, Endless Speed')",
+      "font_style": "Neo-Grotesque Regular/Light combinada com Bold para contraste enfático, alinhamento à esquerda, entrelinha fechada",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Reveal progressivo palavra por palavra / linha por linha sincronizado às subdivisões do beat",
+      "animation_out": "Hard cut no beat",
+      "layering": "Terço superior esquerdo sobre cenários vermelhos e pretos"
+    },
+    {
+      "id": "TYP-V04-06",
+      "role": "Copy Editorial Técnico ('Solution design is the process...' / 'Distances disappear...')",
+      "font_style": "Neo-Grotesque Regular corpo pequeno editorial, alinhamento à esquerda, entrelinha confortável",
+      "color_hex": "#000000",
+      "animation_in": "Fade-in limpo e rápido (na Cena 9 entra em branco #FFFFFF sob 'Speed Is Life.')",
+      "animation_out": "Hard cut no beat",
+      "layering": "Integrada ao painel de vidro estriado (Cena 8) e sob a headline dos iPhones (Cena 9)"
+    },
+    {
+      "id": "TYP-V04-07",
+      "role": "Tipografia de Interface iOS & Social UI (Notificação 5G, Dynamic Island, Instagram)",
+      "font_style": "SF Pro / System Sans-Serif Semibold & Regular (horário '9:41', 'Arianet App Is Updated', '347 Likes')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Wipe/type-in horizontal dentro de notificações glassmorphism e fade-in na expansão da Dynamic Island",
+      "animation_out": "Hard cut / flash cut",
+      "layering": "Aninhada dentro dos componentes de UI mobile"
+    },
+    {
+      "id": "TYP-V04-08",
+      "role": "Assinatura Dinâmica Itálica ('Speed Is Life.' na Cena 10)",
+      "font_style": "Neo-Grotesque Bold Italic de alta inclinação acompanhada do símbolo Arianet",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Cut-in simultâneo com a cena da mão segurando o smartphone",
+      "animation_out": "Hard cut no beat (10.00s)",
+      "layering": "Canto inferior direito da Cena 10"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V04-01",
+      "subject": "Homem maduro de cabelo grisalho (Campanha 5G, esquerda)",
+      "expression_state": "Semblante sério, focado e analítico, sobrancelhas discretamente franzidas, olhar direcionado para baixo/direita em direção à oferta/tela",
+      "expression_motion": "Micro-movimento natural de presença editorial, estável durante os 0.80s da cena",
+      "emotional_meaning": "Credibilidade, maturidade, confiança técnica e interesse concentrado na oferta 5G",
+      "time_range": "6.60s - 7.40s"
+    },
+    {
+      "id": "EXP-V04-02",
+      "subject": "Mulher jovem de capuz/hijab vermelho (Campanha 5G, direita)",
+      "expression_state": "Sorriso aberto, caloroso e confiante com contato visual direto para a câmera, segurando smartphone com ambas as mãos na altura do peito",
+      "expression_motion": "Leve brilho no olhar e postura acolhedora contínua em live-action",
+      "emotional_meaning": "Acessibilidade humana, satisfação imediata, modernidade e conexão afetiva com a marca",
+      "time_range": "6.60s - 7.40s"
+    },
+    {
+      "id": "EXP-V04-03",
+      "subject": "Mão direita humana segurando smartphone (Cena 10)",
+      "expression_state": "Pegada firme, ergonômica e limpa em ângulo diagonal ascendente, dedos alinhados envolvendo o aparelho preto fosco com pulso em manga vermelha",
+      "expression_motion": "Giro suave e controlado do pulso apresentando a traseira e o módulo triplo de câmeras do smartphone",
+      "emotional_meaning": "Domínio tecnológico na palma da mão, precisão tátil, agilidade e estilo de vida conectado",
+      "time_range": "9.20s - 10.00s"
+    },
+    {
+      "id": "EXP-V04-04",
+      "subject": "Retrato editorial feminino de capuz vermelho (Poster no Carrossel Final)",
+      "expression_state": "Expressão serena, elegante e contemplativa, olhar calmo voltado para o smartphone/câmera em composição fashion-editorial de baixo contraste sombrio",
+      "expression_motion": "Retrato estático/suavemente enquadrado dentro do poster que desliza e ganha escala central no carrossel",
+      "emotional_meaning": "Sofisticação estética, calma confiante e integração natural da conectividade ao cotidiano",
+      "time_range": "13.00s - 15.80s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V04-01",
+      "name": "Staccato Kinetic Type Swap",
+      "category": "text",
+      "description": "Alternância seca em 0 frames das palavras 'Speed' -> 'Is' -> 'Life.' -> 'Speed Is Life.' no centro do canvas branco sincronizada aos beats de abertura.",
+      "easing": "step (instantâneo / hold)",
+      "duration_sec": 1.8,
+      "time_range": "0.40s - 2.20s"
+    },
+    {
+      "id": "MOT-V04-02",
+      "name": "Split Tipográfico Elástico ('Speed' ← → 'Life.')",
+      "category": "text",
+      "description": "Desaparecimento de 'Is' enquanto 'Speed' desliza para a esquerda e 'Life.' desliza para a direita, abrindo uma janela central para o carrossel de brand cards.",
+      "easing": "easeOutExpo",
+      "duration_sec": 0.4,
+      "time_range": "3.00s - 3.40s"
+    },
+    {
+      "id": "MOT-V04-03",
+      "name": "Acordeão Vertical de Brand Guidelines",
+      "category": "object",
+      "description": "Desdobramento em cascata das barras de paleta (Red, Black, Gray, Gray Light, White) e reveal progressivo das fontes Manrope / Haass / unica no card central.",
+      "easing": "easeOutCubic",
+      "duration_sec": 0.8,
+      "time_range": "3.20s - 4.00s"
+    },
+    {
+      "id": "MOT-V04-04",
+      "name": "Carrossel Horizontal com Parallax de Escala",
+      "category": "object",
+      "description": "Deslocamento horizontal da direita para a esquerda de múltiplos posters entre 'Speed' e 'Life.', onde o card central assume 100% de escala e os vizinhos reduzem para ~45%–55%.",
+      "easing": "easeInOutQuart",
+      "duration_sec": 1.4,
+      "time_range": "4.20s - 5.60s"
+    },
+    {
+      "id": "MOT-V04-05",
+      "name": "Zoom-In Match-Cut com Push-Out Lateral",
+      "category": "transition",
+      "description": "O poster central do Logo 3D cresce rapidamente rumo à câmera, empurrando fisicamente 'Speed' e 'Life.' para fora das bordas laterais e levando o espectador para a sequência full-screen.",
+      "easing": "easeInExpo -> easeOutCubic",
+      "duration_sec": 0.4,
+      "time_range": "5.60s - 6.00s"
+    },
+    {
+      "id": "MOT-V04-06",
+      "name": "Flutuação Orbital 3D de Ícones de Apps",
+      "category": "object",
+      "description": "Micro-levitação contínua em parallax dos 4 ícones de aplicativos (Apple Music, WhatsApp, Gmail, Windows) ao redor do logo 3D glossy Arianet.",
+      "easing": "sine (contínuo orgânico)",
+      "duration_sec": 0.6,
+      "time_range": "6.00s - 6.60s"
+    },
+    {
+      "id": "MOT-V04-07",
+      "name": "Rajada de Hard Cuts Sincronizados no Beat",
+      "category": "transition",
+      "description": "Sequência de 6 cortes secos consecutivos de altíssimo contraste cromático travados em blocos de 0.80s a 1.00s (6.60s, 7.40s, 8.20s, 9.20s, 10.00s, 11.00s).",
+      "easing": "step (0 frames)",
+      "duration_sec": 5.4,
+      "time_range": "6.60s - 12.00s"
+    },
+    {
+      "id": "MOT-V04-08",
+      "name": "Expansão Orgânica da Dynamic Island",
+      "category": "object",
+      "description": "Morphing elástico da Dynamic Island no iPhone frontal, partindo de uma pill preta fechada até um modal dark-glass completo com texto de confirmação e botões 'OK' e 'Settings'.",
+      "easing": "easeOutBack / spring",
+      "duration_sec": 0.8,
+      "time_range": "8.20s - 9.00s"
+    },
+    {
+      "id": "MOT-V04-09",
+      "name": "Rotação e Slide 3D em Parallax dos Cartões SIM",
+      "category": "object",
+      "description": "Movimento contínuo de deslizamento e rotação sutil em eixo Y dos dois cartões SIM 3D (vermelho à frente, preto atrás), criando varredura de brilho especular no chip dourado.",
+      "easing": "easeOutCubic (contínuo)",
+      "duration_sec": 1.0,
+      "time_range": "10.00s - 11.00s"
+    },
+    {
+      "id": "MOT-V04-10",
+      "name": "Explosão Ascendente de Partículas de Coração",
+      "category": "object",
+      "description": "Jato vertical de corações vermelhos disparado acima do botão de like do post do Instagram, com variação de tamanho e flutuação orgânica.",
+      "easing": "easeOutQuad",
+      "duration_sec": 0.7,
+      "time_range": "11.20s - 11.90s"
+    },
+    {
+      "id": "MOT-V04-11",
+      "name": "Flash Cut / Light Leak Laranja-Branco",
+      "category": "transition",
+      "description": "Clarão luminoso superexposto (#FCAC75 / #FCF9F9) que dissolve o feed social e devolve a cena instantaneamente ao canvas branco com o carrossel aberto.",
+      "easing": "easeInOutSine (pico rápido)",
+      "duration_sec": 0.25,
+      "time_range": "11.95s - 12.20s"
+    },
+    {
+      "id": "MOT-V04-12",
+      "name": "Retração Simétrica Bookend + Fade-Out Global",
+      "category": "text",
+      "description": "Os posters finais do carrossel colapsam ao centro enquanto 'Speed' e 'Life.' retornam convergindo para recompor 'Speed Is Life.' (15.40s–16.20s), seguido de fade-out de texto e escurecimento global da tela.",
+      "easing": "easeInOutQuart (retração) + linear (fade-out)",
+      "duration_sec": 2.27,
+      "time_range": "15.40s - 17.67s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 0.4,
+      "f_start": 0,
+      "f_end": 12,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Arianet Internet solutions | Create Be Inspire Nexa.Inc.co | © Copyright 2025 NEXA Inc. All Rights Reserved.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02"],
+      "movements": "Canvas branco estático de pré-roll estabelecendo a moldura HUD de 4 cantos.",
+      "expressions": "Silêncio visual minimalista preparando o primeiro golpe rítmico.",
+      "transition_out": "Hard cut / pop-in tipográfico em 0.40s"
+    },
+    {
+      "scene_no": 2,
+      "t_start": 0.4,
+      "t_end": 2.2,
+      "f_start": 12,
+      "f_end": 66,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed -> Is -> Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02"],
+      "movements": "Troca seca em staccato de palavras centralizadas no beat: 'Speed' (0.40s), 'Is' (0.80s) e 'Life.' (1.40s).",
+      "expressions": "Ritmo declarativo seco e assertivo de identidade suíça.",
+      "transition_out": "Hard cut no beat para frase unificada em 2.20s"
+    },
+    {
+      "scene_no": 3,
+      "t_start": 2.2,
+      "t_end": 3.0,
+      "f_start": 66,
+      "f_end": 90,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed Is Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02"],
+      "movements": "Hold estável de 24 frames no lockup completo centralizado.",
+      "expressions": "Respiração de autoridade e tensão antes da abertura mecânica.",
+      "transition_out": "Split tipográfico horizontal em 3.00s"
+    },
+    {
+      "scene_no": 4,
+      "t_start": 3.0,
+      "t_end": 4.2,
+      "f_start": 90,
+      "f_end": 126,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed [Manrope / Haass / unica | Red / Black / Gray / Gray Light / White] Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-03"],
+      "movements": "'Speed' e 'Life.' se afastam lateralmente enquanto o card de Brand Guidelines expande no centro e desdobra em acordeão suas fontes e barras de paleta HEX/RGB.",
+      "expressions": "Precisão de design system, rigor editorial e clareza técnica.",
+      "transition_out": "Slide horizontal do carrossel para a esquerda em 4.20s"
+    },
+    {
+      "scene_no": 5,
+      "t_start": 4.2,
+      "t_end": 5.8,
+      "f_start": 126,
+      "f_end": 174,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed [Carrossel: Brand Guidelines | Every second counts. So does your connection. | Dark Tech Card] Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-03", "OBJ-V04-04", "OBJ-V04-05", "OBJ-V04-06"],
+      "movements": "Carrossel horizontal com parallax de escala desliza o Poster 3D para o centro (4.40s–5.60s), culminando em zoom-in acelerado (5.60s–5.80s) que empurra 'Speed' e 'Life.' para fora das bordas.",
+      "expressions": "Dinâmica fluida de navegação tátil seguida de mergulho imersivo.",
+      "transition_out": "Zoom-in match-cut contínuo para tela cheia em 5.80s"
+    },
+    {
+      "scene_no": 6,
+      "t_start": 5.8,
+      "t_end": 6.6,
+      "f_start": 174,
+      "f_end": 198,
+      "environment_id": "ENV-V04-02",
+      "narration": "",
+      "on_screen_text": "We are Arianet | Arianet | Every second counts. So does your connection.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-04", "OBJ-V04-05"],
+      "movements": "Assentamento final do zoom-in no poster vermelho-branco com leve flutuação 3D do logo glossy e dos 4 ícones de aplicativos orbitando (Apple Music, WhatsApp, Gmail, Windows).",
+      "expressions": "Energia conectiva centrada na marca como hub de ecossistema digital.",
+      "transition_out": "Hard cut explosivo no beat (diff=160.86) em 6.60s"
+    },
+    {
+      "scene_no": 7,
+      "t_start": 6.6,
+      "t_end": 7.4,
+      "f_start": 198,
+      "f_end": 222,
+      "environment_id": "ENV-V04-03",
+      "narration": "",
+      "on_screen_text": "21:07 | From Arianet24 | Special offer — 20% Off on 5G SIM Cards Now",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-07", "OBJ-V04-08"],
+      "movements": "Micro-movimento live-action dos dois modelos humanos enquanto a notificação glassmorphism faz pop-in e revela progressivamente o texto da oferta 5G.",
+      "expressions": "Contraste complementar: homem grisalho focado/sério olhando para a oferta à esquerda e mulher de capuz vermelho sorrindo calorosamente para a câmera com celular nas mãos à direita.",
+      "transition_out": "Hard cut no beat (diff=93.15) em 7.40s"
+    },
+    {
+      "scene_no": 8,
+      "t_start": 7.4,
+      "t_end": 8.2,
+      "f_start": 222,
+      "f_end": 246,
+      "environment_id": "ENV-V04-04",
+      "narration": "",
+      "on_screen_text": "arianet24.com @arianet | Arianet & Tech Solutions | Speed Is Life. | Solution design is the process of defining how a system or application will meet the requirements and objectives of a business problem...",
+      "elements": ["OBJ-V04-02", "OBJ-V04-09", "OBJ-V04-10"],
+      "movements": "Light trails vermelhos em alta velocidade correndo na metade superior; reveal palavra por palavra de 'Arianet & Tech Solutions'; solidificação de opacidade em 'Speed Is Life.' sobre o vidro estriado inferior.",
+      "expressions": "Velocidade tecnológica pura combinada com rigor arquitetural editorial.",
+      "transition_out": "Hard cut no beat (diff=97.37) em 8.20s"
+    },
+    {
+      "scene_no": 9,
+      "t_start": 8.2,
+      "t_end": 9.2,
+      "f_start": 246,
+      "f_end": 276,
+      "environment_id": "ENV-V04-05",
+      "narration": "",
+      "on_screen_text": "Speed Is Life. | Distances disappear when you have the right connection. Arianet SIM opens the gateway to opportunities, people, and ideas near and far. | 9:41 | Arianet App in progress | Updated — Arianet App Is Updated | Update complete. Connection is stable. [OK] [Settings]",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-11"],
+      "movements": "Fade-in do título e subtítulo no topo enquanto a Dynamic Island do iPhone frontal expande fluidamente de pill preta para card completo com mensagem de estabilidade e botões 'OK' e 'Settings'.",
+      "expressions": "Fluidez instantânea de software premium e confiança de conexão estável.",
+      "transition_out": "Hard cut no beat (diff=46.02) em 9.20s"
+    },
+    {
+      "scene_no": 10,
+      "t_start": 9.2,
+      "t_end": 10.0,
+      "f_start": 276,
+      "f_end": 300,
+      "environment_id": "ENV-V04-06",
+      "narration": "",
+      "on_screen_text": "Smart Speed, Smart Life | Speed Is Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-12"],
+      "movements": "Rotação sutil e firme de pulso da mão humana segurando o smartphone em diagonal enquanto 'Smart / Speed, / Smart Life' aparece em staccato no canto superior esquerdo.",
+      "expressions": "Postura firme, ergonômica e segura da mão — comunica controle tátil e poder de conectividade móvel.",
+      "transition_out": "Hard cut no beat (diff=61.42) em 10.00s"
+    },
+    {
+      "scene_no": 11,
+      "t_start": 10.0,
+      "t_end": 11.0,
+      "f_start": 300,
+      "f_end": 330,
+      "environment_id": "ENV-V04-07",
+      "narration": "",
+      "on_screen_text": "A Smart SIM, Endless Speed | arianet24.com @arianet",
+      "elements": ["OBJ-V04-13"],
+      "movements": "Rotação e slide 3D contínuo em parallax dos cartões SIM vermelho e preto sobre fundo negro absoluto, acompanhado de reveal tipo digitação do texto no topo esquerdo.",
+      "expressions": "Sofisticação minimalista de hardware de alta performance.",
+      "transition_out": "Hard cut no beat (diff=107.13) em 11.00s"
+    },
+    {
+      "scene_no": 12,
+      "t_start": 11.0,
+      "t_end": 12.2,
+      "f_start": 330,
+      "f_end": 366,
+      "environment_id": "ENV-V04-08",
+      "narration": "",
+      "on_screen_text": "Arianet24.com | Smart Speed, Smart Life | 347 Likes",
+      "elements": ["OBJ-V04-02", "OBJ-V04-14", "OBJ-V04-15", "OBJ-V04-16"],
+      "movements": "Reveal progressivo de 'Smart Speed, Smart Life' sobre o roteador Wi-Fi de 4 antenas enquanto uma explosão vertical de corações vermelhos sobe a partir do ícone de like; finaliza com flash cut laranja-branco em 12.00s.",
+      "expressions": "Euforia cinética de engajamento social (explosão de curtidas) validando o produto.",
+      "transition_out": "Flash cut / light leak laranja-branco (12.00s–12.20s)"
+    },
+    {
+      "scene_no": 13,
+      "t_start": 12.2,
+      "t_end": 16.0,
+      "f_start": 366,
+      "f_end": 480,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed [Carrossel: Light Trails / Arianet & Tech Solutions | Retrato Editorial Feminino / Every second counts. | Poster Roteador] Life.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02", "OBJ-V04-09", "OBJ-V04-10", "OBJ-V04-17"],
+      "movements": "Retorno ao canvas branco com carrossel horizontal entre 'Speed' e 'Life.': exibe o mini-poster animado de light trails (12.20s–13.00s), dá foco central ao poster editorial vermelho-escuro com retrato feminino (13.00s–14.40s), mostra tríade de posters (14.60s–15.40s) e colapsa tudo ao centro enquanto 'Speed' e 'Life.' fecham (15.40s–16.00s).",
+      "expressions": "Expressão serena, elegante e contemporânea da modelo de capuz vermelho olhando para o smartphone no poster editorial central.",
+      "transition_out": "Match-cut cinético de fechamento tipográfico em 16.00s"
+    },
+    {
+      "scene_no": 14,
+      "t_start": 16.0,
+      "t_end": 17.67,
+      "f_start": 480,
+      "f_end": 530,
+      "environment_id": "ENV-V04-01",
+      "narration": "",
+      "on_screen_text": "Speed Is Life. | Arianet Internet solutions | Create Be Inspire Nexa.Inc.co | © Copyright 2025 NEXA Inc. All Rights Reserved.",
+      "elements": ["OBJ-V04-01", "OBJ-V04-02"],
+      "movements": "Recomposição simétrica exata de 'Speed Is Life.' no centro (16.00s–16.20s), hold estático (16.20s–16.60s), fade-out suave do texto (16.80s–17.00s) e escurecimento uniforme de tela cheia (#CACACA -> #656565 -> fim) até 17.67s.",
+      "expressions": "Fechamento limpo, simétrico e memorável devolvendo calma visual após a rajada de velocidade.",
+      "transition_out": "Fade-out final para encerramento (17.67s)"
+    }
+  ]
+}

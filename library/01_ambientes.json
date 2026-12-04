@@ -1,0 +1,1420 @@
+[
+  {
+    "id": "ENV-V01-01",
+    "name": "Minimalist Silver-Grey Radial Studio (Continuous 2.5D Canvas)",
+    "description": "Clean studio gradient with a bright silver-grey central spotlight fading into dark charcoal vignette edges, supporting foreground bokeh parallax and soft cast shadows.",
+    "lighting": "Soft frontal-top key light creating smooth radial falloff and subtle diffused drop shadows behind floating 3D objects.",
+    "depth_layers": [
+      "radial_studio_backdrop",
+      "cast_shadow_plane",
+      "hero_typography_and_3d_subject",
+      "foreground_out_of_focus_bokeh"
+    ],
+    "colors_hex": [
+      "#D5CCD0",
+      "#C6C0C4",
+      "#A19B9F",
+      "#5E5D60",
+      "#484044"
+    ],
+    "source_video": "V01_coding_clave",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard"
+  },
+  {
+    "id": "ENV-V01-02",
+    "name": "Architectural Curved-Arc Silver Studio",
+    "description": "High-brightness silver-grey radial studio backdrop layered with broad translucent curved grey geometric bands/arcs sweeping diagonally across the frame.",
+    "lighting": "Bright studio spotlight (#D4D3D4-#E0DEE0) with crisp specular highlights on 3D burgundy metallic surfaces and smooth vignette framing.",
+    "depth_layers": [
+      "radial_silver_gradient",
+      "sweeping_curved_grey_arcs",
+      "cast_shadow_layer",
+      "hero_typography_and_3d_objects"
+    ],
+    "colors_hex": [
+      "#E0DEE0",
+      "#D4D3D4",
+      "#B5B4B5",
+      "#949494",
+      "#616364",
+      "#4C4549"
+    ],
+    "source_video": "V01_coding_clave",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard"
+  },
+  {
+    "id": "ENV-V01-03",
+    "name": "High-Contrast Backlit Digital Profile Stage",
+    "description": "Curved-arc studio stage darkened on the right by an imposing obsidian-and-crimson digital female silhouette, creating dramatic rim contrast against bright silver arcs on the left.",
+    "lighting": "Strong cool-silver backlighting on left side contrasting with deep obsidian shadows (#0F0B0E) and subtle crimson micro-bevel highlights (#441D27) on the right.",
+    "depth_layers": [
+      "radial_silver_gradient_with_arcs",
+      "obsidian_digital_profile_mass",
+      "editorial_serif_typography_left"
+    ],
+    "colors_hex": [
+      "#BABABA",
+      "#989898",
+      "#6F6F6F",
+      "#523A40",
+      "#2B151D",
+      "#0F0B0E",
+      "#0A0B0E"
+    ],
+    "source_video": "V01_coding_clave",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard"
+  },
+  {
+    "id": "ENV-V01-04",
+    "name": "Clean Optical Tracking Studio (Eyeballs)",
+    "description": "Uncluttered bright silver-grey radial studio space engineered for maximum contrast with thin black radiating tracking lines, HUD viewfinder brackets, and multi-plane bokeh eyeballs.",
+    "lighting": "Even high-key overhead studio light (#D9D7D8 center) producing glossy double specular catchlights on the pink-tinted 3D eyeballs.",
+    "depth_layers": [
+      "clean_radial_silver_bg",
+      "black_vector_tracking_lines",
+      "hud_brackets_and_typography",
+      "sharp_hero_eyeball",
+      "foreground_blurred_bokeh_eyeballs"
+    ],
+    "colors_hex": [
+      "#D9D7D8",
+      "#B2AFB0",
+      "#989395",
+      "#594D51",
+      "#463E41"
+    ],
+    "source_video": "V01_coding_clave",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard"
+  },
+  {
+    "id": "ENV-V01-05",
+    "name": "Pure Black High-Contrast CTA Void",
+    "description": "Absolute pure black (#000000) minimal endcard stage isolating stark white logo, CTA typography, geometric icons, and horizontal optical light-streak reveals.",
+    "lighting": "Zero ambient light; purely emissive stark white graphics and horizontal anisotropic flare streaks.",
+    "depth_layers": [
+      "pure_black_void",
+      "emissive_white_logo_and_cta",
+      "horizontal_optical_glow_streaks"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#0F0F0F",
+      "#A5A5A5",
+      "#E6E6E6",
+      "#FFFFFF"
+    ],
+    "source_video": "V01_coding_clave",
+    "style_archetype": "Dark Editorial Surrealist Motion / Luxury Tech-Agency 3D Collage with High-Contrast Trap Drop Endcard"
+  },
+  {
+    "id": "ENV-V02-01",
+    "name": "Estúdio Editorial High-Key com Estrelas 3D Metálicas",
+    "description": "Plano de fundo off-white/cinza claro minimalista com vinheta radial suave e moldura diagonal de estrelas 3D metálicas facetadas escuras nos cantos (duplas nas cenas 1 e 6; simples no topo direito na cena 8). Inclui marca d'água sutil '@alee.gfx_' na cena 1.",
+    "lighting": "Iluminação difusa de estúdio (hotspot central #F6F6F6 irradiando para #DCDCDC nas bordas), sombras suaves projetadas pelas estrelas 3D.",
+    "depth_layers": [
+      "Z0: Fundo radial off-white com vinheta suave",
+      "Z1: Marca d'água geométrica zig-zag (presente nas cenas 6 e 8)",
+      "Z2: Tipografia editorial principal",
+      "Z3: Estrelas 3D metálicas nos cantos com rack focus e drop shadow"
+    ],
+    "colors_hex": [
+      "#F6F6F6",
+      "#EBEBEB",
+      "#DFDFDF",
+      "#DCDCDC",
+      "#313131",
+      "#505050"
+    ],
+    "source_video": "V02_visual_vocabulary",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão."
+  },
+  {
+    "id": "ENV-V02-02",
+    "name": "Estúdio Editorial Assimétrico (Estrela Inferior Direita)",
+    "description": "Palco estúdio off-white com iluminação difusa e apenas uma estrela 3D metálica ancorada no canto inferior direito, combinada com texto eco/fantasma 'Doctor' (cena 2) ou marca d'água zig-zag (cenas 5 e 9).",
+    "lighting": "Luz difusa uniforme high-key com drop shadows direcionadas para baixo-esquerda nos objetos centrais.",
+    "depth_layers": [
+      "Z0: Fundo radial off-white",
+      "Z1: Texto eco fantasma 'Doctor' ou marca d'água zig-zag",
+      "Z2: Objeto principal / card / seta desenhada",
+      "Z3: Tipografia editorial e estrela 3D no canto inferior direito"
+    ],
+    "colors_hex": [
+      "#F1F1F1",
+      "#E6E6E6",
+      "#DEDEDE",
+      "#313131",
+      "#191919"
+    ],
+    "source_video": "V02_visual_vocabulary",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão."
+  },
+  {
+    "id": "ENV-V02-03",
+    "name": "Estúdio Limpo com Marca d'Água Zig-Zag",
+    "description": "Palco aberto sem estrelas nos cantos, exibindo ao fundo uma grande linha geométrica em zig-zag em baixíssimo contraste sobre o gradiente off-white, maximizando área útil para comparações verticais e o cérebro 3D central.",
+    "lighting": "Iluminação neutra de estúdio com brilho médio ~212-230, realçando as cores semânticas dos cards e do cérebro anatômico.",
+    "depth_layers": [
+      "Z0: Gradiente radial off-white",
+      "Z1: Marca d'água geométrica zig-zag",
+      "Z2: Cards fotográficos / ícones / cérebro 3D com drop shadow",
+      "Z3: Tipografia comparativa e legendas"
+    ],
+    "colors_hex": [
+      "#F3F3F3",
+      "#ECECEC",
+      "#E2E2E2",
+      "#DFDFDF",
+      "#D8D8D8"
+    ],
+    "source_video": "V02_visual_vocabulary",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão."
+  },
+  {
+    "id": "ENV-V02-04",
+    "name": "Estúdio Editorial + Janela de Vídeo Cinematográfica Azul-Aço",
+    "description": "Fundo estúdio off-white com zig-zag fortemente contrastado por um grande card vertical arredondado contendo filmagem cinematográfica escura e fria de um Rolls-Royce, reduzindo a luminosidade média global do quadro para ~145-151.",
+    "lighting": "Contraste híbrido: luz difusa clara externa ao card + iluminação especular fria metálica sobre cromo dentro do vídeo embutido.",
+    "depth_layers": [
+      "Z0: Fundo radial off-white com zig-zag",
+      "Z1: Drop shadow densa do card de vídeo",
+      "Z2: Card vertical arredondado com vídeo Spirit of Ecstasy",
+      "Z3: Tipografia editorial e legenda typewriter no topo"
+    ],
+    "colors_hex": [
+      "#E3E3E3",
+      "#DBDBDB",
+      "#1B2B3C",
+      "#456593",
+      "#7689A9"
+    ],
+    "source_video": "V02_visual_vocabulary",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão."
+  },
+  {
+    "id": "ENV-V02-05",
+    "name": "Endcard Limpo de Identidade Visual (Amarelo-Limão)",
+    "description": "Fundo estúdio off-white puro sem zig-zag e sem estrelas metálicas, emoldurado no canto inferior direito por blobs orgânicos (metaballs) em amarelo-limão vibrante e assinatura '@alee.gfx_' discreta no canto inferior esquerdo.",
+    "lighting": "Iluminação high-key limpa (#F6F6F6 no centro), sem sombras pesadas, valorizando o flat design moderno da marca.",
+    "depth_layers": [
+      "Z0: Fundo radial off-white limpo",
+      "Z1: Blobs orgânicos amarelo-limão no canto inferior direito",
+      "Z2: Logo W, tipografia CTA e seta desenhada à mão",
+      "Z3: Assinatura 'Web Rank Studio'"
+    ],
+    "colors_hex": [
+      "#F6F6F6",
+      "#EBEBEB",
+      "#DFDFDA",
+      "#D4D927",
+      "#191919"
+    ],
+    "source_video": "V02_visual_vocabulary",
+    "style_archetype": "Clean Editorial Minimalista de Alto Contraste (High-Key Studio Editorial Motion Graphics) com acentos 3D metálicos escuros, contrastes tipográficos metalinguísticos, cards com drop shadows realistas e identidade final amarelo-limão."
+  },
+  {
+    "id": "ENV-V03-01",
+    "name": "Persistent Dark Tech Grid Studio (YINETS Watermark)",
+    "description": "Signature dark charcoal studio backdrop with crisp thin orthogonal gridlines, 45-degree technical diagonal guidelines with subtle white anchor nodes, and monumental low-opacity 'YINETS' sans-serif watermark behind 3D objects.",
+    "lighting": "Cool studio top-left key light casting soft elongated diagonal drop shadows to bottom-right, combined with local cyan emissive bounce light from hero 3D props.",
+    "depth_layers": [
+      "Deep charcoal gradient base (#161B20 - #212327)",
+      "Fine orthogonal grid + 45-degree diagonal technical lines & nodes",
+      "Monumental translucent 'YINETS' background watermark (#2E3338)",
+      "Hero 3D object & typography Z-interleaved foreground",
+      "Floating cyan UI micro-accents (L-brackets, badges, flares)"
+    ],
+    "colors_hex": [
+      "#161B20",
+      "#1C1E22",
+      "#212327",
+      "#2E3338",
+      "#354046",
+      "#3CD5CD"
+    ],
+    "source_video": "V03_ninety_days_brand",
+    "style_archetype": "Dark Tech / Cyber-Corporate Editorial 3D + Cyan Glassmorphism Motion Graphics"
+  },
+  {
+    "id": "ENV-V03-02",
+    "name": "Illuminated Cyber-Grid Broadcast Stage",
+    "description": "Variant of the dark tech grid where the upper gridlines briefly illuminate in glowing cyan on entry, paired with translucent diagonal bars and a two-tier halftone audience silhouette anchored along the bottom edge.",
+    "lighting": "Cyan top-grid glow fading to dark charcoal, backlit white rim glow outlining foreground halftone crowd silhouettes, pulsing radial cyan screen light from the floating smartphone.",
+    "depth_layers": [
+      "Dark charcoal backdrop with briefly glowing cyan upper grid",
+      "Soft diagonal translucent background bars",
+      "Rear misty light-gray crowd silhouettes (#BAB8B6)",
+      "Floating 3D smartphone + UI post card + cyan question marks",
+      "Foreground dark crosshatch halftone crowd silhouettes with crisp white edge rim"
+    ],
+    "colors_hex": [
+      "#1F2125",
+      "#2E3338",
+      "#343E43",
+      "#3CD5CD",
+      "#BAB8B6"
+    ],
+    "source_video": "V03_ninety_days_brand",
+    "style_archetype": "Dark Tech / Cyber-Corporate Editorial 3D + Cyan Glassmorphism Motion Graphics"
+  },
+  {
+    "id": "ENV-V03-03",
+    "name": "Isometric 3D Pedestal & Stage Environment",
+    "description": "Dark tech grid housing floating diamond/square 3D isometric matte-graphite platforms that anchor conceptual figures (faceless PNG bust in Scene 4 and trophy/spring podium in Scene 10).",
+    "lighting": "Directional cold overhead key light on matte graphite bevels combined with intense cyan upward glow emitted by foreground luminous props (blank badge or cyan cube).",
+    "depth_layers": [
+      "Dark charcoal technical grid + subtle watermark",
+      "Background translucent crowd silhouettes (Scene 10) or L-brackets (Scene 4)",
+      "Isometric 3D diamond/square platform with soft underside cast shadow",
+      "Hero 3D assembly (faceless bust or trophy + springs + glowing cube)",
+      "Floating vector/3D icons (magnifier, chat card, question mark)"
+    ],
+    "colors_hex": [
+      "#1B1D21",
+      "#202126",
+      "#2E2E33",
+      "#383A3E",
+      "#6FB9BF",
+      "#9AC7C5"
+    ],
+    "source_video": "V03_ninety_days_brand",
+    "style_archetype": "Dark Tech / Cyber-Corporate Editorial 3D + Cyan Glassmorphism Motion Graphics"
+  },
+  {
+    "id": "ENV-V03-04",
+    "name": "Luminous Mind Finale Platform & Cyan Immersion",
+    "description": "Elevated bright cyan-tinted white isometric diamond platform floating in the YINETS dark grid, culminating in full-frame ethereal emerald-cyan glow immersion as the camera dives into the brain sphere.",
+    "lighting": "Radiant cyan core illumination bursting outward from the cranial sphere, illuminating the white-cyan platform and halftone profile edges before saturating the entire frame.",
+    "depth_layers": [
+      "Dark charcoal grid + 'YINETS' watermark",
+      "Bright white-cyan isometric diamond platform (#AAD0D0)",
+      "Halftone human profile cutout with thick white sticker border",
+      "Radiating cyan brain sphere + initial sunburst light rays + 4-point sparkle",
+      "Full-frame glowing cyan-emerald sphere immersion at finale"
+    ],
+    "colors_hex": [
+      "#212126",
+      "#2C2D32",
+      "#4CD6CC",
+      "#5DDCD3",
+      "#7DE5DE",
+      "#AAD0D0"
+    ],
+    "source_video": "V03_ninety_days_brand",
+    "style_archetype": "Dark Tech / Cyber-Corporate Editorial 3D + Cyan Glassmorphism Motion Graphics"
+  },
+  {
+    "id": "ENV-V04-01",
+    "name": "Canvas Branco Minimalista Swiss Studio",
+    "description": "Palco branco puro de altíssimo brilho sem texturas, estruturado exclusivamente pelo HUD fixo nos 4 cantos para dar foco absoluto à tipografia cinética e ao carrossel de brand assets.",
+    "lighting": "Flat clinical studio white (uniforme, sem sombras globais; micro-sombras suaves apenas sob cards)",
+    "depth_layers": [
+      "Fundo branco plano (#FDFDFD)",
+      "Carrossel horizontal central em 2.5D com escala variável",
+      "Tipografia display 'Speed' / 'Life.' em primeiro plano",
+      "HUD editorial fixo nos 4 cantos"
+    ],
+    "colors_hex": [
+      "#FDFDFD",
+      "#FFFFFF",
+      "#000000",
+      "#E2E1E1"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-02",
+    "name": "Hero Poster Branco-para-Vermelho Glossy",
+    "description": "Ambiente gráfico vertical com degradê suave de branco puro no topo para vermelho vibrante/coral na base, emoldurado por margem branca de galeria.",
+    "lighting": "Studio softbox superior + reflexo especular intenso no logo 3D central",
+    "depth_layers": [
+      "Margem externa branca (#FDFDFD)",
+      "Gradiente interno branco-para-vermelho (#FDFDFB -> #ED9090 -> #E7090A)",
+      "Texto de fundo e Logo 3D Arianet translúcido",
+      "4 ícones de aplicativos orbitando em profundidade",
+      "Slogan branco central sobreposto"
+    ],
+    "colors_hex": [
+      "#FDFDFD",
+      "#FDFDFB",
+      "#ED9090",
+      "#E7090A",
+      "#FFFFFF"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-03",
+    "name": "Estúdio Editorial Vermelho Profundo (Campanha 5G)",
+    "description": "Cenário fotográfico cinematográfico em vermelho carmesim escuro com vinheta profunda, valorizando os dois modelos humanos e a notificação translúcida sobreposta.",
+    "lighting": "Key light frontal-lateral quente e suave nos rostos, rim light escuro separando silhuetas do fundo carmesim",
+    "depth_layers": [
+      "Fundo estúdio vermelho escuro (#7C1204 / #2D0A09)",
+      "Modelos humanos (homem grisalho à esquerda, mulher de capuz vermelho à direita)",
+      "Banner de notificação iOS glassmorphism flutuante no terço médio",
+      "HUD branco nos 4 cantos"
+    ],
+    "colors_hex": [
+      "#7C1204",
+      "#2D0A09",
+      "#C01C15",
+      "#262025",
+      "#A5796D"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-04",
+    "name": "Split-Screen High-Velocity (Light Trails + Reeded Glass)",
+    "description": "Tela dividida 50/50 horizontalmente: metade superior dark/neon com rastros de luz de alta velocidade em curva; metade inferior clara/rosada com textura vertical de vidro estriado prismático.",
+    "lighting": "Neon streaks de alto contraste no topo; iluminação difusa luminosa através de vidro texturizado na base",
+    "depth_layers": [
+      "Metade superior: vídeo de light trails vermelhos/laranjas (#330401 / #F92015)",
+      "Metade inferior: vidro estriado branco-rosa (#FEEEEE / #FBD7D7 / #E24841)",
+      "Tipografia editorial branca (topo) e preta (base)"
+    ],
+    "colors_hex": [
+      "#330401",
+      "#F92015",
+      "#D1170D",
+      "#FEEEEE",
+      "#FBD7D7",
+      "#E24841"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-05",
+    "name": "Ambiente Dark-Crimson de Cascata Mobile",
+    "description": "Fundo gradiente vertical de vermelho carmesim saturado para preto profundo, criando palco dramático para a pilha em cascata de 3 iPhones iluminados.",
+    "lighting": "Backlight vermelho difuso no topo e brilho OLED das telas dos iPhones na base",
+    "depth_layers": [
+      "Fundo gradiente carmesim escuro (#B20000 -> #450000 -> #0F0000)",
+      "Headline e subtítulo branco no terço superior",
+      "Pilha de 3 iPhones em planos sobrepostos (trás -> meio -> frente)",
+      "HUD branco nos 4 cantos"
+    ],
+    "colors_hex": [
+      "#B20000",
+      "#A20000",
+      "#450000",
+      "#0F0000",
+      "#020000"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-06",
+    "name": "Estúdio Monocromático Vermelho Quente (Hardware em Mão)",
+    "description": "Cenário limpo de estúdio em gradiente vermelho-alaranjado vibrante, harmonizado com a manga vermelha do modelo para destacar o smartphone preto fosco em alto contraste.",
+    "lighting": "Luz lateral direcional modelando pele, dedos e reflexo especular nas 3 lentes da câmera",
+    "depth_layers": [
+      "Fundo gradiente vermelho vibrante (#D51A01 / #C51A02 / #961402)",
+      "Mão humana segurando smartphone em diagonal",
+      "Copy branco empilhado no topo esquerdo e assinatura 'Speed Is Life.' na base direita"
+    ],
+    "colors_hex": [
+      "#D51A01",
+      "#C51A02",
+      "#961402",
+      "#3F0B03",
+      "#9C7164"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-07",
+    "name": "Palco Dark-Tech Preto Absoluto (SIM Cards 3D)",
+    "description": "Estúdio de hardware 3D em preto absoluto com aura luminosa vermelha sutil na porção inferior, maximizando o contraste do SIM card vermelho vivo e do chip dourado no cartão preto.",
+    "lighting": "Rim light vermelha inferior + luz de estúdio especular direcional nos chips metálicos 3D",
+    "depth_layers": [
+      "Fundo preto absoluto com glow vermelho profundo (#000000 / #230201 / #680B04)",
+      "SIM card preto 3D em segundo plano",
+      "SIM card vermelho 3D em primeiro plano",
+      "Headline branca minimalista no topo esquerdo"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#050202",
+      "#F11601",
+      "#680B04",
+      "#A67D73"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V04-08",
+    "name": "Interface Social Instagram Feed + Palco Vermelho do Roteador",
+    "description": "Mockup de feed mobile estilo Instagram em branco/cinza claro sobre base escura lateral, abrigando uma imagem de produto de roteador Wi-Fi em ambiente vermelho futurista com light streaks.",
+    "lighting": "UI flat limpa ao redor + iluminação de produto vermelha/coral com raios de luz horizontais dentro do card",
+    "depth_layers": [
+      "Fundo dark do container lateral (#230202) e cards adjacentes",
+      "Card branco de interface social (#F5F5F5)",
+      "Arte interna vermelha com roteador Wi-Fi e light streaks",
+      "Camada de partículas de corações vermelhos flutuando sobre a barra de likes"
+    ],
+    "colors_hex": [
+      "#F5F5F5",
+      "#230202",
+      "#E63D29",
+      "#B32215",
+      "#ED7867"
+    ],
+    "source_video": "V04_arianet_speed",
+    "style_archetype": "Swiss / Neo-Grotesque Brand Identity & High-Velocity Telecom Product Showcase"
+  },
+  {
+    "id": "ENV-V05-01",
+    "name": "Swiss Paper Poster Canvas (Bright Radial Vignette)",
+    "description": "Light neutral gray paper-like editorial background functioning as an infinite horizontal poster wall with fine Swiss grid hairlines",
+    "lighting": "Soft centered overhead studio spotlight creating a smooth warm-gray radial vignette toward the corners",
+    "depth_layers": [
+      "vignetted paper canvas",
+      "pure red geometric anchors",
+      "high-contrast B&W photographic cutouts",
+      "editorial micro-typography and barcodes",
+      "foreground blurred display text / kinetic titles"
+    ],
+    "colors_hex": [
+      "#EAEAEA",
+      "#D8D6D7",
+      "#B1ABAB",
+      "#958B8A",
+      "#7B7373",
+      "#D90000"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-02",
+    "name": "Deep Space Minimalist Void",
+    "description": "Pitch-black cosmic emptiness framing monochrome planetary curves and stark white geometric accents",
+    "lighting": "High-contrast orbital rim lighting on monochrome Earth and lunar arc against absolute black",
+    "depth_layers": [
+      "pure black void",
+      "lunar glowing edge",
+      "B&W Earth curvature",
+      "brutalist asterisk icon",
+      "foreground kinetic typography"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#0F0F10",
+      "#282828",
+      "#4B4B4B",
+      "#8F8F8F",
+      "#FEFEFE"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-03",
+    "name": "Architectural Gallery Spotlight",
+    "description": "Bright minimal architectural backdrop with intense central halo light behind a towering black monolith and solitary figure",
+    "lighting": "Strong directional backlight / spotlight casting a crisp elongated shadow to the left on the textured monolith top",
+    "depth_layers": [
+      "bright spotlight wall",
+      "hairline UI frame and archival tags",
+      "black monolith pedestal with granular top",
+      "solitary male silhouette",
+      "centered minimal title"
+    ],
+    "colors_hex": [
+      "#F0F0F0",
+      "#D9D7D8",
+      "#BCB7B7",
+      "#8B8282",
+      "#211F1F",
+      "#000000"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-04",
+    "name": "Shaded Cinema Poster Wall (Dark-Gray Editorial)",
+    "description": "Moody mid-to-dark gray continuous poster canvas connecting film and animation collage posters with dramatic crimson circles",
+    "lighting": "Soft central spotlight with heavy darkened vignette around the edges, gradually brightening during Scene 6",
+    "depth_layers": [
+      "shaded gray poster wall",
+      "crimson red circles and offset crosses",
+      "secondary character cutout (midground)",
+      "primary character cutout (foreground)",
+      "Dolby/editorial badges and Swiss typography"
+    ],
+    "colors_hex": [
+      "#B6B2B3",
+      "#8F8B8B",
+      "#787473",
+      "#5D595A",
+      "#090909",
+      "#7B0A0B",
+      "#D90000"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-05",
+    "name": "Surveillance HUD Void",
+    "description": "Pure black technical void framed by thin white L-shaped viewfinder corners and a brutalist DISCOVER header badge",
+    "lighting": "Cool directional metallic highlights on B&W surveillance cameras emerging from pure darkness",
+    "depth_layers": [
+      "pure black void",
+      "viewfinder corner brackets and DISCOVER badge",
+      "white kinetic typography",
+      "foreground occluding CCTV cameras"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#0D0D0D",
+      "#373636",
+      "#848482",
+      "#FFFFFF",
+      "#D4E157"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-06",
+    "name": "Sci-Fi Cybernetic Studio Void",
+    "description": "Absolute black futuristic space layered with giant low-contrast background typography and cool steel-blue rim highlights",
+    "lighting": "Clean cool-white key and specular rim lighting reflecting off the transparent helmet visor and metallic collar",
+    "depth_layers": [
+      "pure black void",
+      "giant scrolling gray ghost typography",
+      "cyborg/astronaut profile cutout",
+      "minimalist top-right UI dots and Next bar",
+      "foreground crisp white titles"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#111218",
+      "#1E2025",
+      "#4F4F50",
+      "#929699",
+      "#FFFFFF"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V05-07",
+    "name": "Minimalist Black End Card",
+    "description": "Uninterrupted absolute black void dedicated exclusively to the studio wordmark",
+    "lighting": "Flat zero-ambient black with clean white emissive typography",
+    "depth_layers": [
+      "pure black canvas",
+      "centered white wordmark"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#D7D7D7",
+      "#FFFFFF"
+    ],
+    "source_video": "V05_miracle_studios",
+    "style_archetype": "Swiss Editorial Brutalist Collage / Brutal-Minimalist Poster-Wall Motion Reel"
+  },
+  {
+    "id": "ENV-V06-01",
+    "name": "Estúdio Branco Editorial Puro",
+    "description": "Fundo branco puro minimalista sem grid aparente, criando máxima limpeza visual e respiro de galeria para colagens, cards e logotipos.",
+    "lighting": "Iluminação de estúdio uniforme de altíssima chave (high-key) com sombras projetadas suaves apenas sob objetos 3D ou cards.",
+    "depth_layers": [
+      "Fundo sólido #FFFFFF",
+      "Sombra projetada suave (drop shadow)",
+      "Elementos gráficos / cards / objetos heróis",
+      "Tipografia principal e assinatura @alee.gfx_"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#751AA8",
+      "#111111"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V06-02",
+    "name": "Canvas Branco com Grid Técnico Pontilhado",
+    "description": "Fundo branco puro sobreposto por uma malha cartesiana pontilhada/tracejada muito sutil em cinza-claro, evocando artboard de design e precisão geométrica.",
+    "lighting": "High-key editorial limpo com contraste nítido para objetos 3D e textos fantasma (ghost echo).",
+    "depth_layers": [
+      "Fundo sólido #FFFFFF",
+      "Grid pontilhado fino #E0DFE0",
+      "Ghost echo tipográfico em baixa opacidade",
+      "Objetos 3D heróis e tipografia principal"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#E0DFE0",
+      "#751AA8",
+      "#111111"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V06-03",
+    "name": "Palco Roxo Imperial com Raios Brancos (Canto Superior Direito)",
+    "description": "Fundo roxo saturado #751AA8 de alto impacto energético, decorado com feixe de 3 pontas geométricas brancas no canto superior direito e (na cena 11) grid pontilhado lilás na metade direita.",
+    "lighting": "Alto contraste gráfico plano no fundo contrastando com iluminação especular nos elementos de primeiro plano.",
+    "depth_layers": [
+      "Fundo sólido #751AA8",
+      "Grid pontilhado lilás #9049B7 (opcional)",
+      "Raios geométricos brancos #FFFFFF no canto superior direito",
+      "Texto fantasma lilás translúcido #B99DC3 / #A281B3",
+      "Personagem ou objeto 3D em primeiro plano + texto branco 100%"
+    ],
+    "colors_hex": [
+      "#751AA8",
+      "#761AA8",
+      "#FFFFFF",
+      "#B99DC3",
+      "#9049B7"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V06-04",
+    "name": "Sala Creme Vintage Retrô",
+    "description": "Fundo creme off-white quente (#F6F0E4) com painel central ligeiramente mais claro (#EFEDE7) e sombra de piso suave sob os pés da TV retrô, criando contraste nostálgico no meio do vídeo.",
+    "lighting": "Luz difusa quente e suave de editorial retrô, destacando o brilho envernizado vermelho da TV e o calor dos clipes na tela CRT.",
+    "depth_layers": [
+      "Fundo creme #F6F0E4",
+      "Painel retangular suave #EFEDE7 + grid pontilhado no momento do wipe",
+      "Sombra de piso + TV retrô vermelha em mesinha de madeira",
+      "Clipe de vídeo dentro da tela CRT + tipografia superior",
+      "Círculo roxo expansivo (wipe) em primeiro plano"
+    ],
+    "colors_hex": [
+      "#F6F0E4",
+      "#F1F0E6",
+      "#F4F3E8",
+      "#EFEDE7",
+      "#8B1E1E"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V06-05",
+    "name": "Palco Roxo Imperial com Raios Duplos Diagonais e Grid Completo",
+    "description": "Fundo roxo saturado #751AA8 com grid pontilhado lilás em toda a área central e dois clusters de raios brancos pontiagudos nos cantos opostos (superior direito e inferior esquerdo).",
+    "lighting": "Fundo plano saturado contrastando com a iluminação esférica monocromática do globo ocular 3D P&B.",
+    "depth_layers": [
+      "Fundo sólido #751AA8",
+      "Grid pontilhado lilás #9049B7",
+      "Raios brancos diagonais (topo-direita e base-esquerda)",
+      "Tipografia branca em múltiplas escalas",
+      "Globo ocular 3D monocromático em primeiro plano"
+    ],
+    "colors_hex": [
+      "#751AA8",
+      "#751AA7",
+      "#9049B7",
+      "#FFFFFF"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V06-06",
+    "name": "Galeria Bipartida Branco + Pedestal Roxo",
+    "description": "Cenário dividido horizontalmente em 77% superior branco puro #FFFFFF e uma faixa sólida roxa #751AA8 ocupando os 23% inferiores como base gráfica arquitetônica.",
+    "lighting": "High-key limpo destacando os tons quentes da pedra da coluna coríntia e os reflexos cristalinos do diamante.",
+    "depth_layers": [
+      "Fundo superior #FFFFFF + faixa inferior #751AA8",
+      "Coluna grega coríntia fotorrealista atravessando a faixa roxa",
+      "Diamante 3D facetado flutuando acima do capitel",
+      "Tipografia superior dual-color"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#751AA8",
+      "#97725C",
+      "#EBD9C9"
+    ],
+    "source_video": "V06_motion_design_purple",
+    "style_archetype": "High-Contrast Editorial Motion Design (Swiss Typography + Mixed-Media 3D/Cutout Collage + Tactile Foley, assinatura @alee.gfx_)"
+  },
+  {
+    "id": "ENV-V07-01",
+    "name": "Vibrant Orange Corporate Dot-Grid Studio",
+    "description": "Saturated vermilion-orange solid backdrop overlaid with a subtle, radially faded light geometric square-and-dot grid centered in the frame.",
+    "lighting": "Flat, high-energy commercial studio illumination with soft directional ambient shadows cast beneath floating 3D objects",
+    "depth_layers": [
+      "Solid orange background plane (#FC4C1C)",
+      "Subtle semi-transparent radial dot-grid texture",
+      "Centered white kinetic typography plane",
+      "Foreground floating 3D cash bundles with soft drop shadows",
+      "Top-left persistent white brand watermark"
+    ],
+    "colors_hex": [
+      "#FC4C1C",
+      "#FD4C1C",
+      "#FC572A",
+      "#FB4C1C"
+    ],
+    "source_video": "V07_brands_tailer",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel"
+  },
+  {
+    "id": "ENV-V07-02",
+    "name": "Clean Warm-White Dot-Grid Studio",
+    "description": "Bright off-white minimalist studio canvas (#FEFCFD) featuring a crisp pale-grey radial architectural dot-grid that grounds floating 3D objects and kinetic typography.",
+    "lighting": "Bright, diffuse high-key studio softbox lighting generating clean contact and directional drop shadows",
+    "depth_layers": [
+      "Off-white studio backdrop (#FEFCFD)",
+      "Subtle pale-grey radial dot-grid",
+      "Midground 3D floating objects / typography",
+      "Foreground blurred fly-past objects / glass refraction layer",
+      "Top-left persistent full-color brand watermark"
+    ],
+    "colors_hex": [
+      "#FEFCFD",
+      "#FDFCFD",
+      "#EBEDF3",
+      "#DAE1ED"
+    ],
+    "source_video": "V07_brands_tailer",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel"
+  },
+  {
+    "id": "ENV-V07-03",
+    "name": "Deep Royal-Blue Authority Dot-Grid Studio",
+    "description": "Rich institutional royal-blue backdrop (#0F4A9F) with subtle lighter-blue radial dot-grid and localized floor/contact shadowing for hero 3D metaphors.",
+    "lighting": "Controlled dramatic studio spotlighting with cool specular rim highlights on 3D target, metallic cage and cobalt brain",
+    "depth_layers": [
+      "Royal-blue background plane (#0F4A9F)",
+      "Subtle pale-blue radial dot-grid",
+      "Upper-third white kinetic typography",
+      "Lower-half 3D hero object with grounded studio shadow",
+      "Top-left persistent white brand watermark"
+    ],
+    "colors_hex": [
+      "#0F4A9F",
+      "#0B397C",
+      "#114A9E",
+      "#5B79AB"
+    ],
+    "source_video": "V07_brands_tailer",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel"
+  },
+  {
+    "id": "ENV-V07-04",
+    "name": "Cool Ice-White Social & Ads Dot-Grid Studio",
+    "description": "Ultra-clean neutral ice-white canvas (#FBFBFB) with faint architectural dot-grid designed to let vivid multicolored 3D social icons, neon ribbons, photographic cutouts and royal-blue type pop at maximum contrast.",
+    "lighting": "Crisp neutral high-key studio lighting with colorful specular bounce from neon ribbons and glossy 3D icons",
+    "depth_layers": [
+      "Ice-white background plane (#FBFBFB)",
+      "Faint radial dot-grid",
+      "Upper/center royal-blue kinetic typography",
+      "Live-action photographic cutouts + 3D icon/neon overlays",
+      "Top-left persistent full-color brand watermark"
+    ],
+    "colors_hex": [
+      "#FBFBFB",
+      "#FAFBFB",
+      "#FBFBFA",
+      "#F0F1F6"
+    ],
+    "source_video": "V07_brands_tailer",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel"
+  },
+  {
+    "id": "ENV-V07-05",
+    "name": "Pure White Conversion End-Card Canvas",
+    "description": "Grid-free absolute pure white (#FFFFFF) layout canvas framing the animated BrandsTailer master logo and three stacked high-contrast UI conversion blocks.",
+    "lighting": "Flat modern UI/UX presentation lighting with zero ambient shadow noise",
+    "depth_layers": [
+      "Pure white flat background (#FFFFFF)",
+      "Animated master wordmark, emblem and typewriter subtitle",
+      "Stacked UI blocks: royal-blue hero card, charcoal CTA pill, vibrant orange contact card",
+      "Outlined white contact pill badges with circular icons"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#01409E",
+      "#333333",
+      "#F04B23"
+    ],
+    "source_video": "V07_brands_tailer",
+    "style_archetype": "High-Pace Corporate Agency Motion Graphics / 3D Floating Objects & Kinetic Typography Reel"
+  },
+  {
+    "id": "ENV-V08-01",
+    "name": "Gradiente Orgânico Fluido Crimson & Preto",
+    "description": "Malha líquida abstrata (mesh gradient / aurora fluida) em movimento perpétuo e viscoso onde massas de vermelho carmesim vivo, escarlate brilhante e sombras negras profundas fluem organicamente em diagonais suaves.",
+    "lighting": "Iluminação interna difusa de alto contraste com pontos de brilho escarlate (#C20003) contra vazios negros absolutos (#060000), criando sensação tátil de veludo luminoso.",
+    "depth_layers": [
+      "Base escura carmesim-preto (#1D0000 / #060000)",
+      "Blobs líquidos animados em vermelho vivo (#8E0001 / #B40002 / #C20003)",
+      "Camada de conteúdo vetorial/tipográfico branco de alto contraste em primeiro plano"
+    ],
+    "colors_hex": [
+      "#630000",
+      "#720001",
+      "#8E0001",
+      "#B40002",
+      "#C20003",
+      "#3A0000",
+      "#1D0000",
+      "#060000"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-02",
+    "name": "Tela Editorial Branco Puro",
+    "description": "Fundo branco absoluto minimalista sem ruído ou textura, usado em alternância de choque com o crimson para materializar clareza, espaço em branco, síntese retórica e assinatura final.",
+    "lighting": "Brilho máximo uniforme (luminância 226–255), contraste gráfico limpo estilo estúdio suíço/editorial.",
+    "depth_layers": [
+      "Plano sólido branco puro (#FFFFFF)",
+      "Camada de tipografia editorial (grafite ou carmesim), caixas de seleção UI e cursor"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#F5EBEC",
+      "#EBEBEB"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-03",
+    "name": "Fundo Corporativo Azul-Marinho (NMC)",
+    "description": "Plano sólido institucional azul-marinho profundo dedicado exclusivamente à revelação animada do logotipo NMC.",
+    "lighting": "Flat corporativo limpo com contraste direto entre azul-marinho escuro e branco puro.",
+    "depth_layers": [
+      "Plano sólido azul-marinho (#0A2339)",
+      "Emblema floral e wordmark branco centralizados"
+    ],
+    "colors_hex": [
+      "#0A2339",
+      "#061F35",
+      "#FFFFFF"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-04",
+    "name": "Fundo Corporativo Petróleo / Teal (OTHM)",
+    "description": "Plano sólido azul-petróleo institucional dedicado ao logotipo e ao mockup web 3D da OTHM Qualifications.",
+    "lighting": "Flat editorial com profundidade gerada pela perspectiva isométrica dos cards web.",
+    "depth_layers": [
+      "Plano sólido teal (#125D69)",
+      "Logotipo branco OTHM",
+      "Camadas 3D inclinadas do website OTHM"
+    ],
+    "colors_hex": [
+      "#125D69",
+      "#125D6A",
+      "#4F838C",
+      "#FFFFFF"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-05",
+    "name": "Fundo Técnico Cinza-Gelo (AES)",
+    "description": "Plano sólido off-white acinzentado limpo de estética técnica/industrial dedicado ao logotipo 3D orbital da APEX Engineering Services.",
+    "lighting": "Iluminação clara neutra de estúdio destacando o brilho especular azul-metálico do globo 3D.",
+    "depth_layers": [
+      "Plano sólido cinza-gelo (#EDEBEC)",
+      "Globo orbital 3D metálico e wordmark AES"
+    ],
+    "colors_hex": [
+      "#EDEBEC",
+      "#407D8A",
+      "#8BB3C9"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-06",
+    "name": "Fundo Preto Absoluto (Continental)",
+    "description": "Plano sólido preto absoluto de alto luxo corporativo que destaca o emblemático logotipo dourado-âmbar da Continental.",
+    "lighting": "Escuridão total (luminância 2.9) com brilho saturado concentrado no ouro #F7A614.",
+    "depth_layers": [
+      "Plano sólido preto (#000000)",
+      "Logotipo dourado Continental com cavalo rampante"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#F7A614",
+      "#F3A314",
+      "#A46D12"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V08-07",
+    "name": "Gradiente Crimson + Pista Ondulada Branca Luminosa",
+    "description": "Evolução do gradiente orgânico crimson/preto incorporando uma faixa senoidal branca espessa e brilhante cruzando o terço inferior da tela como pista dinâmica para a esfera de KPIs.",
+    "lighting": "Contraste luminoso intenso entre a fita branca com outer glow suave e o fundo carmesim/preto fluido.",
+    "depth_layers": [
+      "Gradiente orgânico crimson/preto animado",
+      "Faixa senoidal branca com brilho difuso externo",
+      "Esfera branca rolante com ícones crimson + tipografia de métricas"
+    ],
+    "colors_hex": [
+      "#7C0002",
+      "#570000",
+      "#B90003",
+      "#FFFFFF",
+      "#FDFBFC"
+    ],
+    "source_video": "V08_cynosure_designs",
+    "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)"
+  },
+  {
+    "id": "ENV-V09-01",
+    "name": "Canvas Escuro Financeiro com Dólares Avermelhados e Arcos",
+    "description": "Fundo preto carvão texturizado emoldurado nos cantos opostos por notas de US$1 tingidas em vermelho-vinho escuro e atravessado por dois grandes arcos curvos brancos/cinza finos.",
+    "lighting": "Escura dramática com brilho pontual nos elementos vermelhos e tipografia branca",
+    "depth_layers": [
+      "Fundo preto carvão #121212",
+      "Notas de dólar avermelhadas nos cantos",
+      "Arcos elípticos finos em movimento",
+      "Objeto/Card central + tipografia cinética"
+    ],
+    "colors_hex": [
+      "#121212",
+      "#111111",
+      "#2C1214",
+      "#E40202",
+      "#FFFFFF"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-02",
+    "name": "Estúdio Escuro Botânico com Folhas Vinho e Réguas Técnicas",
+    "description": "Fundo preto carvão emoldurado por folhas tropicais/monstera vermelho-vinho escuro nos cantos superior direito e inferior esquerdo, acompanhado de réguas graduadas verticais nas bordas laterais.",
+    "lighting": "Low-key editorial com halo suave atrás das palavras-chave brancas",
+    "depth_layers": [
+      "Fundo #111111",
+      "Folhas tropicais vinho nos cantos",
+      "Réguas graduadas laterais",
+      "Leque de 3 anúncios Instagram + mockup central",
+      "Tipografia cinética com glow"
+    ],
+    "colors_hex": [
+      "#111111",
+      "#250607",
+      "#1F0607",
+      "#E40202",
+      "#EADECB"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-03",
+    "name": "Estúdio Off-White Claro com Sombra de Palmeira e Onda Curva",
+    "description": "Parede branca/cinza-gelo luminosa com projeção suave de sombra diagonal de folhas de palmeira e uma faixa ondulada curva cinza-preta atravessando atrás do mockup.",
+    "lighting": "Luz natural difusa de estúdio claro com sombra projetada realista sob o celular",
+    "depth_layers": [
+      "Fundo off-white #EDEDED",
+      "Sombra orgânica de palmeira",
+      "Onda curva horizontal degradê",
+      "Mockup iPhone 3D",
+      "Tipografia editorial multi-peso"
+    ],
+    "colors_hex": [
+      "#EDEDED",
+      "#ECECEC",
+      "#E4E4E5",
+      "#111111",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-04",
+    "name": "Canvas Preto Polaroid com Micro-Grid e Anel Orbital",
+    "description": "Fundo preto carvão com grade quadrada quase invisível no centro e um grande círculo linear branco fino desenhado ao redor da foto Polaroid.",
+    "lighting": "Escura limpa com feixe de luz diagonal (light sweep) varrendo a foto",
+    "depth_layers": [
+      "Fundo #111111",
+      "Micro-grid central",
+      "Anel circular branco",
+      "Polaroid inclinada",
+      "Tipografia cinética sobreposta"
+    ],
+    "colors_hex": [
+      "#111111",
+      "#131212",
+      "#FFFFFF",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-05",
+    "name": "Vazio Preto Profundo de Foco no Anúncio",
+    "description": "Fundo preto quase puro sem elementos periféricos para concentrar 100% do foco ocular no anúncio patrocinado dentro do iPhone e no clique da mão.",
+    "lighting": "Contraste direto emitido pela tela do smartphone",
+    "depth_layers": [
+      "Fundo #0A0A0A",
+      "iPhone dark mode 3D",
+      "Cursor de mão clicando",
+      "Tipografia fina superior"
+    ],
+    "colors_hex": [
+      "#0A0A0A",
+      "#0B0B0B",
+      "#0D0D0D",
+      "#FFFFFF",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-06",
+    "name": "Estúdio Escuro com Folhas de Bordo (Maple Leaves) Vermelhas",
+    "description": "Fundo preto carvão emoldurado por folhas de bordo (maple leaves) vermelho-carmim brilhantes posicionadas nos cantos superior direito e inferior esquerdo.",
+    "lighting": "Low-key com destaque luminoso nas folhas vermelhas e halo de foco no grid do perfil",
+    "depth_layers": [
+      "Fundo #111111",
+      "Folhas de bordo vermelhas nos cantos",
+      "Mockup iPhone central",
+      "Setas pontilhadas curvas brancas",
+      "Tipografia cinética"
+    ],
+    "colors_hex": [
+      "#111111",
+      "#121212",
+      "#9A0B0D",
+      "#45090A",
+      "#FFFFFF",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-07",
+    "name": "Galeria Editorial Clara com Grid e Galhos de Cerejeira (Sakura)",
+    "description": "Fundo cinza-branco luminoso com malha quadriculada central limpa e galhos floridos rosados/vermelhos brotando nos cantos superior direito e inferior esquerdo.",
+    "lighting": "Difusa de galeria de arte contemporânea realçando o vermelho neon da estátua",
+    "depth_layers": [
+      "Fundo #EEEEEE",
+      "Grid quadriculado central",
+      "Galhos floridos nos cantos",
+      "Ghost text 4s",
+      "Moldura barroca P&B",
+      "Estátua 3D vermelha de Davi"
+    ],
+    "colors_hex": [
+      "#EEEEEE",
+      "#EDEDED",
+      "#B85253",
+      "#FF2A2A",
+      "#111111"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-08",
+    "name": "Vórtice Escuro de Notas de Dólar em Motion Blur",
+    "description": "Fundo preto carvão atravessado em múltiplas profundidades por cédulas de dólar reais com forte desfoque de movimento diagonal.",
+    "lighting": "Dramática de alto contraste com neon glow vermelho na palavra 'gone'",
+    "depth_layers": [
+      "Fundo #121212",
+      "Notas de dólar desfocadas ao fundo",
+      "Card Instagram + recorte vermelho com carteira vazia",
+      "Notas desfocadas em primeiro plano",
+      "Tipografia superior"
+    ],
+    "colors_hex": [
+      "#121212",
+      "#111111",
+      "#920A0C",
+      "#E40202",
+      "#FFFFFF"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-09",
+    "name": "Estúdio Escultural de Seda Off-White Drapeada",
+    "description": "Fundo texturizado de tecido/seda claro com dobras diagonais suaves criando atmosfera luxuosa e minimalista para a estátua branca e a lente fosca.",
+    "lighting": "Luz lateral suave modelando as dobras do tecido e a escultura de gesso",
+    "depth_layers": [
+      "Tecido seda drapeado #EDEDED/#D6D6D6",
+      "Escultura 3D branca do empresário",
+      "Disco de vidro fosco (frosted blur)",
+      "Estatística vermelha 8\\10 + textos"
+    ],
+    "colors_hex": [
+      "#EDEDED",
+      "#D6D6D6",
+      "#DEDEDE",
+      "#E40202",
+      "#111111"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-10",
+    "name": "Estúdio Branco Puro com Dial Técnico e Dólares Vermelhos",
+    "description": "Fundo branco puro com mostrador circular graduado em cinza muito claro girando ao centro e notas de dólar tingidas de vermelho vivo nos cantos opostos.",
+    "lighting": "High-key limpa e gráfica com contraste total do vermelho monocromático",
+    "depth_layers": [
+      "Fundo #FFFFFF",
+      "Dial graduado cinza claro",
+      "Notas vermelhas nos cantos",
+      "Colagem papel rasgado vermelha",
+      "Tipografia cinética"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#E5E5E5",
+      "#D44445",
+      "#7F0F10",
+      "#111111"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-11",
+    "name": "Palco Preto Minimalista de Interrupção ('Wrong.')",
+    "description": "Fundo preto sólido quase totalmente vazio para gerar choque visual imediato após o branco puro e concentrar o impacto no emoji e na palavra 'WRONG'.",
+    "lighting": "Spot suave emitido pelo halo amarelo do emoji e glow vermelho da palavra",
+    "depth_layers": [
+      "Fundo #131313",
+      "Emoji 3D amarelo com halo",
+      "Tipografia WRONG + rabisco circular branco"
+    ],
+    "colors_hex": [
+      "#131313",
+      "#F5C542",
+      "#E40202",
+      "#FFFFFF"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-12",
+    "name": "Dark Tech Grid de Performance (Atenção & Venda)",
+    "description": "Fundo preto carvão com malha quadriculada escura discreta e linha curva branca traseira, usado para explicar a divisão entre anúncio (atenção) e perfil (venda).",
+    "lighting": "Escura limpa com brilho vermelho suave sob os cards e selo estrela",
+    "depth_layers": [
+      "Fundo #131313",
+      "Grid técnico escuro",
+      "Linha curva branca",
+      "Anúncio em vídeo / Mockup perfil",
+      "Cards de ícones / Caixa 'the sale.'"
+    ],
+    "colors_hex": [
+      "#131313",
+      "#242020",
+      "#FFFFFF",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-13",
+    "name": "Estúdio Bege Quente com Luz Solar de Janela (Gobo)",
+    "description": "Fundo off-white quente/bege atravessado por faixas diagonais de luz solar suave e sombra de veneziana/janela emoldurando o wireframe interativo de anúncio.",
+    "lighting": "Luz natural quente diagonal (window gobo) de alta sofisticação editorial",
+    "depth_layers": [
+      "Fundo #EBE6E6",
+      "Raios de luz/sombra de janela",
+      "Wireframe UI cinza #D8D8D8",
+      "Cursor de mão branco",
+      "Tipografia preto/vermelho"
+    ],
+    "colors_hex": [
+      "#EBE6E6",
+      "#F0EBEA",
+      "#D8D8D8",
+      "#E40202",
+      "#111111"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-14",
+    "name": "Câmara de Transição Íris Preta com Blur ('We fix 5 THINGS')",
+    "description": "Ambiente transitório onde o wireframe anterior desfoca pesadamente enquanto uma vinheta elíptica preta fecha progressivamente até o blackout total #000000.",
+    "lighting": "Vinheta radial fechando do centro para escuridão absoluta",
+    "depth_layers": [
+      "Wireframe desfocado",
+      "Vinheta elíptica preta crescente",
+      "Tipografia sobreposta We fix / 5 / THINGS"
+    ],
+    "colors_hex": [
+      "#000000",
+      "#101010",
+      "#E40202",
+      "#FFFFFF"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-15",
+    "name": "Sistema Modular Escuro Numerado (#1 e #2)",
+    "description": "Template proprietário escuro com grid técnico fino, curva S branca fluida no terço superior e arcos sutis, projetado para destacar o perfil real da Social Heaven.",
+    "lighting": "Foco dirigido pela tela clara do iPhone e blur seletivo nas zonas secundárias",
+    "depth_layers": [
+      "Fundo #111111",
+      "Grid fino + curva S branca",
+      "Numerais prateados #1/#2",
+      "iPhone @Socialheaven",
+      "Caixa tracejada / seta pontilhada vermelha"
+    ],
+    "colors_hex": [
+      "#111111",
+      "#101010",
+      "#C7C6C4",
+      "#FFFFFF",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-16",
+    "name": "Carbon Dot-Matrix Escuro (#3 e #4)",
+    "description": "Fundo preto texturizado com micro-padrão pontilhado diagonal (estilo fibra de carbono) e linhas de guia ultrafinas para o fluxograma de 9 posts e a estátua 3D com CTAs.",
+    "lighting": "Escura limpa valorizando o contraste da grade 3x3 e o vermelho luminoso da estátua de Davi",
+    "depth_layers": [
+      "Fundo texturizado #1E1E1E/#0D0D0D",
+      "Curva S branca inicial",
+      "Numerais #3/#4",
+      "Grid 3x3 / Estátua 3D vermelha + 3 botões CTA",
+      "Fluxograma e textos"
+    ],
+    "colors_hex": [
+      "#0D0D0D",
+      "#1E1E1E",
+      "#101010",
+      "#FFFFFF",
+      "#E40202",
+      "#25D366"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-17",
+    "name": "Estúdio Escuro Folhagem Sutil (#5 Consistent Branding)",
+    "description": "Fundo preto carvão com silhuetas de folhas tropicais quase subliminares em preto-sobre-preto, servindo de palco para o diagrama radial de branding consistente.",
+    "lighting": "Low-key uniforme com alto contraste das linhas pontilhadas vermelhas e mockup claro",
+    "depth_layers": [
+      "Fundo #121212",
+      "Silhuetas de folhas preto-sobre-preto",
+      "Numeral #5 + curva S branca",
+      "Mockup @Socialheaven na base",
+      "Diagrama radial de 3 setas vermelhas"
+    ],
+    "colors_hex": [
+      "#121212",
+      "#0E0F0F",
+      "#FFFFFF",
+      "#E40202",
+      "#C7C6C4"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-18",
+    "name": "Estúdio Branco Radial com Bokeh de Smartphones e Mira Vermelha",
+    "description": "Fundo branco-gelo com vinheta acinzentada radial, dois iPhones desfocados nos cantos opostos e grade de mira geométrica vermelha fina centralizando a vitrine 3D.",
+    "lighting": "Luminosa limpa com profundidade de campo fotográfica nos cantos",
+    "depth_layers": [
+      "Fundo branco radial #FDFDFD/#B3B1B1",
+      "Arco cinza + 2 iPhones bokeh nos cantos",
+      "Mira geométrica vermelha 2x2",
+      "Modelo 3D de vitrine de loja",
+      "Tipografia vermelha"
+    ],
+    "colors_hex": [
+      "#FDFDFD",
+      "#D9D9D9",
+      "#B3B1B1",
+      "#E40202"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-19",
+    "name": "Canvas Arquitetônico Branco Quadriculado (Ato Final)",
+    "description": "Fundo branco puro sobre malha quadriculada grande em cinza-claro, unificando visualmente as cenas finais da loja bagunçada, bloco vermelho da escultura e onda rosa do CTA.",
+    "lighting": "High-key editorial impecável com sombras projetadas suaves",
+    "depth_layers": [
+      "Fundo #FFFFFF",
+      "Grid arquitetônico cinza #E0E0E0",
+      "Folha de bordo / Onda orgânica rosa #F8D4D4",
+      "Card perfil / Bloco vermelho #DF0202 / iPhone inclinado",
+      "Tipografia preto/vermelho"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#F5F5F5",
+      "#DF0202",
+      "#E30101",
+      "#F8D4D4",
+      "#111111"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  },
+  {
+    "id": "ENV-V09-20",
+    "name": "Palco Branco de Encerramento com Micro-Grid e Espirais Pretas",
+    "description": "Fundo branco puro com grade milimetrada delicada no centro e ornamentos tribais/espirais pretos girando nos cantos superior direito e inferior esquerdo antes da íris preta final.",
+    "lighting": "Branco luminoso puro fechando em vinheta elíptica preta até #000000",
+    "depth_layers": [
+      "Fundo #FFFFFF",
+      "Micro-grid central",
+      "Ornamentos espirais pretos nos cantos",
+      "Pulso circular rosa",
+      "Botão FOLLOW + Logo Social Heaven",
+      "Vinheta íris preta final"
+    ],
+    "colors_hex": [
+      "#FFFFFF",
+      "#000000",
+      "#E40202",
+      "#F9E5E5",
+      "#222222"
+    ],
+    "source_video": "V09_social_heaven",
+    "style_archetype": "Dark-Red Editorial Motion Graphics & Kinetic Typography VSL (High-Contrast Black/White/Red Polarity Flips + Syllable-Sync Kinetic Type + Curved Dashed Callouts + 3D Monochrome Statues + Modular Numbered Framework)"
+  }
+]

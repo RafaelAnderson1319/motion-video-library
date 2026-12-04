@@ -1,0 +1,1183 @@
+{
+  "video_id": "V08_cynosure_designs",
+  "title": "Cynosure Designs — Every Brand Starts as a Blank Space (Fluid Crimson & Editorial White Brand Motion Reel)",
+  "specs": {
+    "width": 720,
+    "height": 1280,
+    "fps": 29.97,
+    "duration_sec": 50.02
+  },
+  "style_archetype": "Modern Agency Motion Brand Film (Fluid Crimson/Black Mesh Gradient + Pure White Editorial Contrast + Tactile UI Cursor Interaction + Kinetic Typography + Upbeat Funk-Pop Portfolio Showcase)",
+  "color_palette": {
+    "backgrounds": [
+      "#FFFFFF",
+      "#630000",
+      "#720001",
+      "#570001",
+      "#3A0000",
+      "#1D0000",
+      "#060000",
+      "#0A2339",
+      "#125D69",
+      "#EDEBEC",
+      "#000000"
+    ],
+    "primary": [
+      "#FFFFFF",
+      "#8E0001",
+      "#B40002",
+      "#C20003",
+      "#630000"
+    ],
+    "accents": [
+      "#F7A614",
+      "#F3A314",
+      "#407D8A",
+      "#8BB3C9",
+      "#E53935",
+      "#B63846",
+      "#C69899",
+      "#125D6A"
+    ],
+    "text": [
+      "#FFFFFF",
+      "#910000",
+      "#940E10",
+      "#9C2226",
+      "#1A1A1A",
+      "#484848",
+      "#9F9FA0",
+      "#454546",
+      "#000000"
+    ],
+    "effects": [
+      "#B63846",
+      "#904049",
+      "#C2A2A5",
+      "#CEA2A3",
+      "#E53935",
+      "#D4C0C2"
+    ]
+  },
+  "audio_profile": {
+    "narration_style": "Voz masculina britânica/neutra limpa, confiante e articulada (estilo locução comercial moderna de agência criativa). Cadência assertiva e bem ritmada nos atos 1, 4 e 5, com silêncio estratégico de 13.3s no bloco central de portfólio e métricas para valorizar o groove musical.",
+    "music_genre": "Upbeat Funk-Pop / Modern Creative Nu-Disco (baixo elétrico slap sincopado, guitarra funk abafada, bateria pop vibrante com hi-hats estalados e stabs de synth/metais, encerrando com impacto grave cinematográfico no logo)",
+    "bpm_estimate": 116,
+    "full_transcript": [
+      {
+        "t_start": 0.0,
+        "t_end": 1.45,
+        "text": "Every brand starts",
+        "delivery": "Direta e envolvente, pontuando o clique da caixa 'Starts'"
+      },
+      {
+        "t_start": 1.45,
+        "t_end": 2.75,
+        "text": "as a blank space.",
+        "delivery": "Pausa breve e contraste tonal limpo acompanhando a entrada do branco"
+      },
+      {
+        "t_start": 3.5,
+        "t_end": 4.55,
+        "text": "Unclear message,",
+        "delivery": "Diagnóstico objetivo abrindo a lista de problemas"
+      },
+      {
+        "t_start": 4.65,
+        "t_end": 5.75,
+        "text": "inconsistent visuals,",
+        "delivery": "Cadência crescente acumulando tensão na segunda pílula"
+      },
+      {
+        "t_start": 5.85,
+        "t_end": 7.15,
+        "text": "low engagement.",
+        "delivery": "Queda vocal conclusiva selando o acúmulo de dores"
+      },
+      {
+        "t_start": 7.95,
+        "t_end": 9.35,
+        "text": "Then clarity enters.",
+        "delivery": "Virada luminosa e incisiva sincronizada à caixa de seleção vermelha"
+      },
+      {
+        "t_start": 10.2,
+        "t_end": 11.15,
+        "text": "Identity,",
+        "delivery": "Nítida e pontuada, acompanhando o primeiro desvio do olhar"
+      },
+      {
+        "t_start": 11.65,
+        "t_end": 12.45,
+        "text": "movement,",
+        "delivery": "Dinâmica, acompanhando o olhar para o quadrante superior esquerdo"
+      },
+      {
+        "t_start": 12.75,
+        "t_end": 13.55,
+        "text": "story,",
+        "delivery": "Mais calorosa, acompanhando o ícone do livro aberto"
+      },
+      {
+        "t_start": 13.8,
+        "t_end": 14.95,
+        "text": "recognition.",
+        "delivery": "Firme e conclusiva fechando os quatro pilares"
+      },
+      {
+        "t_start": 15.65,
+        "t_end": 18.45,
+        "text": "This is where brands come alive.",
+        "delivery": "Crescendo inspirador que lança a entrada da trilha funk-pop plena"
+      },
+      {
+        "t_start": 32.25,
+        "t_end": 33.1,
+        "text": "More reach,",
+        "delivery": "Retorno vocal assertivo no tempo forte após o bloco instrumental"
+      },
+      {
+        "t_start": 33.2,
+        "t_end": 34.15,
+        "text": "more retention,",
+        "delivery": "Ênfase ampliada acompanhando o texto em escala gigante"
+      },
+      {
+        "t_start": 34.25,
+        "t_end": 35.15,
+        "text": "more trust.",
+        "delivery": "Segura e confiável fechando a tríade de benefícios"
+      },
+      {
+        "t_start": 35.35,
+        "t_end": 36.85,
+        "text": "Trusted by brands",
+        "delivery": "Autoritária sobre a rotação do anel de 8 logos"
+      },
+      {
+        "t_start": 37.25,
+        "t_end": 38.6,
+        "text": "worldwide.",
+        "delivery": "Expansiva e grandiosa acompanhando o globo terrestre no 'O'"
+      },
+      {
+        "t_start": 39.35,
+        "t_end": 41.25,
+        "text": "If you want to grow in 2026,",
+        "delivery": "Chamada direta ao espectador com senso de oportunidade"
+      },
+      {
+        "t_start": 41.55,
+        "t_end": 43.65,
+        "text": "make your brand move.",
+        "delivery": "Imperativa com punch vocal em 'move' sincronizado à extrusão cinética"
+      }
+    ],
+    "sfx_list": [
+      {
+        "time_sec": 0.98,
+        "type": "ui_mouse_click_ripple",
+        "trigger": "Cursor clica na palavra 'Starts', ativando a pílula branca e a onda de choque luminosa"
+      },
+      {
+        "time_sec": 2.0,
+        "type": "whoosh_impact_pop",
+        "trigger": "Corte para fundo branco puro com zoom-out elástico de 'Blank Space'"
+      },
+      {
+        "time_sec": 3.0,
+        "type": "card_drop_swish",
+        "trigger": "Fundo branco vira cartão arredondado e despenca para a cena da lixeira"
+      },
+      {
+        "time_sec": 3.65,
+        "type": "ui_pill_pop",
+        "trigger": "Abertura da tampa da lixeira e entrada da pílula 'Unclear Message'"
+      },
+      {
+        "time_sec": 4.95,
+        "type": "ui_pill_stack_pop",
+        "trigger": "Entrada e empilhamento da pílula 'Inconsistent visuals'"
+      },
+      {
+        "time_sec": 6.25,
+        "type": "ui_pill_stack_pop",
+        "trigger": "Entrada e empilhamento da pílula 'Low engagement'"
+      },
+      {
+        "time_sec": 7.65,
+        "type": "curtain_pull_swish",
+        "trigger": "Cursor puxa a cortina branca ondulada do topo varrendo a lixeira"
+      },
+      {
+        "time_sec": 8.3,
+        "type": "ui_marquee_drag_click",
+        "trigger": "Cursor arrasta a caixa de seleção vermelha tracejada 'Clarity'"
+      },
+      {
+        "time_sec": 10.35,
+        "type": "soft_badge_pop",
+        "trigger": "Aparição do badge 'Identity' no quadrante superior direito"
+      },
+      {
+        "time_sec": 11.95,
+        "type": "soft_badge_pop",
+        "trigger": "Aparição do badge 'Movement' no quadrante superior esquerdo"
+      },
+      {
+        "time_sec": 13.0,
+        "type": "soft_badge_pop",
+        "trigger": "Aparição do badge 'Story' no quadrante inferior esquerdo"
+      },
+      {
+        "time_sec": 14.1,
+        "type": "soft_badge_pop",
+        "trigger": "Aparição do badge 'Recognition' no quadrante inferior direito"
+      },
+      {
+        "time_sec": 18.85,
+        "type": "music_drop_funk_groove",
+        "trigger": "Abertura plena do groove funk-pop iniciando o portfólio com o logo NMC"
+      },
+      {
+        "time_sec": 22.25,
+        "type": "slide_wipe_whoosh",
+        "trigger": "Slide-up wipe da OTHM para a AES"
+      },
+      {
+        "time_sec": 23.3,
+        "type": "slide_wipe_whoosh",
+        "trigger": "Slide-up wipe da AES para a Continental"
+      },
+      {
+        "time_sec": 25.3,
+        "type": "wave_enter_whoosh",
+        "trigger": "Entrada da faixa ondulada branca e esfera rolante de métricas"
+      },
+      {
+        "time_sec": 28.33,
+        "type": "camera_zoom_swoosh",
+        "trigger": "Zoom-in lateral sobre 'CTR upto 3.3x' e a faixa de métricas"
+      },
+      {
+        "time_sec": 32.0,
+        "type": "liquid_wipe_swish",
+        "trigger": "Wipe orgânico branco varrendo a cena de métricas da direita para esquerda"
+      },
+      {
+        "time_sec": 37.3,
+        "type": "whip_pan_whoosh",
+        "trigger": "Passagem rápida em close de 'WORLD WIDE' com globo giratório"
+      },
+      {
+        "time_sec": 41.33,
+        "type": "horizontal_whip_blur_whoosh",
+        "trigger": "Whip-slide com motion blur trocando 'Grow in 2026' por 'Make Your Brand'"
+      },
+      {
+        "time_sec": 42.95,
+        "type": "kinetic_punch_impact",
+        "trigger": "Explosão elástica das letras 'MO / VE' com extrusão coral"
+      },
+      {
+        "time_sec": 45.2,
+        "type": "ui_drag_drop_click",
+        "trigger": "Cursor arrasta e solta o logotipo 'CYNO SURE Designs' no centro"
+      },
+      {
+        "time_sec": 45.65,
+        "type": "cinematic_sub_bass_boom",
+        "trigger": "Impacto grave cinematográfico com cauda reverberante selando o logotipo final"
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "ENV-V08-01",
+      "name": "Gradiente Orgânico Fluido Crimson & Preto",
+      "description": "Malha líquida abstrata (mesh gradient / aurora fluida) em movimento perpétuo e viscoso onde massas de vermelho carmesim vivo, escarlate brilhante e sombras negras profundas fluem organicamente em diagonais suaves.",
+      "lighting": "Iluminação interna difusa de alto contraste com pontos de brilho escarlate (#C20003) contra vazios negros absolutos (#060000), criando sensação tátil de veludo luminoso.",
+      "depth_layers": [
+        "Base escura carmesim-preto (#1D0000 / #060000)",
+        "Blobs líquidos animados em vermelho vivo (#8E0001 / #B40002 / #C20003)",
+        "Camada de conteúdo vetorial/tipográfico branco de alto contraste em primeiro plano"
+      ],
+      "colors_hex": [
+        "#630000",
+        "#720001",
+        "#8E0001",
+        "#B40002",
+        "#C20003",
+        "#3A0000",
+        "#1D0000",
+        "#060000"
+      ]
+    },
+    {
+      "id": "ENV-V08-02",
+      "name": "Tela Editorial Branco Puro",
+      "description": "Fundo branco absoluto minimalista sem ruído ou textura, usado em alternância de choque com o crimson para materializar clareza, espaço em branco, síntese retórica e assinatura final.",
+      "lighting": "Brilho máximo uniforme (luminância 226–255), contraste gráfico limpo estilo estúdio suíço/editorial.",
+      "depth_layers": [
+        "Plano sólido branco puro (#FFFFFF)",
+        "Camada de tipografia editorial (grafite ou carmesim), caixas de seleção UI e cursor"
+      ],
+      "colors_hex": [
+        "#FFFFFF",
+        "#F5EBEC",
+        "#EBEBEB"
+      ]
+    },
+    {
+      "id": "ENV-V08-03",
+      "name": "Fundo Corporativo Azul-Marinho (NMC)",
+      "description": "Plano sólido institucional azul-marinho profundo dedicado exclusivamente à revelação animada do logotipo NMC.",
+      "lighting": "Flat corporativo limpo com contraste direto entre azul-marinho escuro e branco puro.",
+      "depth_layers": [
+        "Plano sólido azul-marinho (#0A2339)",
+        "Emblema floral e wordmark branco centralizados"
+      ],
+      "colors_hex": [
+        "#0A2339",
+        "#061F35",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "ENV-V08-04",
+      "name": "Fundo Corporativo Petróleo / Teal (OTHM)",
+      "description": "Plano sólido azul-petróleo institucional dedicado ao logotipo e ao mockup web 3D da OTHM Qualifications.",
+      "lighting": "Flat editorial com profundidade gerada pela perspectiva isométrica dos cards web.",
+      "depth_layers": [
+        "Plano sólido teal (#125D69)",
+        "Logotipo branco OTHM",
+        "Camadas 3D inclinadas do website OTHM"
+      ],
+      "colors_hex": [
+        "#125D69",
+        "#125D6A",
+        "#4F838C",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "ENV-V08-05",
+      "name": "Fundo Técnico Cinza-Gelo (AES)",
+      "description": "Plano sólido off-white acinzentado limpo de estética técnica/industrial dedicado ao logotipo 3D orbital da APEX Engineering Services.",
+      "lighting": "Iluminação clara neutra de estúdio destacando o brilho especular azul-metálico do globo 3D.",
+      "depth_layers": [
+        "Plano sólido cinza-gelo (#EDEBEC)",
+        "Globo orbital 3D metálico e wordmark AES"
+      ],
+      "colors_hex": [
+        "#EDEBEC",
+        "#407D8A",
+        "#8BB3C9"
+      ]
+    },
+    {
+      "id": "ENV-V08-06",
+      "name": "Fundo Preto Absoluto (Continental)",
+      "description": "Plano sólido preto absoluto de alto luxo corporativo que destaca o emblemático logotipo dourado-âmbar da Continental.",
+      "lighting": "Escuridão total (luminância 2.9) com brilho saturado concentrado no ouro #F7A614.",
+      "depth_layers": [
+        "Plano sólido preto (#000000)",
+        "Logotipo dourado Continental com cavalo rampante"
+      ],
+      "colors_hex": [
+        "#000000",
+        "#F7A614",
+        "#F3A314",
+        "#A46D12"
+      ]
+    },
+    {
+      "id": "ENV-V08-07",
+      "name": "Gradiente Crimson + Pista Ondulada Branca Luminosa",
+      "description": "Evolução do gradiente orgânico crimson/preto incorporando uma faixa senoidal branca espessa e brilhante cruzando o terço inferior da tela como pista dinâmica para a esfera de KPIs.",
+      "lighting": "Contraste luminoso intenso entre a fita branca com outer glow suave e o fundo carmesim/preto fluido.",
+      "depth_layers": [
+        "Gradiente orgânico crimson/preto animado",
+        "Faixa senoidal branca com brilho difuso externo",
+        "Esfera branca rolante com ícones crimson + tipografia de métricas"
+      ],
+      "colors_hex": [
+        "#7C0002",
+        "#570000",
+        "#B90003",
+        "#FFFFFF",
+        "#FDFBFC"
+      ]
+    }
+  ],
+  "elements_objects": [
+    {
+      "id": "OBJ-V08-01",
+      "name": "Cursor de Mouse Interativo (Ponteiro Branco com Contorno Preto)",
+      "category": "icon",
+      "appearance": "Seta vetorial clássica de ponteiro de sistema operacional em branco sólido (#FFFFFF) com contorno preto fino e nítido (#000000).",
+      "motion": "Atua como agente criativo recorrente: arrasta e clica 'Starts' saindo pelo canto superior esquerdo (Cena 1), puxa a cortina branca ondulada do topo (Cena 3), desenha a caixa marquee 'Clarity' (Cena 4) e retorna para arrastar/soltar o logo CYNO SURE Designs no centro saindo pelo mesmo canto superior esquerdo (Cena 17).",
+      "scenes": [
+        1,
+        3,
+        4,
+        17
+      ]
+    },
+    {
+      "id": "OBJ-V08-02",
+      "name": "Caixa Pílula 'Starts' + Onda de Choque de Clique",
+      "category": "graphic_shape",
+      "appearance": "Retângulo horizontal branco sólido (#FFFFFF) de cantos arredondados que surge atrás da palavra 'Starts' (invertendo o texto para carmesim #790001), acompanhado de um flash radial translúcido branco-rosado (#B63846) no momento do clique.",
+      "motion": "Ativação instantânea no clique do cursor (t=1.00s) com expansão rápida da onda circular luminosa pela tela inteira em ~6 frames.",
+      "scenes": [
+        1
+      ]
+    },
+    {
+      "id": "OBJ-V08-03",
+      "name": "Cartão Branco Arredondado 'Blank Space' em Queda",
+      "category": "graphic_shape",
+      "appearance": "A própria tela branca inteira da Cena 2 convertida em um cartão quadrado branco de cantos fortemente arredondados contendo 'Blank Space' em cinza grafite (#484848).",
+      "motion": "Encolhe das bordas do quadro, inclina ~-5° no sentido anti-horário e cai/encolhe em direção à cena da lixeira (t=2.90s–3.15s).",
+      "scenes": [
+        2
+      ]
+    },
+    {
+      "id": "OBJ-V08-04",
+      "name": "Lixeira Vetorial Preta com Tampa e Fendas Vazadas",
+      "category": "icon",
+      "appearance": "Silhueta vetorial preta plana (#050000) de uma lixeira clássica na base central da tela, inicialmente com tampa arredondada e corpo canelado com 3 fendas verticais vazadas que revelam o gradiente vermelho atrás.",
+      "motion": "Sobe pela borda inferior em t=3.33s fechada; a tampa salta/abre para cima em t=3.60s deixando o cesto aberto para receber as pílulas de problemas.",
+      "scenes": [
+        3
+      ]
+    },
+    {
+      "id": "OBJ-V08-05",
+      "name": "Pílula Glassmórfica 1 — 'Unclear Message'",
+      "category": "ui_mockup",
+      "appearance": "Cápsula horizontal de cantos arredondados com gradiente metálico/vidro branco-prata (#FFFFFF para #C2A2A5), borda luminosa fina e texto preto bold 'Unclear Message'.",
+      "motion": "Entra em pop/drop sobre a boca da lixeira (t=3.67s); depois inclina (~+8° a +10°) e recua atrás das pílulas seguintes formando uma pilha desordenada.",
+      "scenes": [
+        3
+      ]
+    },
+    {
+      "id": "OBJ-V08-06",
+      "name": "Pílula Glassmórfica 2 — 'Inconsistent visuals'",
+      "category": "ui_mockup",
+      "appearance": "Cápsula idêntica em estética branco-prata brilhante contendo o texto preto bold 'Inconsistent visuals'.",
+      "motion": "Surge à frente da Pílula 1 em t=5.00s; em t=6.67s inclina (~-6°) e cede o primeiro plano para a Pílula 3.",
+      "scenes": [
+        3
+      ]
+    },
+    {
+      "id": "OBJ-V08-07",
+      "name": "Pílula Glassmórfica 3 — 'Low engagement'",
+      "category": "ui_mockup",
+      "appearance": "Cápsula idêntica em estética branco-prata brilhante contendo o texto preto bold 'Low engagement'.",
+      "motion": "Nasce logo abaixo em t=6.33s e salta para o plano frontal em t=6.67s coroando a pilha caótica de 3 problemas sobre a lixeira.",
+      "scenes": [
+        3
+      ]
+    },
+    {
+      "id": "OBJ-V08-08",
+      "name": "Cortina Branca Ondulada + Caixa de Seleção Marquee 'Clarity'",
+      "category": "ui_mockup",
+      "appearance": "Duas peças UI integradas: (1) folha branca (#FFFFFF) de borda inferior ondulada puxada pelo topo em t=7.67s; (2) retângulo sólido carmesim (#910000) com borda preta tracejada (estilo Photoshop/Figma marquee) envolvendo 'Clarity' em branco bold.",
+      "motion": "A cortina desce varrendo a Cena 3; na Cena 4, o cursor arrasta a caixa marquee diagonalmente da esquerda para a direita enquanto a câmera faz zoom-in agressivo sobre 'Clarity'.",
+      "scenes": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "OBJ-V08-09",
+      "name": "Olho Vetorial Animado Central",
+      "category": "graphic_shape",
+      "appearance": "Olho estilizado minimalista centralizado: esclera branca amendoada (#FFFFFF), íris circular carmesim (#8C0001), pupila vinho escuro (#540000) e ponto especular circular branco no quadrante superior esquerdo.",
+      "motion": "A íris desloca-se fluidamente dentro da esclera acompanhando cada um dos 4 badges em sequência anti-horária (cima-direita → cima-esquerda → baixo-esquerda → baixo-direita), intercalada por 2 piscadas orgânicas completas das pálpebras (t=11.00s–11.67s e t=15.00s–15.33s).",
+      "scenes": [
+        5
+      ]
+    },
+    {
+      "id": "OBJ-V08-10",
+      "name": "4 Badges Circulares dos Pilares (Identity, Movement, Story, Recognition)",
+      "category": "icon",
+      "appearance": "Quatro medalhões circulares translúcidos/metálicos em gradiente branco-rosado (#FFFFFF para #C69899) com borda fina brilhante e ícones vetoriais brancos: impressão digital ('Identity'), 4 setas cardeais ('Movement'), livro aberto com pena/estrelas ('Story') e medalha com estrela ('Recognition').",
+      "motion": "Surgem sequencialmente em fade-in + elastic scale-in nos 4 cantos ao redor do olho, sincronizados à locução e ao rastreamento ocular.",
+      "scenes": [
+        5
+      ]
+    },
+    {
+      "id": "OBJ-V08-11",
+      "name": "Ponto Luminoso Cinético do 'i' em 'Come alive'",
+      "category": "particle",
+      "appearance": "Pequeno ponto circular branco puro (#FFFFFF) atuando como pingo animado da letra 'i'.",
+      "motion": "Salta alto acima da palavra 'alive' em t=18.00s e desce sobre o 'i' enquanto a palavra se ilumina de vinho fosco (#8E3B45) para branco sólido (#FFFFFF).",
+      "scenes": [
+        6
+      ]
+    },
+    {
+      "id": "OBJ-V08-12",
+      "name": "Logo Animado NMC (Coração → Flor de 6 Pétalas)",
+      "category": "logo",
+      "appearance": "Emblema branco minimalista da NMC Healthcare composto por flor de 6 pétalas em formato de corações + wordmark fino 'nmc' (#FFFFFF).",
+      "motion": "Inicia como um único coração central (t=19.00s), multiplica-se radialmente formando a flor (t=19.33s) e desliza para a esquerda revelando o wordmark 'nmc' (t=19.67s).",
+      "scenes": [
+        7
+      ]
+    },
+    {
+      "id": "OBJ-V08-13",
+      "name": "Logo OTHM Qualifications + Mockup Web 3D Isométrico",
+      "category": "ui_mockup",
+      "appearance": "Logo branco 'othm® qualifications' com 4 quadrados + duas telas da homepage oficial da OTHM ('An Ofqual Regulated Awarding Organisation') com foto editorial e barra de busca.",
+      "motion": "Logo revela-se centralizado (t=20.33s); telas web sobem em camada frontal (t=21.00s–21.33s) e giram em perspectiva 3D isométrica para a esquerda reposicionando o logo à direita (t=21.67s–22.00s).",
+      "scenes": [
+        8
+      ]
+    },
+    {
+      "id": "OBJ-V08-14",
+      "name": "Logo 3D Orbital AES (APEX Engineering Services)",
+      "category": "3d_object",
+      "appearance": "Globo 3D azul metálico-ciano (#407D8A / #8BB3C9) envolvido por fitas/setas orbitais em relevo + wordmark 'AES / APEX Engineering Services' em azul-ardósia.",
+      "motion": "Entra no slide-up wipe (t=22.33s) e executa zoom-in suave enquanto as órbitas 3D giram continuamente ao redor do globo (t=22.67s–23.00s).",
+      "scenes": [
+        9
+      ]
+    },
+    {
+      "id": "OBJ-V08-15",
+      "name": "Logo Dourado Continental (Tipografia + Cavalo Rampante)",
+      "category": "logo",
+      "appearance": "Assinatura oficial da Continental em amarelo-âmbar/ouro (#F7A614 / #F3A314) com a letra 'C' envolvendo o 'o', sublinhado e emblema do cavalo rampante à direita.",
+      "motion": "Sobe da metade inferior durante a entrada do fundo preto (t=23.33s) e assenta centralizado com micro-brilho no ritmo da batida (t=23.67s–24.67s).",
+      "scenes": [
+        10
+      ]
+    },
+    {
+      "id": "OBJ-V08-16",
+      "name": "Faixa Ondulada Branca 3D Luminosa (Pista de Métricas)",
+      "category": "graphic_shape",
+      "appearance": "Fita branca espessa (#FFFFFF) com borda difusa luminosa (outer glow suave) atravessando horizontalmente o terço inferior em curva senoidal.",
+      "motion": "Entra da esquerda para a direita em t=25.33s e ondula continuamente em fase vertical/horizontal durante os 4 estágios de métricas, ampliando em close no zoom-in de t=28.33s.",
+      "scenes": [
+        11
+      ]
+    },
+    {
+      "id": "OBJ-V08-17",
+      "name": "Esfera Branca Luminosa Rolante com 4 Ícones de KPI Crimson",
+      "category": "icon",
+      "appearance": "Disco/esfera branca brilhante com halo radial suave contendo ícones vetoriais carmesim (#8C0001): 3 pessoas (Followers), % com cursor (CTR), olho com 3 raios/estrelas (Impressions) e 2 avatares em ciclo de setas (Engagement).",
+      "motion": "Rola e quica girando sobre a crista da onda branca (t=25.67s–26.33s), executa giros 3D em eixo Y (coin flip em t=26.67s e t=30.00s) para alternar ícones e é ampliada na lateral esquerda pelo zoom-in de câmera em t=28.33s.",
+      "scenes": [
+        11
+      ]
+    },
+    {
+      "id": "OBJ-V08-18",
+      "name": "Wipe Orgânico Líquido Branco",
+      "category": "graphic_shape",
+      "appearance": "Massa branca sólida (#FFFFFF) de borda frontal ondulada/irregular.",
+      "motion": "Varre a tela horizontalmente da direita para a esquerda em t=32.00s–32.33s, encerrando o bloco crimson de métricas e abrindo a Cena 12.",
+      "scenes": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "OBJ-V08-19",
+      "name": "Anel Orbital de 8 Cards Translúcidos de Clientes",
+      "category": "ui_mockup",
+      "appearance": "8 quadrados de cantos arredondados em vermelho escuro translúcido (#500001) com borda fina branca exibindo logos brancos: Continental, Insignia Shipping Services, Atom Cabs, Raindance Film School, NMC, OTHM Qualifications, American Hospital (المستشفى الأمريكي) e Atom Deliveries.",
+      "motion": "Inicia expandido cercando 'Trusted' (t=35.33s), contrai centripetamente em anel compacto (t=35.67s) e gira continuamente ~90° no sentido horário mantendo cada card sempre nivelado na horizontal (rotação roda-gigante).",
+      "scenes": [
+        13
+      ]
+    },
+    {
+      "id": "OBJ-V08-20",
+      "name": "Globo Terrestre Giratório Integrado ao 'O' de 'WORLD WIDE'",
+      "category": "3d_object",
+      "appearance": "Esfera circular integrada na posição exata da letra 'O' em 'WORLD WIDE', com mapa-múndi em branco sólido (#FFFFFF) recortado sobre o fundo vermelho.",
+      "motion": "Rotação contínua no eixo Y exibindo a passagem dos continentes (Américas → Europa/África → Ásia) enquanto a câmera faz whip-pan e zoom-out sobre a frase (t=37.33s–39.00s).",
+      "scenes": [
+        14
+      ]
+    },
+    {
+      "id": "OBJ-V08-21",
+      "name": "Extrusão / Eco Cinético Elástico Vermelho-Coral de 'MO / VE'",
+      "category": "graphic_shape",
+      "appearance": "Camadas elásticas esticadas e multiplicadas das letras M, O, V, E em vermelho-coral luminoso (#E53935 / #FF5252) posicionadas imediatamente atrás das faces brancas.",
+      "motion": "Explode em distorção elástica e múltiplos ecos horizontais/verticais em t=43.00s e recolhe rapidamente em snap-back para dentro das letras brancas até t=43.67s.",
+      "scenes": [
+        16
+      ]
+    },
+    {
+      "id": "OBJ-V08-22",
+      "name": "Logotipo Oficial CYNO SURE Designs",
+      "category": "logo",
+      "appearance": "Bloco tipográfico empilhado perfeitamente justificado: 'CYNO' extra-bold preto (#1A1A1A), 'SURE' extra-bold cinza médio (#9F9FA0), fina linha horizontal divisória cinza e 'Designs' em sans-serif hairline grafite (#454546).",
+      "motion": "Arrastado fisicamente pelo cursor do quadrante inferior direito até o centro absoluto (t=45.00s–45.67s), recebe micro-assentamento ao ser solto e permanece em hold estático limpo por 3.35s.",
+      "scenes": [
+        17
+      ]
+    }
+  ],
+  "typography_presets": [
+    {
+      "id": "TYP-V08-01",
+      "role": "Hero Kinetic Statement (Fundo Crimson)",
+      "font_style": "Sans-serif geométrica moderna Bold / Extra-Bold (estilo Poppins / Montserrat / Plus Jakarta Sans), alternando reto e itálico tático ('Starts', 'This is where', 'BRANDS', 'Come alive', 'Trusted by Brands', 'WORLD WIDE')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Type-on horizontal, pop-in elástico, acendimento progressivo de cor ou whip-pan com zoom-out",
+      "animation_out": "Corte seco rítmico ou substituição direta por batida",
+      "layering": "Primeiro plano de alto contraste diretamente sobre o mesh gradient crimson/preto"
+    },
+    {
+      "id": "TYP-V08-02",
+      "role": "Editorial Oversized Statement ('Blank Space')",
+      "font_style": "Sans-serif geométrica Extra-Bold empilhada com entrelinha colada: linha 1 reta ('Blank'), linha 2 oblíqua/itálica ('Space')",
+      "color_hex": "#484848",
+      "animation_in": "Oversized zoom-in de impacto recuando em elastic zoom-out para escala editorial",
+      "animation_out": "Encolhe junto ao fundo branco transformado em cartão arredondado em queda",
+      "layering": "Centralizada sobre plano branco puro #FFFFFF"
+    },
+    {
+      "id": "TYP-V08-03",
+      "role": "UI Pill Label (Pílulas de Problemas)",
+      "font_style": "Sans-serif geométrica Bold em title/sentence case limpo ('Unclear Message', 'Inconsistent visuals', 'Low engagement')",
+      "color_hex": "#000000",
+      "animation_in": "Acompanha o pop/drop e empilhamento inclinado das pílulas glassmórficas",
+      "animation_out": "Varredura vertical sob a cortina branca puxada pelo cursor",
+      "layering": "Centralizada dentro de cápsulas branco-prata com brilho externo"
+    },
+    {
+      "id": "TYP-V08-04",
+      "role": "Editorial Selection Highlight ('Then Clarity Enters')",
+      "font_style": "Sans-serif geométrica combinando Medium Italic preto ('Then', 'Enters') com Extra-Bold reto branco ('Clarity') dentro de caixa vermelha",
+      "color_hex": "#111111",
+      "animation_in": "Revelação progressiva via arrasto de máscara pelo cursor + zoom-in de câmera",
+      "animation_out": "Corte seco no pico do zoom-in da caixa vermelha",
+      "layering": "Sobre fundo branco puro #FFFFFF, com destaque invertido em caixa #910000"
+    },
+    {
+      "id": "TYP-V08-05",
+      "role": "Pillar Icon Caption (4 Pilares do Olho)",
+      "font_style": "Sans-serif geométrica Medium/SemiBold pequena e nítida ('Identity', 'Movement', 'Story', 'Recognition')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Fade-in + scale-in simultâneo ao respectivo badge circular",
+      "animation_out": "Corte limpo no fechamento da piscada do olho",
+      "layering": "Ancorada imediatamente abaixo de cada badge nos 4 quadrantes"
+    },
+    {
+      "id": "TYP-V08-06",
+      "role": "KPI Metrics Display (+2500, 3.3x, +10000, +400)",
+      "font_style": "Números/siglas em Sans-serif Extra-Bold reto + rótulos em Bold Itálico ('Followers', 'impressions', 'Engagement')",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Revelação/digitação rápida sincronizada ao giro da esfera branca na onda",
+      "animation_out": "Substituição em sequência e varredura final pelo wipe líquido branco",
+      "layering": "À direita da esfera branca luminosa acima da faixa ondulada"
+    },
+    {
+      "id": "TYP-V08-07",
+      "role": "Dual-Weight Editorial Value Statement (Fundo Branco)",
+      "font_style": "Sans-serif geométrica bipeso: conector em Regular/Medium + palavra-chave em Extra-Bold ('More Reach', 'More Retention', 'More Trust', 'If You Want to Grow in 2026', 'Make Your Brand')",
+      "color_hex": "#940E10",
+      "animation_in": "Slide-in com wipe, escala gigante no termo central, word-by-word fade-in ou whip-slide blur",
+      "animation_out": "Directional motion blur horizontal ou cortina crimson descendente",
+      "layering": "Alto contraste carmesim sobre branco puro #FFFFFF"
+    },
+    {
+      "id": "TYP-V08-08",
+      "role": "Kinetic Climax Monumental Block ('MO / VE')",
+      "font_style": "Sans-serif geométrica Extra-Heavy caixa alta empilhada em grade 2×2 quadrada ultra-compacta",
+      "color_hex": "#FFFFFF",
+      "animation_in": "Explosão com extrusão elástica e múltiplos ecos vermelhos-coral recolhendo em snap-back",
+      "animation_out": "Coberta pela cortina branca subindo de baixo para cima",
+      "layering": "Face branca frontal sobre camadas de extrusão coral #E53935 no mesh crimson"
+    }
+  ],
+  "expressions_and_gestures": [
+    {
+      "id": "EXP-V08-01",
+      "subject": "Cursor de Mouse Interativo (Cena 1)",
+      "expression_state": "Ativo, tátil e decisivo",
+      "expression_motion": "Ergue a palavra 'Starts' para a linha de base, paira brevemente, clica gerando onda de choque luminosa e foge rapidamente pelo canto superior esquerdo.",
+      "emotional_meaning": "Início criativo intencional — uma marca começa com uma ação consciente de design.",
+      "time_range": "0.33s - 1.45s"
+    },
+    {
+      "id": "EXP-V08-02",
+      "subject": "Cursor de Mouse puxando a Cortina Branca (Cena 3 → 4)",
+      "expression_state": "Resolutivo e libertador",
+      "expression_motion": "Agarra a borda superior ondulada de uma folha branca e puxa para baixo sobre a pilha caótica de problemas na lixeira.",
+      "emotional_meaning": "Limpeza imediata da desordem visual e preparação de terreno limpo para a clareza.",
+      "time_range": "7.55s - 7.95s"
+    },
+    {
+      "id": "EXP-V08-03",
+      "subject": "Cursor desenhando Seleção Marquee (Cena 4)",
+      "expression_state": "Preciso e focado",
+      "expression_motion": "Clica e arrasta diagonalmente uma caixa tracejada vermelha emoldurando exatamente a palavra 'Clarity'.",
+      "emotional_meaning": "Enquadramento estratégico e domínio técnico das ferramentas criativas.",
+      "time_range": "8.00s - 8.85s"
+    },
+    {
+      "id": "EXP-V08-04",
+      "subject": "Olho Vetorial Animado — Rastreamento Ocular dos 4 Pilares (Cena 5)",
+      "expression_state": "Alerta, curioso e atento",
+      "expression_motion": "A íris carmesim move-se suavemente acompanhando cada badge em circuito anti-horário: centro → cima-direita ('Identity') → cima-esquerda ('Movement') → baixo-esquerda ('Story') → baixo-direita ('Recognition').",
+      "emotional_meaning": "Atenção humana viva e visão holística — guia o olhar do espectador por reflexo biológico (gaze cueing).",
+      "time_range": "9.67s - 14.85s"
+    },
+    {
+      "id": "EXP-V08-05",
+      "subject": "Olho Vetorial Animado — Piscadas Orgânicas (Cena 5)",
+      "expression_state": "Natural, vivo e consciente",
+      "expression_motion": "Duas piscadas completas suaves das pálpebras: a primeira em t=11.00s–11.67s (transição Identity → Movement) e a segunda de fechamento em t=15.00s–15.33s (encerrando o ciclo dos 4 pilares com expressão semi-cerrada confiante).",
+      "emotional_meaning": "Humaniza um elemento vetorial minimalista, conferindo alma e inteligência à agência.",
+      "time_range": "11.00s - 15.45s"
+    },
+    {
+      "id": "EXP-V08-06",
+      "subject": "Pingo Luminoso do 'i' em 'Come alive' (Cena 6)",
+      "expression_state": "Lúdico e energizado",
+      "expression_motion": "Salta acima da letra 'i' e aterrissa acendendo a palavra 'alive' de vinho apagado para branco brilhante.",
+      "emotional_meaning": "Literaliza o despertar e a vitalidade que o motion design injeta em marcas estáticas.",
+      "time_range": "17.67s - 18.67s"
+    },
+    {
+      "id": "EXP-V08-07",
+      "subject": "Cursor posicionando o Logo CYNO SURE Designs (Cena 17)",
+      "expression_state": "Cuidadoso, autoral e conclusivo",
+      "expression_motion": "Arrasta fisicamente o logotipo do canto inferior direito até o centro absoluto, dá um micro-assentamento ao soltar e sai pelo canto superior esquerdo espelhando a Cena 1.",
+      "emotional_meaning": "Assinatura artesanal e fechamento circular perfeito ('full-circle craft').",
+      "time_range": "44.90s - 46.35s"
+    }
+  ],
+  "motions_and_transitions": [
+    {
+      "id": "MOT-V08-01",
+      "name": "Click Ripple Activation ('Starts')",
+      "category": "object",
+      "description": "Clique do cursor ativa simultaneamente a caixa branca arredondada, a inversão cromática do texto e uma onda circular luminosa expansiva cobrindo o quadro.",
+      "easing": "ease-out expo",
+      "duration_sec": 0.35,
+      "time_range": "0.95s - 1.30s"
+    },
+    {
+      "id": "MOT-V08-02",
+      "name": "Oversized Punch Zoom-Out ('Blank Space')",
+      "category": "camera",
+      "description": "Tipografia entra em escala gigante estourando as margens laterais e recua rapidamente para o equilíbrio central editorial.",
+      "easing": "ease-out quint",
+      "duration_sec": 0.35,
+      "time_range": "1.95s - 2.30s"
+    },
+    {
+      "id": "MOT-V08-03",
+      "name": "Full-Screen to Rounded Card Drop",
+      "category": "transition",
+      "description": "O plano branco inteiro descola das bordas, ganha cantos arredondados, inclina ~-5° e despenca revelando o gradiente crimson e a lixeira.",
+      "easing": "ease-in cubic",
+      "duration_sec": 0.35,
+      "time_range": "2.85s - 3.20s"
+    },
+    {
+      "id": "MOT-V08-04",
+      "name": "Chaotic 3-Pill Gravity Stack",
+      "category": "object",
+      "description": "Três pílulas glassmórficas entram em sequência sobre a lixeira aberta, inclinando em ângulos opostos (+10° / -6°) e empilhando-se em profundidade.",
+      "easing": "ease-out back",
+      "duration_sec": 3.7,
+      "time_range": "3.65s - 7.35s"
+    },
+    {
+      "id": "MOT-V08-05",
+      "name": "Cursor-Dragged Wavy White Curtain Wipe",
+      "category": "transition",
+      "description": "Cursor branco puxa para baixo uma cortina branca de borda ondulada desde o topo da tela, varrendo a cena da lixeira.",
+      "easing": "ease-in-out cubic",
+      "duration_sec": 0.45,
+      "time_range": "7.55s - 8.00s"
+    },
+    {
+      "id": "MOT-V08-06",
+      "name": "Marquee Drag + Camera Push-In ('Clarity')",
+      "category": "camera",
+      "description": "Cursor arrasta a caixa de seleção vermelha enquanto a câmera realiza zoom-in agressivo levando o vermelho ao corte para a Cena 5.",
+      "easing": "ease-in-out quart",
+      "duration_sec": 1.25,
+      "time_range": "8.30s - 9.55s"
+    },
+    {
+      "id": "MOT-V08-07",
+      "name": "3D Isometric Web Card Pivot (OTHM)",
+      "category": "object",
+      "description": "Duas telas web da OTHM sobem em 2D plano e giram em perspectiva 3D no eixo Y para a esquerda revelando o logotipo ao lado.",
+      "easing": "ease-out cubic",
+      "duration_sec": 1.1,
+      "time_range": "20.90s - 22.00s"
+    },
+    {
+      "id": "MOT-V08-08",
+      "name": "Vertical Slide-Up Portfolio Wipes (OTHM → AES → Continental)",
+      "category": "transition",
+      "description": "Dois wipes verticais consecutivos de baixo para cima sincronizados ao beat funk-pop trocando os universos cromáticos dos clientes.",
+      "easing": "ease-in-out expo",
+      "duration_sec": 0.25,
+      "time_range": "22.15s - 23.45s"
+    },
+    {
+      "id": "MOT-V08-09",
+      "name": "Wave Roll + 3D Coin-Flip + Lateral Zoom-In (Métricas)",
+      "category": "object",
+      "description": "Esfera branca rola sobre faixa senoidal animada, gira em eixo Y (coin flip) para alternar ícones de KPI e sofre zoom-in lateral dramático em t=28.33s.",
+      "easing": "ease-in-out sine / ease-out expo",
+      "duration_sec": 6.65,
+      "time_range": "25.35s - 32.00s"
+    },
+    {
+      "id": "MOT-V08-10",
+      "name": "Right-to-Left Organic Liquid White Wipe",
+      "category": "transition",
+      "description": "Massa branca de contorno ondulado varre o quadro da direita para a esquerda encerrando as métricas e trazendo 'More Reach'.",
+      "easing": "ease-in-out cubic",
+      "duration_sec": 0.35,
+      "time_range": "31.95s - 32.30s"
+    },
+    {
+      "id": "MOT-V08-11",
+      "name": "Ferris-Wheel Orbital Client Carousel",
+      "category": "object",
+      "description": "Anel de 8 cards contrai centripetamente e gira ~90° no sentido horário mantendo cada card contrarrotacionado na horizontal (0°).",
+      "easing": "ease-out cubic + linear orbital drift",
+      "duration_sec": 1.9,
+      "time_range": "35.25s - 37.15s"
+    },
+    {
+      "id": "MOT-V08-12",
+      "name": "Whip-Pan Close + Zoom-Out + Globe Y-Spin ('WORLD WIDE')",
+      "category": "camera",
+      "description": "Passagem horizontal ultrarrápida em close-up seguida de zoom-out centralizador enquanto o globo no 'O' gira continuamente.",
+      "easing": "ease-out expo",
+      "duration_sec": 1.85,
+      "time_range": "37.25s - 39.10s"
+    },
+    {
+      "id": "MOT-V08-13",
+      "name": "Horizontal Directional Motion Blur Whip-Slide",
+      "category": "transition",
+      "description": "Forte desfoque direcional horizontal substitui instantaneamente 'If You Want to Grow in 2026' por 'Make Your Brand'.",
+      "easing": "ease-in-out expo",
+      "duration_sec": 0.3,
+      "time_range": "41.25s - 41.55s"
+    },
+    {
+      "id": "MOT-V08-14",
+      "name": "Mirrored Vertical Curtain Wipes + Kinetic Elastic Stretch ('MOVE')",
+      "category": "transition",
+      "description": "Cortina crimson desce do topo (42.67s), 'MO / VE' explode em extrusão elástica coral que recolhe em snap-back (43.00s–43.67s) e cortina branca sobe da base (44.33s) espelhando a entrada.",
+      "easing": "ease-in-out quart / elastic snap-back",
+      "duration_sec": 2.0,
+      "time_range": "42.60s - 44.60s"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_no": 1,
+      "t_start": 0.0,
+      "t_end": 1.9,
+      "f_start": 0,
+      "f_end": 57,
+      "environment_id": "ENV-V08-01",
+      "narration": "Every brand starts as a",
+      "on_screen_text": "Every Brand [Starts] / as a",
+      "elements": [
+        "OBJ-V08-01",
+        "OBJ-V08-02"
+      ],
+      "movements": "Digitação horizontal de 'Every Brand'; cursor ergue e alinha 'Starts', clica em t=1.00s disparando onda luminosa radial e pílula branca invertida, foge pelo canto superior esquerdo; texto troca para 'as a' em t=1.67s.",
+      "expressions": "EXP-V08-01: Ação ágil e tátil do cursor iniciando o projeto criativo.",
+      "transition_out": "Corte seco de alto contraste para fundo branco puro (diff: 187.80)"
+    },
+    {
+      "scene_no": 2,
+      "t_start": 1.9,
+      "t_end": 3.15,
+      "f_start": 57,
+      "f_end": 94,
+      "environment_id": "ENV-V08-02",
+      "narration": "blank space.",
+      "on_screen_text": "Blank Space",
+      "elements": [
+        "OBJ-V08-03"
+      ],
+      "movements": "Entrada em escala gigante vazando as bordas (t=2.00s), zoom-out elástico estabilizando no centro (t=2.33s–2.67s); a tela branca inteira encolhe em cartão arredondado inclinado (-5°) despencando para revelar o crimson.",
+      "expressions": "N/A (respiro editorial minimalista que vira objeto físico descartado).",
+      "transition_out": "Queda do cartão arredondado para a cena da lixeira (diff: 93.67 → 142.95)"
+    },
+    {
+      "scene_no": 3,
+      "t_start": 3.15,
+      "t_end": 7.85,
+      "f_start": 94,
+      "f_end": 235,
+      "environment_id": "ENV-V08-01",
+      "narration": "Unclear message, inconsistent visuals, low engagement.",
+      "on_screen_text": "Unclear Message / Inconsistent visuals / Low engagement",
+      "elements": [
+        "OBJ-V08-04",
+        "OBJ-V08-05",
+        "OBJ-V08-06",
+        "OBJ-V08-07",
+        "OBJ-V08-01",
+        "OBJ-V08-08"
+      ],
+      "movements": "Lixeira preta sobe fechada (t=3.33s) e abre a tampa (t=3.67s); as 3 pílulas glassmórficas caem e empilham-se em ângulos inclinados opostos sobre a boca do cesto (3.67s, 5.00s, 6.33s); em t=7.67s o cursor puxa para baixo uma cortina branca ondulada desde o topo.",
+      "expressions": "EXP-V08-02: Gesto de limpeza resolutiva do cursor varrendo o caos acumulado.",
+      "transition_out": "Wipe vertical de cortina branca ondulada puxada pelo cursor (diff: 192.66)"
+    },
+    {
+      "scene_no": 4,
+      "t_start": 7.85,
+      "t_end": 9.55,
+      "f_start": 235,
+      "f_end": 286,
+      "environment_id": "ENV-V08-02",
+      "narration": "Then clarity enters.",
+      "on_screen_text": "Then [Clarity] Enters",
+      "elements": [
+        "OBJ-V08-01",
+        "OBJ-V08-08"
+      ],
+      "movements": "'Then' aparece à esquerda (t=8.00s), 'Enters' à direita (t=8.33s) enquanto o cursor arrasta diagonalmente uma caixa vermelha de borda preta tracejada revelando 'Clarity'; câmera faz zoom-in agressivo sobre a caixa vermelha.",
+      "expressions": "EXP-V08-03: Precisão cirúrgica de ferramenta de seleção de design.",
+      "transition_out": "Corte seco no pico do zoom-in da caixa vermelha para o mesh crimson (diff: 205.88)"
+    },
+    {
+      "scene_no": 5,
+      "t_start": 9.55,
+      "t_end": 15.55,
+      "f_start": 286,
+      "f_end": 466,
+      "environment_id": "ENV-V08-01",
+      "narration": "Identity, movement, story, recognition.",
+      "on_screen_text": "Identity / Movement / Story / Recognition",
+      "elements": [
+        "OBJ-V08-09",
+        "OBJ-V08-10"
+      ],
+      "movements": "Olho vetorial abre centralizado (t=9.67s); os 4 badges surgem em elastic scale-in nos 4 cantos enquanto a íris carmesim desvia para fitar cada um (cima-dir → piscada #1 em 11.33s → cima-esq → baixo-esq → baixo-dir → piscada #2 de fechamento em 15.00s).",
+      "expressions": "EXP-V08-04 & EXP-V08-05: Rastreamento ocular ativo (gaze cueing) e 2 piscadas orgânicas expressivas dando consciência viva à marca.",
+      "transition_out": "Corte limpo dentro do gradiente crimson após a segunda piscada (diff: 31.79)"
+    },
+    {
+      "scene_no": 6,
+      "t_start": 15.55,
+      "t_end": 18.85,
+      "f_start": 466,
+      "f_end": 565,
+      "environment_id": "ENV-V08-01",
+      "narration": "This is where brands come alive.",
+      "on_screen_text": "This is where / BRANDS / Come alive",
+      "elements": [
+        "OBJ-V08-11"
+      ],
+      "movements": "Troca tipográfica cadenciada ('This is where' → 'BRANDS' caixa alta pesada → 'Come alive.'); o pingo branco do 'i' quica alto em t=18.00s e aterrissa acendendo 'alive' de vinho fosco para branco puro brilhante.",
+      "expressions": "EXP-V08-06: Micro-personagem cinético no pingo do 'i' despertando a palavra 'alive'.",
+      "transition_out": "Corte seco no drop do groove funk-pop para azul-marinho NMC (diff: 68.84)"
+    },
+    {
+      "scene_no": 7,
+      "t_start": 18.85,
+      "t_end": 20.2,
+      "f_start": 565,
+      "f_end": 605,
+      "environment_id": "ENV-V08-03",
+      "narration": "",
+      "on_screen_text": "nmc",
+      "elements": [
+        "OBJ-V08-12"
+      ],
+      "movements": "Coração branco central (t=19.00s) multiplica-se radialmente em flor de 6 pétalas (t=19.33s) e desliza para a esquerda revelando o wordmark 'nmc' (t=19.67s–20.00s).",
+      "expressions": "Metáfora orgânica calorosa (coração desabrochando em flor).",
+      "transition_out": "Corte seco no beat funk para o fundo teal da OTHM (diff: 42.52)"
+    },
+    {
+      "scene_no": 8,
+      "t_start": 20.2,
+      "t_end": 22.2,
+      "f_start": 605,
+      "f_end": 665,
+      "environment_id": "ENV-V08-04",
+      "narration": "",
+      "on_screen_text": "othm qualifications / An Ofqual Regulated Awarding Organisation",
+      "elements": [
+        "OBJ-V08-13"
+      ],
+      "movements": "Logo 'othm qualifications' surge centralizado (t=20.33s); mockup da página web desliza em camada frontal (t=21.00s–21.33s) e rotaciona em perspectiva 3D isométrica para a esquerda posicionando o logo à direita (t=21.67s–22.00s).",
+      "expressions": "N/A (apresentação editorial de case de branding + web design).",
+      "transition_out": "Slide-up wipe vertical do fundo cinza-gelo AES (diff: 142.51)"
+    },
+    {
+      "scene_no": 9,
+      "t_start": 22.2,
+      "t_end": 23.25,
+      "f_start": 665,
+      "f_end": 697,
+      "environment_id": "ENV-V08-05",
+      "narration": "",
+      "on_screen_text": "AES / APEX Engineering Services",
+      "elements": [
+        "OBJ-V08-14"
+      ],
+      "movements": "Entrada via slide-up wipe seguida de scale-up suave enquanto as fitas/setas 3D azul metálico giram ao redor do globo central.",
+      "expressions": "N/A (precisão técnica e engenharia 3D).",
+      "transition_out": "Slide-up wipe vertical do fundo preto Continental (diff: 201.62)"
+    },
+    {
+      "scene_no": 10,
+      "t_start": 23.25,
+      "t_end": 24.9,
+      "f_start": 697,
+      "f_end": 746,
+      "environment_id": "ENV-V08-06",
+      "narration": "",
+      "on_screen_text": "Continental",
+      "elements": [
+        "OBJ-V08-15"
+      ],
+      "movements": "Logo dourado Continental sobe da parte inferior acompanhando o fundo preto (t=23.33s) e trava centralizado com micro-animação/brilho no ritmo do groove (t=23.67s–24.67s).",
+      "expressions": "N/A (prestígio corporativo de alto contraste ouro/preto).",
+      "transition_out": "Corte seco retornando ao gradiente crimson para o bloco de métricas (diff: 39.22)"
+    },
+    {
+      "scene_no": 11,
+      "t_start": 24.9,
+      "t_end": 32.15,
+      "f_start": 746,
+      "f_end": 964,
+      "environment_id": "ENV-V08-07",
+      "narration": "",
+      "on_screen_text": "+2500 Followers / CTR upto 3.3x / +10000 impressions / +400 Engagement",
+      "elements": [
+        "OBJ-V08-16",
+        "OBJ-V08-17",
+        "OBJ-V08-18"
+      ],
+      "movements": "Faixa senoidal branca entra ondulando (t=25.33s); esfera branca luminosa rola pela crista exibindo '+2500 Followers', gira em 3D coin-flip (t=26.67s) para 'CTR upto 3.3x', sofre zoom-in lateral dramático (t=28.33s, diff: 77.24), alterna para '+10000 impressions' e gira novamente (t=30.00s) para '+400 Engagement'.",
+      "expressions": "Dinâmica fluida de aceleração e performance contínua sem atrito.",
+      "transition_out": "Wipe orgânico líquido branco da direita para esquerda (diff: 28.69 → 103.17)"
+    },
+    {
+      "scene_no": 12,
+      "t_start": 32.15,
+      "t_end": 35.15,
+      "f_start": 964,
+      "f_end": 1053,
+      "environment_id": "ENV-V08-02",
+      "narration": "More reach, more retention, more trust.",
+      "on_screen_text": "More Reach / More Retention / More Trust",
+      "elements": [
+        "OBJ-V08-18"
+      ],
+      "movements": "'More Reach' desliza com o wipe branco; 'More Retention' entra em escala super ampliada vazando a margem esquerda para impacto central (t=33.33s–34.00s); 'More Trust' recua ao centro com leve drop-overshoot vertical em 'Trust' (t=34.33s).",
+      "expressions": "N/A (cadência retórica crescente em tríade editorial).",
+      "transition_out": "Corte seco de alto contraste do branco puro para o gradiente crimson (diff: 211.41)"
+    },
+    {
+      "scene_no": 13,
+      "t_start": 35.15,
+      "t_end": 37.2,
+      "f_start": 1053,
+      "f_end": 1115,
+      "environment_id": "ENV-V08-01",
+      "narration": "Trusted by brands",
+      "on_screen_text": "Trusted / Trusted by / Brands (+ 8 logos de clientes)",
+      "elements": [
+        "OBJ-V08-19"
+      ],
+      "movements": "8 cards translúcidos de clientes entram em anel expandido cercando 'Trusted' (t=35.33s), contraem ao redor de 'Trusted by' (t=35.67s) e giram ~90° em sentido horário tipo roda-gigante (mantendo os cards na horizontal) ao redor de 'Brands' (t=36.00s–37.00s).",
+      "expressions": "N/A (prova social orbital de alta autoridade).",
+      "transition_out": "Corte dinâmico em whip-pan para 'WORLD WIDE'"
+    },
+    {
+      "scene_no": 14,
+      "t_start": 37.2,
+      "t_end": 39.2,
+      "f_start": 1115,
+      "f_end": 1175,
+      "environment_id": "ENV-V08-01",
+      "narration": "worldwide.",
+      "on_screen_text": "WORLD WIDE",
+      "elements": [
+        "OBJ-V08-20"
+      ],
+      "movements": "Câmera faz whip-pan horizontal rente às letras gigantes ('WORLD' → 'LD WIDE', t=37.33s–37.67s) seguido de zoom-out rápido travando 'W[GLOBO]RLD WIDE' centralizado enquanto os continentes no 'O' giram continuamente no eixo Y.",
+      "expressions": "N/A (alcance planetário contínuo).",
+      "transition_out": "Corte seco de maior contraste do vídeo para branco puro (diff: 216.85)"
+    },
+    {
+      "scene_no": 15,
+      "t_start": 39.2,
+      "t_end": 42.6,
+      "f_start": 1175,
+      "f_end": 1277,
+      "environment_id": "ENV-V08-02",
+      "narration": "If you want to grow in 2026, make your brand",
+      "on_screen_text": "If You Want to Grow in 2026 / Make Your Brand",
+      "elements": [],
+      "movements": "Revelação palavra-por-palavra de 'If You Want to Grow in 2026' (t=39.33s–40.00s) com slow push-in sutil; whip-slide com forte motion blur horizontal (t=41.33s) troca instantaneamente para 'Make Your Brand', seguido pela descida de uma cortina crimson pelo topo.",
+      "expressions": "N/A (chamada estratégica incisiva).",
+      "transition_out": "Cortina crimson descendo de cima para baixo (diff: 91.46 → 110.38)"
+    },
+    {
+      "scene_no": 16,
+      "t_start": 42.6,
+      "t_end": 44.3,
+      "f_start": 1277,
+      "f_end": 1328,
+      "environment_id": "ENV-V08-01",
+      "narration": "move.",
+      "on_screen_text": "MO / VE",
+      "elements": [
+        "OBJ-V08-21"
+      ],
+      "movements": "Bloco 2×2 'MO / VE' explode em t=43.00s com extrusão elástica e múltiplos ecos vermelhos-coral que recolhem em snap-back (t=43.33s) travando sólido e branco no centro (t=43.67s–44.00s).",
+      "expressions": "Pura energia cinética elástica materializando o verbo 'MOVE'.",
+      "transition_out": "Cortina branca subindo de baixo para cima (diff: 155.87)"
+    },
+    {
+      "scene_no": 17,
+      "t_start": 44.3,
+      "t_end": 50.02,
+      "f_start": 1328,
+      "f_end": 1498,
+      "environment_id": "ENV-V08-02",
+      "narration": "",
+      "on_screen_text": "CYNO SURE Designs",
+      "elements": [
+        "OBJ-V08-01",
+        "OBJ-V08-22"
+      ],
+      "movements": "Após breve respiro branco total (t=44.67s), o cursor arrasta fisicamente o logotipo 'CYNO SURE Designs' do quadrante inferior direito até o centro absoluto (t=45.00s–45.67s), solta-o com micro-assentamento e sai pelo canto superior esquerdo (t=46.00s–46.33s); hold estático limpo de 3.35s até o fim.",
+      "expressions": "EXP-V08-07: Assinatura autoral do cursor fechando o arco circular aberto na Cena 1.",
+      "transition_out": "Hold estático final limpo até 50.02s"
+    }
+  ]
+}

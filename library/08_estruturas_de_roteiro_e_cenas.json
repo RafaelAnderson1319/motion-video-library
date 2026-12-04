@@ -1,0 +1,2336 @@
+[
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 1.13,
+    "f_start": 0,
+    "f_end": 34,
+    "environment_id": "ENV-V01-01",
+    "narration": "People don't buy",
+    "on_screen_text": "PEOPLE / DON'T / BUY",
+    "elements": [
+      "OBJ-V01-01",
+      "OBJ-V01-02",
+      "OBJ-V01-03"
+    ],
+    "movements": "Vertical slide-up of 'BUY' behind 3D mask (0.00s-0.50s), continuous rightward digital particle shatter, followed by fast horizontal whip-pan rightward (0.77s-1.13s) with 2.5x foreground bokeh parallax.",
+    "expressions": "EXP-V01-01: Blank burgundy 3D mask with empty eye sockets crumbling on the right side into dark digital fragments.",
+    "transition_out": "Continuous 2.5D horizontal whip-pan rightward bridged by blurred foreground bokeh (MOT-V01-01)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 2,
+    "t_start": 1.13,
+    "t_end": 2.3,
+    "f_start": 34,
+    "f_end": 69,
+    "environment_id": "ENV-V01-01",
+    "narration": "from strangers.",
+    "on_screen_text": "From STRANGERS",
+    "elements": [
+      "OBJ-V01-03",
+      "OBJ-V01-04",
+      "OBJ-V01-05"
+    ],
+    "movements": "Whip-pan decelerates onto businessman cutout (1.13s-1.50s); 'From STRANGERS' reveals left-to-right (1.47s-1.80s); subtle slow drift/hold until hard cut.",
+    "expressions": "EXP-V01-02: Rigid, impersonal businessman cutout with face aggressively crossed out by a vibrant red dry-brush X.",
+    "transition_out": "Hard cut synced to heavy bass kick at 2.33s (f=070)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 3,
+    "t_start": 2.33,
+    "t_end": 3.13,
+    "f_start": 70,
+    "f_end": 94,
+    "environment_id": "ENV-V01-01",
+    "narration": "They buy",
+    "on_screen_text": "THEY BUY",
+    "elements": [
+      "OBJ-V01-06"
+    ],
+    "movements": "Hard-cut entry of hand holding porcelain mask with gentle floating drift; 'THEY BUY' pops on via staggered letters ('U' -> 'HEY U' -> 'THEY BUY'); whipped left at 2.87s.",
+    "expressions": "EXP-V01-03: Stylized low-poly hand deliberately pinching and lifting a serene pearl-rose 3D mask.",
+    "transition_out": "Fast horizontal whip-pan rightward into curved-arc studio (MOT-V01-01)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 4,
+    "t_start": 3.1,
+    "t_end": 4.6,
+    "f_start": 93,
+    "f_end": 138,
+    "environment_id": "ENV-V01-02",
+    "narration": "from faces they recognize.",
+    "on_screen_text": "from Faces / they recognize",
+    "elements": [
+      "OBJ-V01-07"
+    ],
+    "movements": "Whip-pan landing followed by 4-beat jump-cut escalation: 3/4 chrome-shard mask (3.10s), scale punch-in (3.63s), frontal gaze morph with digital triangles overlapping 'Faces' (3.93s), and glowing white prism/flare climax (4.30s).",
+    "expressions": "EXP-V01-04: Mask shifts from averted 3/4 gaze to direct eye contact and erupts with radiant white geometric light over its left eye.",
+    "transition_out": "High-impact hard cut at 4.63s (f=139) with rapid slide-in of next subject."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 5,
+    "t_start": 4.63,
+    "t_end": 6.43,
+    "f_start": 139,
+    "f_end": 193,
+    "environment_id": "ENV-V01-03",
+    "narration": "Coding Clave Media turns brands",
+    "on_screen_text": "Coding Clave Media / Turns / Brands (plus low-opacity 'into Recognizable' preview at bottom)",
+    "elements": [
+      "OBJ-V01-08"
+    ],
+    "movements": "Fast slide-in from right (4.63s-4.97s, ease-out expo) into a deliberate nearly frozen static hold (5.00s-6.25s) for clean brand-name reading.",
+    "expressions": "EXP-V01-05: Serene cybernetic female profile sculpted in obsidian-and-crimson micro-circuits gazing left directly toward 'Brands'.",
+    "transition_out": "Dramatic jump-cut punch-in to extreme close-up at 6.47s (f=194)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 6,
+    "t_start": 6.47,
+    "t_end": 8.67,
+    "f_start": 194,
+    "f_end": 260,
+    "environment_id": "ENV-V01-03",
+    "narration": "into recognizable identities.",
+    "on_screen_text": "into / Recognizable / Identities",
+    "elements": [
+      "OBJ-V01-08"
+    ],
+    "movements": "Jump-cut into enlarged close-up of nose, lips, and chin; 'Identities' fades/slides in under 'Recognizable' at 6.60s-6.75s; continuous slow cinematic push-in across 2.2 seconds.",
+    "expressions": "EXP-V01-05: Calm, monumental digital-sculpted lips and profile projecting brand permanence and authority.",
+    "transition_out": "High-contrast brightness flash and motion-blur snap cut at 8.70s (f=261)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 7,
+    "t_start": 8.7,
+    "t_end": 9.7,
+    "f_start": 261,
+    "f_end": 291,
+    "environment_id": "ENV-V01-02",
+    "narration": "Through strategy,",
+    "on_screen_text": "Through / Strategy",
+    "elements": [
+      "OBJ-V01-09"
+    ],
+    "movements": "Fast motion-blur snap-in of metallic burgundy 3D Chess King overlapping 'Strategy' text (cross in front of letter 't'), settling with subtle micro push-in.",
+    "expressions": "Non-facial symbolic posture: towering upright King piece conveying strategic dominance and stability.",
+    "transition_out": "Rotational upward camera sweep at 9.73s (f=292) into eyeballs stage (MOT-V01-07)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 8,
+    "t_start": 9.73,
+    "t_end": 10.67,
+    "f_start": 292,
+    "f_end": 320,
+    "environment_id": "ENV-V01-04",
+    "narration": "through vision,",
+    "on_screen_text": "Through / Vision (framed by HUD corner brackets)",
+    "elements": [
+      "OBJ-V01-10",
+      "OBJ-V01-11"
+    ],
+    "movements": "Central 3D eyeball rises and scales into center while 4 radiating black tracking lines extend outward; 'Vision' and 4 corner brackets lock on at 10.25s; bottom-right bokeh eyeball slides upward in parallax.",
+    "expressions": "EXP-V01-06: Glossy pink-tinted 3D eyeball shifting subtly to lock intense forward focus directly onto the viewer.",
+    "transition_out": "Snappy pop-in / hard cut of solid mauve container at 10.70s (f=321)."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 9,
+    "t_start": 10.7,
+    "t_end": 12.87,
+    "f_start": 321,
+    "f_end": 386,
+    "environment_id": "ENV-V01-02",
+    "narration": "and through content.",
+    "on_screen_text": "Through / Content (plus live in-video overlays: 'SHOW-UP ONLINE', 'Want To Grow YOUR ONLINE TRAFFIC', 'ALWAYS...')",
+    "elements": [
+      "OBJ-V01-12"
+    ],
+    "movements": "Solid mauve rounded rectangle pops in (10.70s); 3 vertical 9:16 video cards and 'Through Content' reveal simultaneously at 10.97s; layout holds locked while all 3 videos play live footage (left card cuts internally at 11.67s).",
+    "expressions": "EXP-V01-07: Real, smiling, animated human creators talking to camera and hands writing — delivering the human-face payoff of the narrative.",
+    "transition_out": "Abrupt hard cut to pure black void at 12.90s (f=387) synced to massive 808 bass drop."
+  },
+  {
+    "source_video": "V01_coding_clave",
+    "scene_no": 10,
+    "t_start": 12.9,
+    "t_end": 17.9,
+    "f_start": 387,
+    "f_end": 536,
+    "environment_id": "ENV-V01-05",
+    "narration": "",
+    "on_screen_text": "CODINGCLAVE MEDIA / LET'S TALK TODAY / +1 954-249-2955 / www.codingclave.us",
+    "elements": [
+      "OBJ-V01-13",
+      "OBJ-V01-14",
+      "OBJ-V01-15"
+    ],
+    "movements": "Beat-synced sequential cascade on 86 BPM trap drop: logo directional-blur whip-slide from right (12.90s-13.50s) -> 'LET'S TALK TODAY' elastic skew slide (13.67s-14.00s) -> phone icon drop-down (14.20s-14.50s) -> phone number horizontal light-streak reveal (14.67s-15.00s) -> globe icon slide-down (15.17s-15.50s) -> website horizontal light-streak reveal (15.67s-16.00s) -> 1.27s static hold -> smooth fade-out (17.30s-17.90s).",
+    "expressions": "None (minimal high-contrast typographic and iconographic conversion endcard).",
+    "transition_out": "Smooth simultaneous video and audio fade-out to #000000 (17.30s-17.90s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 1.5,
+    "f_start": 0,
+    "f_end": 45,
+    "environment_id": "ENV-V02-01",
+    "narration": "Let's suppose you're not feeling well",
+    "on_screen_text": "Let's suppose / you're / not feeling well",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-13"
+    ],
+    "movements": "Estrelas 3D nos cantos superior direito e inferior esquerdo entram em rack focus e rotação lenta contínua; texto surge em 3 tempos com blur-in/fade-in escalonado e sai em blur-out conjunto.",
+    "expressions": "Rack focus cinematográfico evoca sensação leve de mal-estar/tontura em moldura editorial serena.",
+    "transition_out": "Blur-out + fade-out suave (0.25s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 2,
+    "t_start": 1.5,
+    "t_end": 2.65,
+    "f_start": 45,
+    "f_end": 80,
+    "environment_id": "ENV-V02-02",
+    "narration": "and need a doctor.",
+    "on_screen_text": "and need a / Doctor (+ texto fantasma 'Doctor Doctor' ao fundo)",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-02"
+    ],
+    "movements": "Blur-in/fade-in sincronizado do ícone minimalista de médico (com leve scale-in), tipografia frontal e eco fantasma ao fundo; estrela 3D gira lentamente no canto inferior direito.",
+    "expressions": "Silhueta anônima com estetoscópio aciona autoridade médica instantânea; eco tipográfico ao fundo amplifica a urgência.",
+    "transition_out": "Blur-out + fade-out rápido (0.25s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 3,
+    "t_start": 2.65,
+    "t_end": 3.9,
+    "f_start": 80,
+    "f_end": 117,
+    "environment_id": "ENV-V02-03",
+    "narration": "You see two clinics.",
+    "on_screen_text": "you see two / Clinics",
+    "elements": [
+      "OBJ-V02-03",
+      "OBJ-V02-04"
+    ],
+    "movements": "Estreia da marca d'água zig-zag ao fundo; primeiro ícone de clínica surge centralizado e sobe suavemente enquanto o segundo surge abaixo em stagger; 'Clinics' entra em blur-in.",
+    "expressions": "Dois ícones idênticos comunicam neutralidade funcional antes da intervenção do design.",
+    "transition_out": "Blur-out + fade-out para estúdio claro (0.25s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 4,
+    "t_start": 3.9,
+    "t_end": 8.85,
+    "f_start": 117,
+    "f_end": 266,
+    "environment_id": "ENV-V02-03",
+    "narration": "One is bright red with playful fonts. The other is clean white with calm blue text.",
+    "on_screen_text": "one is bright red with / Playful Fonts / the other is clean white with / Calm Blue text",
+    "elements": [
+      "OBJ-V02-03",
+      "OBJ-V02-05",
+      "OBJ-V02-06"
+    ],
+    "movements": "Card 1 (hospital vermelho) entra em fade/scale-in no topo seguido de blur-in em 'Playful Fonts'; aos 6.00s, texto inferior surge, Card 2 (Lréte Hospital) sobe em slide vertical e 'Calm Blue text' entra em blur-in; ambos ficam empilhados para comparação até 8.50s.",
+    "expressions": "Contraste metalinguístico máximo: fonte manuscrita irregular + vermelho gera ruído e informalidade vs. sans-serif azul #328FE5 + branco minimalista que induz calma e confiança.",
+    "transition_out": "Blur-out + fade-out rápido (0.30s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 5,
+    "t_start": 8.85,
+    "t_end": 10.25,
+    "f_start": 266,
+    "f_end": 308,
+    "environment_id": "ENV-V02-02",
+    "narration": "You trust one instantly—",
+    "on_screen_text": "you trust one / Instantly — / TRUSTED",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-03",
+      "OBJ-V02-06",
+      "OBJ-V02-07"
+    ],
+    "movements": "Card do Lréte Hospital retorna ampliado no centro; 'Instantly —' surge em blur-in; selo vermelho 'TRUSTED' irrompe com pop-in elástico com overshoot (~112% -> 100%) no canto inferior direito do card; estrela 3D gira no canto inferior direito.",
+    "expressions": "Impacto de carimbo do selo materializa a rapidez inconsciente da confiança; travessão cria tensão para o corte.",
+    "transition_out": "Corte seco / Hard cut (f=308, diff=41.03)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 6,
+    "t_start": 10.25,
+    "t_end": 11.65,
+    "f_start": 308,
+    "f_end": 350,
+    "environment_id": "ENV-V02-01",
+    "narration": "without a word spoken.",
+    "on_screen_text": "Without a word / Spoken",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-03"
+    ],
+    "movements": "'Without a word' entra seco no corte com par de estrelas 3D metálicas girando nos cantos opostos; 'Spoken' surge em blur-in (10.75s); saída escalonada desfoca estrelas e texto superior antes de 'Spoken'.",
+    "expressions": "Minimalismo absoluto sem imagens reforça o impacto do silêncio verbal.",
+    "transition_out": "Staggered blur-out + fade-out (0.25s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 7,
+    "t_start": 11.65,
+    "t_end": 14.55,
+    "f_start": 350,
+    "f_end": 437,
+    "environment_id": "ENV-V02-03",
+    "narration": "Because your brain reads visuals before logic kicks in.",
+    "on_screen_text": "Because Your / Brian [sic] / read visual [sic] / before logic kicks in.",
+    "elements": [
+      "OBJ-V02-03",
+      "OBJ-V02-08"
+    ],
+    "movements": "Cérebro 3D realista entra em fade-in e executa zoom-in contínuo lentíssimo (~92% -> ~106%) sobrepondo-se levemente ao topo de 'read visual'; textos entram sequencialmente em blur-in de cima para baixo e saem juntos em blur-out até tela off-white limpa.",
+    "expressions": "Aproximação suave cria presença orgânica pulsante; sobreposição física do cérebro sobre o texto ilustra o processamento visual pré-lógico.",
+    "transition_out": "Fade-out suave para estúdio claro (0.35s)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 8,
+    "t_start": 14.55,
+    "t_end": 16.05,
+    "f_start": 437,
+    "f_end": 482,
+    "environment_id": "ENV-V02-01",
+    "narration": "That's visual vocabulary.",
+    "on_screen_text": "that's / Visual / Vocabulary.",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-03"
+    ],
+    "movements": "'that's', 'Visual' e 'Vocabulary.' entram em cascata blur-in com estrela 3D no canto superior direito entrando em foco; hold estável para fixação do conceito.",
+    "expressions": "Hierarquia preto/cinza com ponto final definitivo consagra a tese central do vídeo.",
+    "transition_out": "Wipe/dissolve limpo rápido com breve destaque do zig-zag (f=480)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 9,
+    "t_start": 16.05,
+    "t_end": 17.7,
+    "f_start": 482,
+    "f_end": 531,
+    "environment_id": "ENV-V02-02",
+    "narration": "Design doesn't decorate brands.",
+    "on_screen_text": "Design / doesn't decorate / Brands",
+    "elements": [
+      "OBJ-V02-01",
+      "OBJ-V02-03",
+      "OBJ-V02-09"
+    ],
+    "movements": "'Design' entra firme no topo esquerdo; 'doesn't decorate' entra em blur-in; seta curva desenhada à mão realiza animação draw-on (16.75s-17.00s) apontando para 'Brands' que surge em fade-in; estrela 3D gira no canto inferior direito.",
+    "expressions": "Seta manuscrita acrescenta gesto humano direcional conectando a negação ('doesn't decorate') ao sujeito ('Brands').",
+    "transition_out": "Corte/slide rápido (f=532, diff=58.03)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 10,
+    "t_start": 17.7,
+    "t_end": 20.85,
+    "f_start": 531,
+    "f_end": 626,
+    "environment_id": "ENV-V02-04",
+    "narration": "It sets expectations before a single word is spoken.",
+    "on_screen_text": "it's set [sic] / Expectations / Without single word Spoken. [sic]",
+    "elements": [
+      "OBJ-V02-03",
+      "OBJ-V02-10"
+    ],
+    "movements": "Card de vídeo do Rolls-Royce desliza rapidamente da direita para o centro (17.75s-18.00s); 'Expectations' entra em blur-in; câmera interna orbita lentamente a Spirit of Ecstasy enquanto 'Without single word Spoken.' digita caractere por caractere (19.00s-20.50s).",
+    "expressions": "Estatueta cromada inclinada para frente com asas abertas expressa luxo, fluidez aerodinâmica e prestígio silencioso no pico dramático de contraste do vídeo.",
+    "transition_out": "Slide/cross-cut energético sobreposto pelos blobs amarelo-limão (f=622-630, diff=90.22)."
+  },
+  {
+    "source_video": "V02_visual_vocabulary",
+    "scene_no": 11,
+    "t_start": 20.85,
+    "t_end": 23.63,
+    "f_start": 626,
+    "f_end": 708,
+    "environment_id": "ENV-V02-05",
+    "narration": "For more branding tips, follow Web Rank Studio.",
+    "on_screen_text": "For more / Branding tips / Follow / Web Rank Studio",
+    "elements": [
+      "OBJ-V02-09",
+      "OBJ-V02-11",
+      "OBJ-V02-12",
+      "OBJ-V02-13"
+    ],
+    "movements": "Logo 'W', texto de CTA e blobs amarelo-limão entram em 21.00s; seta curva à mão livre faz draw-on (21.25s-21.50s) apontando para 'Web Rank Studio' que surge em blur-in (21.75s-22.25s); hold estático até 22.75s seguido de fade/blur-out escalonado encerrando na seta translúcida em 23.50s.",
+    "expressions": "Virada cromática para o amarelo-limão vibrante (#D4D927) transforma o tom analítico em energia criativa de marca, com a seta gestual convidando ao follow.",
+    "transition_out": "Staggered blur-out / fade-out para fundo off-white limpo (0.63s)."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 3.33,
+    "f_start": 0,
+    "f_end": 100,
+    "environment_id": "ENV-V03-01",
+    "narration": "You think a personal brand takes years to build.",
+    "on_screen_text": "YEARS TO BUILD",
+    "elements": [
+      "OBJ-V03-01",
+      "OBJ-V03-27",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04"
+    ],
+    "movements": "Motion-blur fade-in of hourglass and Z-interleaved headline; alarm icon draws circular outline; cyan sand flows continuously; hourglass tilts ~28 degrees clockwise from 2.0s to 3.33s.",
+    "expressions": "Tilting hourglass conveys visual skepticism and breaks the rigid notion of slow passive waiting.",
+    "transition_out": "Horizontal bright scanline wipe + upward push reveal of 3D calendar."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 2,
+    "t_start": 3.33,
+    "t_end": 6.67,
+    "f_start": 100,
+    "f_end": 200,
+    "environment_id": "ENV-V03-01",
+    "narration": "90 days is enough, if you follow the right order.",
+    "on_screen_text": "NINETY DAYS",
+    "elements": [
+      "OBJ-V03-02",
+      "OBJ-V03-03",
+      "TYP-V03-02",
+      "TYP-V03-03",
+      "TYP-V03-04"
+    ],
+    "movements": "3D desk calendar rises from scanline and flips pages rapidly in organic curves revealing glowing cyan numbers; progress bar fills 0-100%; two cyan checkmark badges pop in elastically.",
+    "expressions": "Ordered rhythmic cadence and dual checkmarks communicate structured, achievable momentum.",
+    "transition_out": "Diagonal full-frame solid cyan wipe (#3CD5CD) sweeping across frame (6.67s-7.00s)."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 3,
+    "t_start": 6.67,
+    "t_end": 10.67,
+    "f_start": 200,
+    "f_end": 320,
+    "environment_id": "ENV-V03-02",
+    "narration": "Most people start posting before they know who they help...",
+    "on_screen_text": "BEFORE THEY KNOW",
+    "elements": [
+      "OBJ-V03-04",
+      "OBJ-V03-05",
+      "OBJ-V03-06",
+      "TYP-V03-01",
+      "TYP-V03-02"
+    ],
+    "movements": "Upper grid illuminates briefly in cyan; 3D smartphone floats with continuous concentric radar pulse; floating UI post card flips out right; two-layer halftone crowd rises in parallax from bottom; phone zooms out into depth at end.",
+    "expressions": "EXP-V03-01: Anonymous faceless halftone audience looking up passively toward unguided social broadcast, flanked by questioning cyan '?' symbols.",
+    "transition_out": "Rapid smartphone scale-down + cross-dissolve into Scene 4."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 4,
+    "t_start": 10.67,
+    "t_end": 13.67,
+    "f_start": 320,
+    "f_end": 410,
+    "environment_id": "ENV-V03-03",
+    "narration": "...so nobody knows what they're famous for.",
+    "on_screen_text": "NOBODY KNOWS (plus angled side 'KNOWS')",
+    "elements": [
+      "OBJ-V03-07",
+      "OBJ-V03-27",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04"
+    ],
+    "movements": "Isometric diamond platform and faceless PNG-checkerboard bust fade/scale in cleanly; blank glowing badge pulses softly; subtle hover of '?' icon.",
+    "expressions": "EXP-V03-02: Missing face filled with PNG transparency grid holding a luminous empty ID card starkly dramatizes brand invisibility.",
+    "transition_out": "Fast horizontal push wipe sliding entire scene left with trailing cyan square."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 5,
+    "t_start": 13.67,
+    "t_end": 19.0,
+    "f_start": 410,
+    "f_end": 570,
+    "environment_id": "ENV-V03-01",
+    "narration": "First, say it. 'I help this person with this thing, this way.'",
+    "on_screen_text": "I HELP / I HELP / I HELP",
+    "elements": [
+      "OBJ-V03-08",
+      "OBJ-V03-09",
+      "TYP-V03-04"
+    ],
+    "movements": "3D glassmorphism acrylic badge spins in from profile along Y-axis; cyan cursor glides in and clicks top slot with radial burst; three neon 'I HELP' buttons pop in sequentially; diagonal specular light sweep crosses glass; plaque scales down.",
+    "expressions": "EXP-V03-03: Intentional cursor click activates clear positioning statements on the formerly blank badge.",
+    "transition_out": "Scale-down of glass plaque combined with rapid white kinetic typography flash sweeping across upper frame."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 6,
+    "t_start": 19.0,
+    "t_end": 25.0,
+    "f_start": 570,
+    "f_end": 750,
+    "environment_id": "ENV-V03-01",
+    "narration": "Then build your niche like a bullseye: one tight center, wider rings outside.",
+    "on_screen_text": "LIKE A BULLSEYE",
+    "elements": [
+      "OBJ-V03-10",
+      "OBJ-V03-11",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04",
+      "TYP-V03-05"
+    ],
+    "movements": "Metallic 3D target rises as dart strikes center with micro-shake, warm core bloom, and flying cyan shards; 'BULLSEYE' animates in per-character wave; turbulent cyan shockwaves pulse around rim.",
+    "expressions": "Laser-focused dart strike followed by radiating energy rings visualizes pinpoint niche clarity expanding outward.",
+    "transition_out": "Expanding concentric thick white rings zoom explosively from bullseye center as iris wipe into Scene 7."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 7,
+    "t_start": 25.0,
+    "t_end": 29.33,
+    "f_start": 750,
+    "f_end": 880,
+    "environment_id": "ENV-V03-01",
+    "narration": "Pick one contrarian belief and one repeatable visual style.",
+    "on_screen_text": "CONTRARIAN BELIEF",
+    "elements": [
+      "OBJ-V03-12",
+      "OBJ-V03-13",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04"
+    ],
+    "movements": "Revealed inside opening ring iris; translucent cyan glass knight dives downward with blur, leaps in a high tilted chess arc, and lands firmly in foreground as divergent cyan V-arrow draws top-left.",
+    "expressions": "EXP-V03-04: Non-linear leap of luminous crystal knight against rigid matte-white row embodies contrarian distinctiveness.",
+    "transition_out": "Quick motion-blur fade-out to dark grid."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 8,
+    "t_start": 29.33,
+    "t_end": 34.0,
+    "f_start": 880,
+    "f_end": 1020,
+    "environment_id": "ENV-V03-01",
+    "narration": "From day 4 to 60, you publish and test relentlessly.",
+    "on_screen_text": "PUBLISH AND TEST",
+    "elements": [
+      "OBJ-V03-14",
+      "OBJ-V03-15",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-03",
+      "TYP-V03-04"
+    ],
+    "movements": "3D chrome stopwatch scales up with fast ticking hand; 'TEST' cyan box tilts into level; white cursor clicks Play button; Erlenmeyer flask bubbles with sparkles; 5-6 talking-head videos orbit continuously in true 3D depth.",
+    "expressions": "EXP-V03-05: Real creators speaking naturally inside orbiting video windows bring human energy to relentless testing.",
+    "transition_out": "Camera zoom fly-through straight through stopwatch dial scattering orbiting videos toward screen edges."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 9,
+    "t_start": 34.0,
+    "t_end": 39.0,
+    "f_start": 1020,
+    "f_end": 1170,
+    "environment_id": "ENV-V03-01",
+    "narration": "Aim for about 50 videos, mixing topics, formats, and layouts.",
+    "on_screen_text": "FIFTY VIDEOS",
+    "elements": [
+      "OBJ-V03-16",
+      "OBJ-V03-27",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04"
+    ],
+    "movements": "Scattered videos converge into curved 3D card stack; rapid domino card-flips ripple front-to-back; Play icon morphs into rapidly cycling numeric ring counter (113-156); front cyan card catches star flare while small 3D cube rotates.",
+    "expressions": "EXP-V03-05: Diverse real talking heads, interviews, and layouts flashing through flipped cards showcase creative variety at scale.",
+    "transition_out": "Radial 3D vortex explosion flinging all video cards outward to reveal Scene 10 podium."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 10,
+    "t_start": 39.0,
+    "t_end": 42.67,
+    "f_start": 1170,
+    "f_end": 1280,
+    "environment_id": "ENV-V03-03",
+    "narration": "From day 61, you find the three to five winners.",
+    "on_screen_text": "FIND THE WINNERS",
+    "elements": [
+      "OBJ-V03-17",
+      "OBJ-V03-27",
+      "TYP-V03-02"
+    ],
+    "movements": "Isometric podium rises with spring-damped bounce on glowing cyan coils; neon hero cube illuminates stage; star lens flare glints atop silver trophy at 41.0s-41.33s; floating magnifier and chat UI hover gently.",
+    "expressions": "Translucent audience silhouettes facing the gleaming trophy podium convey validation, clarity, and triumph.",
+    "transition_out": "Full-stage vertical gravity drop-out leaving clean grid breathing room for 20 frames."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 11,
+    "t_start": 42.67,
+    "t_end": 47.67,
+    "f_start": 1280,
+    "f_end": 1430,
+    "environment_id": "ENV-V03-01",
+    "narration": "Keep what performs, attracts your audience, and you enjoy making.",
+    "on_screen_text": "KEEP WHAT PERFORMS",
+    "elements": [
+      "OBJ-V03-18",
+      "OBJ-V03-19",
+      "TYP-V03-02",
+      "TYP-V03-03"
+    ],
+    "movements": "Three frosted-glass circles glide inward to form Venn diagram; center glows cyan and black checkmark pops in; 'PERFORMS' waves in per letter; 3D metallic heart coin spins 360 degrees with sparkles (45.0s); diagonal light sweep glides across glass; circles collapse into single glowing orb.",
+    "expressions": "Harmonious convergence of glass circles and sparkling heart flip evoke joyful alignment between metrics, audience love, and creator enjoyment.",
+    "transition_out": "Three Venn discs collapse into one luminous glass orb dissolving into Scene 12."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 12,
+    "t_start": 47.67,
+    "t_end": 52.0,
+    "f_start": 1430,
+    "f_end": 1560,
+    "environment_id": "ENV-V03-01",
+    "narration": "Cut everything else, then repeat the winners every week.",
+    "on_screen_text": "CUT EVERYTHING ELSE",
+    "elements": [
+      "OBJ-V03-20",
+      "OBJ-V03-21",
+      "OBJ-V03-22",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-04"
+    ],
+    "movements": "3D steel scissors snap cleanly shut severing grayscale video clips that tumble down with gravity; cyan loop icon spins continuously; scissors retract left while glowing cyan winning folder glides right alongside spinning loop.",
+    "expressions": "EXP-V03-06: Decisive metallic snip expresses ruthless editorial focus; continuous spinning loop symbolizes weekly consistency.",
+    "transition_out": "Vertical dark slit/curtain wipe sweeping right-to-left (51.67s-52.00s)."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 13,
+    "t_start": 52.0,
+    "t_end": 55.0,
+    "f_start": 1560,
+    "f_end": 1650,
+    "environment_id": "ENV-V03-01",
+    "narration": "Your brand isn't what you plan...",
+    "on_screen_text": "ISN'T WHAT YOU PLAN",
+    "elements": [
+      "OBJ-V03-23",
+      "OBJ-V03-24",
+      "OBJ-V03-27",
+      "TYP-V03-01",
+      "TYP-V03-02",
+      "TYP-V03-05"
+    ],
+    "movements": "Folded white paper unfolds swiftly in 3D into creased blue architectural blueprint as cyan chalk marker rolls away; blurred scattered background letters ('I e W tf F we') fade in behind; blueprint flies rapidly upward off-screen.",
+    "expressions": "Unfolding and letting the rigid blueprint fly away builds reflective anticipation toward the human truth of branding.",
+    "transition_out": "Upward fly-out of blueprint sheet + smooth cross-dissolve over scattered letters into Scene 14."
+  },
+  {
+    "source_video": "V03_ninety_days_brand",
+    "scene_no": 14,
+    "t_start": 55.0,
+    "t_end": 58.43,
+    "f_start": 1650,
+    "f_end": 1753,
+    "environment_id": "ENV-V03-04",
+    "narration": "...it's what people remember you for.",
+    "on_screen_text": "PEOPLE REMEMBER",
+    "elements": [
+      "OBJ-V03-25",
+      "OBJ-V03-26",
+      "TYP-V03-01",
+      "TYP-V03-03",
+      "TYP-V03-04"
+    ],
+    "movements": "Bright white-cyan isometric platform and halftone human side-profile dissolve in; radial cyan sunburst rays burst from mind (55.33s) and condense into pulsing cyan brain orb; exponential infinite camera zoom dives straight into the glowing orb until it fills the frame.",
+    "expressions": "EXP-V03-07: Serene, thoughtful human profile illuminated from within completes the emotional arc from faceless anonymity to unforgettable mental presence.",
+    "transition_out": "Full-frame glowing emerald-cyan orb hold to final cut at 58.43s."
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 0.4,
+    "f_start": 0,
+    "f_end": 12,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Arianet Internet solutions | Create Be Inspire Nexa.Inc.co | © Copyright 2025 NEXA Inc. All Rights Reserved.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02"
+    ],
+    "movements": "Canvas branco estático de pré-roll estabelecendo a moldura HUD de 4 cantos.",
+    "expressions": "Silêncio visual minimalista preparando o primeiro golpe rítmico.",
+    "transition_out": "Hard cut / pop-in tipográfico em 0.40s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 2,
+    "t_start": 0.4,
+    "t_end": 2.2,
+    "f_start": 12,
+    "f_end": 66,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed -> Is -> Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02"
+    ],
+    "movements": "Troca seca em staccato de palavras centralizadas no beat: 'Speed' (0.40s), 'Is' (0.80s) e 'Life.' (1.40s).",
+    "expressions": "Ritmo declarativo seco e assertivo de identidade suíça.",
+    "transition_out": "Hard cut no beat para frase unificada em 2.20s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 3,
+    "t_start": 2.2,
+    "t_end": 3.0,
+    "f_start": 66,
+    "f_end": 90,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed Is Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02"
+    ],
+    "movements": "Hold estável de 24 frames no lockup completo centralizado.",
+    "expressions": "Respiração de autoridade e tensão antes da abertura mecânica.",
+    "transition_out": "Split tipográfico horizontal em 3.00s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 4,
+    "t_start": 3.0,
+    "t_end": 4.2,
+    "f_start": 90,
+    "f_end": 126,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed [Manrope / Haass / unica | Red / Black / Gray / Gray Light / White] Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-03"
+    ],
+    "movements": "'Speed' e 'Life.' se afastam lateralmente enquanto o card de Brand Guidelines expande no centro e desdobra em acordeão suas fontes e barras de paleta HEX/RGB.",
+    "expressions": "Precisão de design system, rigor editorial e clareza técnica.",
+    "transition_out": "Slide horizontal do carrossel para a esquerda em 4.20s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 5,
+    "t_start": 4.2,
+    "t_end": 5.8,
+    "f_start": 126,
+    "f_end": 174,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed [Carrossel: Brand Guidelines | Every second counts. So does your connection. | Dark Tech Card] Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-03",
+      "OBJ-V04-04",
+      "OBJ-V04-05",
+      "OBJ-V04-06"
+    ],
+    "movements": "Carrossel horizontal com parallax de escala desliza o Poster 3D para o centro (4.40s–5.60s), culminando em zoom-in acelerado (5.60s–5.80s) que empurra 'Speed' e 'Life.' para fora das bordas.",
+    "expressions": "Dinâmica fluida de navegação tátil seguida de mergulho imersivo.",
+    "transition_out": "Zoom-in match-cut contínuo para tela cheia em 5.80s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 6,
+    "t_start": 5.8,
+    "t_end": 6.6,
+    "f_start": 174,
+    "f_end": 198,
+    "environment_id": "ENV-V04-02",
+    "narration": "",
+    "on_screen_text": "We are Arianet | Arianet | Every second counts. So does your connection.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-04",
+      "OBJ-V04-05"
+    ],
+    "movements": "Assentamento final do zoom-in no poster vermelho-branco com leve flutuação 3D do logo glossy e dos 4 ícones de aplicativos orbitando (Apple Music, WhatsApp, Gmail, Windows).",
+    "expressions": "Energia conectiva centrada na marca como hub de ecossistema digital.",
+    "transition_out": "Hard cut explosivo no beat (diff=160.86) em 6.60s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 7,
+    "t_start": 6.6,
+    "t_end": 7.4,
+    "f_start": 198,
+    "f_end": 222,
+    "environment_id": "ENV-V04-03",
+    "narration": "",
+    "on_screen_text": "21:07 | From Arianet24 | Special offer — 20% Off on 5G SIM Cards Now",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-07",
+      "OBJ-V04-08"
+    ],
+    "movements": "Micro-movimento live-action dos dois modelos humanos enquanto a notificação glassmorphism faz pop-in e revela progressivamente o texto da oferta 5G.",
+    "expressions": "Contraste complementar: homem grisalho focado/sério olhando para a oferta à esquerda e mulher de capuz vermelho sorrindo calorosamente para a câmera com celular nas mãos à direita.",
+    "transition_out": "Hard cut no beat (diff=93.15) em 7.40s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 8,
+    "t_start": 7.4,
+    "t_end": 8.2,
+    "f_start": 222,
+    "f_end": 246,
+    "environment_id": "ENV-V04-04",
+    "narration": "",
+    "on_screen_text": "arianet24.com @arianet | Arianet & Tech Solutions | Speed Is Life. | Solution design is the process of defining how a system or application will meet the requirements and objectives of a business problem...",
+    "elements": [
+      "OBJ-V04-02",
+      "OBJ-V04-09",
+      "OBJ-V04-10"
+    ],
+    "movements": "Light trails vermelhos em alta velocidade correndo na metade superior; reveal palavra por palavra de 'Arianet & Tech Solutions'; solidificação de opacidade em 'Speed Is Life.' sobre o vidro estriado inferior.",
+    "expressions": "Velocidade tecnológica pura combinada com rigor arquitetural editorial.",
+    "transition_out": "Hard cut no beat (diff=97.37) em 8.20s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 9,
+    "t_start": 8.2,
+    "t_end": 9.2,
+    "f_start": 246,
+    "f_end": 276,
+    "environment_id": "ENV-V04-05",
+    "narration": "",
+    "on_screen_text": "Speed Is Life. | Distances disappear when you have the right connection. Arianet SIM opens the gateway to opportunities, people, and ideas near and far. | 9:41 | Arianet App in progress | Updated — Arianet App Is Updated | Update complete. Connection is stable. [OK] [Settings]",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-11"
+    ],
+    "movements": "Fade-in do título e subtítulo no topo enquanto a Dynamic Island do iPhone frontal expande fluidamente de pill preta para card completo com mensagem de estabilidade e botões 'OK' e 'Settings'.",
+    "expressions": "Fluidez instantânea de software premium e confiança de conexão estável.",
+    "transition_out": "Hard cut no beat (diff=46.02) em 9.20s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 10,
+    "t_start": 9.2,
+    "t_end": 10.0,
+    "f_start": 276,
+    "f_end": 300,
+    "environment_id": "ENV-V04-06",
+    "narration": "",
+    "on_screen_text": "Smart Speed, Smart Life | Speed Is Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-12"
+    ],
+    "movements": "Rotação sutil e firme de pulso da mão humana segurando o smartphone em diagonal enquanto 'Smart / Speed, / Smart Life' aparece em staccato no canto superior esquerdo.",
+    "expressions": "Postura firme, ergonômica e segura da mão — comunica controle tátil e poder de conectividade móvel.",
+    "transition_out": "Hard cut no beat (diff=61.42) em 10.00s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 11,
+    "t_start": 10.0,
+    "t_end": 11.0,
+    "f_start": 300,
+    "f_end": 330,
+    "environment_id": "ENV-V04-07",
+    "narration": "",
+    "on_screen_text": "A Smart SIM, Endless Speed | arianet24.com @arianet",
+    "elements": [
+      "OBJ-V04-13"
+    ],
+    "movements": "Rotação e slide 3D contínuo em parallax dos cartões SIM vermelho e preto sobre fundo negro absoluto, acompanhado de reveal tipo digitação do texto no topo esquerdo.",
+    "expressions": "Sofisticação minimalista de hardware de alta performance.",
+    "transition_out": "Hard cut no beat (diff=107.13) em 11.00s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 12,
+    "t_start": 11.0,
+    "t_end": 12.2,
+    "f_start": 330,
+    "f_end": 366,
+    "environment_id": "ENV-V04-08",
+    "narration": "",
+    "on_screen_text": "Arianet24.com | Smart Speed, Smart Life | 347 Likes",
+    "elements": [
+      "OBJ-V04-02",
+      "OBJ-V04-14",
+      "OBJ-V04-15",
+      "OBJ-V04-16"
+    ],
+    "movements": "Reveal progressivo de 'Smart Speed, Smart Life' sobre o roteador Wi-Fi de 4 antenas enquanto uma explosão vertical de corações vermelhos sobe a partir do ícone de like; finaliza com flash cut laranja-branco em 12.00s.",
+    "expressions": "Euforia cinética de engajamento social (explosão de curtidas) validando o produto.",
+    "transition_out": "Flash cut / light leak laranja-branco (12.00s–12.20s)"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 13,
+    "t_start": 12.2,
+    "t_end": 16.0,
+    "f_start": 366,
+    "f_end": 480,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed [Carrossel: Light Trails / Arianet & Tech Solutions | Retrato Editorial Feminino / Every second counts. | Poster Roteador] Life.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02",
+      "OBJ-V04-09",
+      "OBJ-V04-10",
+      "OBJ-V04-17"
+    ],
+    "movements": "Retorno ao canvas branco com carrossel horizontal entre 'Speed' e 'Life.': exibe o mini-poster animado de light trails (12.20s–13.00s), dá foco central ao poster editorial vermelho-escuro com retrato feminino (13.00s–14.40s), mostra tríade de posters (14.60s–15.40s) e colapsa tudo ao centro enquanto 'Speed' e 'Life.' fecham (15.40s–16.00s).",
+    "expressions": "Expressão serena, elegante e contemporânea da modelo de capuz vermelho olhando para o smartphone no poster editorial central.",
+    "transition_out": "Match-cut cinético de fechamento tipográfico em 16.00s"
+  },
+  {
+    "source_video": "V04_arianet_speed",
+    "scene_no": 14,
+    "t_start": 16.0,
+    "t_end": 17.67,
+    "f_start": 480,
+    "f_end": 530,
+    "environment_id": "ENV-V04-01",
+    "narration": "",
+    "on_screen_text": "Speed Is Life. | Arianet Internet solutions | Create Be Inspire Nexa.Inc.co | © Copyright 2025 NEXA Inc. All Rights Reserved.",
+    "elements": [
+      "OBJ-V04-01",
+      "OBJ-V04-02"
+    ],
+    "movements": "Recomposição simétrica exata de 'Speed Is Life.' no centro (16.00s–16.20s), hold estático (16.20s–16.60s), fade-out suave do texto (16.80s–17.00s) e escurecimento uniforme de tela cheia (#CACACA -> #656565 -> fim) até 17.67s.",
+    "expressions": "Fechamento limpo, simétrico e memorável devolvendo calma visual após a rajada de velocidade.",
+    "transition_out": "Fade-out final para encerramento (17.67s)"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 1.37,
+    "f_start": 0,
+    "f_end": 41,
+    "environment_id": "ENV-V05-01",
+    "narration": "Getting good at editing",
+    "on_screen_text": "getting good / at editing",
+    "elements": [
+      "OBJ-V05-01",
+      "OBJ-V05-02",
+      "OBJ-V05-03"
+    ],
+    "movements": "Opening zoom-out/tilt-down reveal (0.00s-0.40s), gentle drift during word-by-word reveal, continuous horizontal whip-pan right into Scene 2",
+    "expressions": "EXP-V05-01: Suited man bent ~45° under massive rock, head down, mechanically typing at retro CRT computer (exhaustion/heavy grind)",
+    "transition_out": "Continuous horizontal whip-pan across infinite poster wall"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 2,
+    "t_start": 1.37,
+    "t_end": 2.97,
+    "f_start": 41,
+    "f_end": 89,
+    "environment_id": "ENV-V05-01",
+    "narration": "is not just about the skills.",
+    "on_screen_text": "it's not about / the skills (+ giant blurred 'SKILLS' bottom ticker)",
+    "elements": [
+      "OBJ-V05-04",
+      "OBJ-V05-02",
+      "OBJ-V05-03"
+    ],
+    "movements": "Horizontal pan ease-out arrival, giant blurred 'SKILLS' scrolls across bottom, flashing white glitch squares (1.80s-2.40s), vertical overshoot lift at 2.80s",
+    "expressions": "No human face — clinical anatomical brain acts as cold visual metaphor for pure technical skill",
+    "transition_out": "Abrupt high-contrast hard cut to pure black void"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 3,
+    "t_start": 3.0,
+    "t_end": 4.37,
+    "f_start": 90,
+    "f_end": 131,
+    "environment_id": "ENV-V05-02",
+    "narration": "It's about how you absorb",
+    "on_screen_text": "it's about how / you absorb",
+    "elements": [
+      "OBJ-V05-05"
+    ],
+    "movements": "Monochrome Earth rises from bottom-left with gentle cosmic parallax; white text brightens word-by-word and zooms in at 4.00s-4.20s as planetary edges recede",
+    "expressions": "Abstract cosmic scale — visual breath shifting focus inward to perception",
+    "transition_out": "Explosive luminance hard cut to bright spotlight scene (diff=143.72)"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 4,
+    "t_start": 4.4,
+    "t_end": 5.77,
+    "f_start": 132,
+    "f_end": 173,
+    "environment_id": "ENV-V05-03",
+    "narration": "the things you see,",
+    "on_screen_text": "the thing you see",
+    "elements": [
+      "OBJ-V05-06",
+      "OBJ-V05-03"
+    ],
+    "movements": "Continuous hypnotic slow dolly-in toward the monolith and solitary silhouette; black text fades in word-by-word above head and cleanly fades out at 5.60s",
+    "expressions": "EXP-V05-02: Solitary upright silhouette seen from behind atop monolith with long diagonal shadow (deep silent contemplation)",
+    "transition_out": "Percussive cut to shaded Breaking Bad cinema poster"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 5,
+    "t_start": 5.8,
+    "t_end": 7.1,
+    "f_start": 174,
+    "f_end": 213,
+    "environment_id": "ENV-V05-04",
+    "narration": "either in movies",
+    "on_screen_text": "either / in movies (+ DOLBY STEREO & VHS-073)",
+    "elements": [
+      "OBJ-V05-07",
+      "OBJ-V05-08",
+      "OBJ-V05-02",
+      "OBJ-V05-03"
+    ],
+    "movements": "3-plane horizontal parallax drift separating crimson circle, Jesse, and Walter; accelerates into continuous horizontal whip-pan right at 7.00s",
+    "expressions": "EXP-V05-03 (Walter White stern furrowed glare) & EXP-V05-04 (Jesse Pinkman guarded sidelong tension)",
+    "transition_out": "Continuous horizontal whip-pan across shaded poster wall"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 6,
+    "t_start": 7.1,
+    "t_end": 8.77,
+    "f_start": 213,
+    "f_end": 263,
+    "environment_id": "ENV-V05-04",
+    "narration": "or in animated films.",
+    "on_screen_text": "or animated / films (+ poster credits & hashtags)",
+    "elements": [
+      "OBJ-V05-09",
+      "OBJ-V05-02",
+      "OBJ-V05-03"
+    ],
+    "movements": "Fluid horizontal pan arrival revealing Nick Wilde first (7.20s) then uncovering Judy Hopps hugging him (7.40s-7.80s), continuing with gentle parallax drift and brightening center light",
+    "expressions": "EXP-V05-05 (Nick Wilde confident sly smirk) & EXP-V05-06 (Judy Hopps eyes-closed euphoric open grin and tight hug)",
+    "transition_out": "Hard cut to pure black CCTV surveillance void (diff=100.29)"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 7,
+    "t_start": 8.8,
+    "t_end": 10.57,
+    "f_start": 264,
+    "f_end": 317,
+    "environment_id": "ENV-V05-05",
+    "narration": "Studying the work of other people",
+    "on_screen_text": "studying the / the work (8.80s-9.37s) -> of other / people (9.40s-10.57s) + DISCOVER badge",
+    "elements": [
+      "OBJ-V05-10",
+      "OBJ-V05-11"
+    ],
+    "movements": "Sub-scene 7A: multi-camera CCTV pole slides upward from bottom edge; internal cut at 9.40s to Sub-scene 7B: diagonal close-up CCTV pair pans and pushes up-left, physically occluding 'people'",
+    "expressions": "Mechanical surveillance gaze — multiple camera lenses personifying active analytical observation",
+    "transition_out": "Hard cut within black void to futuristic cyborg profile"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 8,
+    "t_start": 10.6,
+    "t_end": 12.97,
+    "f_start": 318,
+    "f_end": 389,
+    "environment_id": "ENV-V05-06",
+    "narration": "and implementing it in your own ideas.",
+    "on_screen_text": "and / implementing it (10.60s-11.60s) -> in your own / ideas (11.80s-12.97s) + giant gray background 'implementing'",
+    "elements": [
+      "OBJ-V05-12",
+      "OBJ-V05-13"
+    ],
+    "movements": "Cyborg slides in from right over fast-scrolling giant background text; dynamic lateral pan + zoom-in close-up (11.40s-12.20s) frames her visor on left while 'ideas' brightens in right negative space",
+    "expressions": "EXP-V05-07: Serene, focused human profile inside clear helmet gazing directly forward toward 'in your own ideas'",
+    "transition_out": "Clean hard cut synced to musical climax"
+  },
+  {
+    "source_video": "V05_miracle_studios",
+    "scene_no": 9,
+    "t_start": 13.0,
+    "t_end": 15.1,
+    "f_start": 390,
+    "f_end": 453,
+    "environment_id": "ENV-V05-07",
+    "narration": "",
+    "on_screen_text": "miracle studios",
+    "elements": [
+      "OBJ-V05-14"
+    ],
+    "movements": "Smooth ease-out scale-down (zoom-out) from 13.00s to 14.00s, followed by completely static hold until 15.10s",
+    "expressions": "Minimalist brand restraint — calm visual silence letting the cinematic chord decay",
+    "transition_out": "End of video"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 0.9,
+    "f_start": 0,
+    "f_end": 27,
+    "environment_id": "ENV-V06-01",
+    "narration": "Ever wondered",
+    "on_screen_text": "EVER WONDERED? | @alee.gfx_",
+    "elements": [
+      "OBJ-V06-01",
+      "OBJ-V06-02",
+      "OBJ-V06-03",
+      "OBJ-V06-04",
+      "OBJ-V06-24"
+    ],
+    "movements": "Blur/fade-in do cérebro halftone + faixa roxa; órbitas tracejadas com 4 planetas pretos dão scale-in e rotacionam no eixo Z; em 0.75s cérebro e órbitas saem deixando o círculo roxo sólido centralizado como pivô.",
+    "expressions": "Não aplicável (metáfora cognitiva abstrata).",
+    "transition_out": "Corte pivô circular abrindo em zoom-out explosivo para a Cena 2"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 2,
+    "t_start": 0.9,
+    "t_end": 1.55,
+    "f_start": 27,
+    "f_end": 47,
+    "environment_id": "ENV-V06-01",
+    "narration": "why some brands",
+    "on_screen_text": "SOME BRANDS",
+    "elements": [
+      "OBJ-V06-05",
+      "OBJ-V06-06",
+      "OBJ-V06-07",
+      "OBJ-V06-08",
+      "OBJ-V06-09"
+    ],
+    "movements": "Zoom-out elástico explosivo do grid 2x2 de cards roxos com produtos recortados extravasando as bordas (Nike, Apple iPhone, Sony, McDonald's); saída em dissolve escalonado em 1.50s.",
+    "expressions": "Não aplicável.",
+    "transition_out": "Dissolve rápido para branco puro"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 3,
+    "t_start": 1.55,
+    "t_end": 3.05,
+    "f_start": 47,
+    "f_end": 92,
+    "environment_id": "ENV-V06-02",
+    "narration": "just stick in your mind?",
+    "on_screen_text": "stick in your mind? (com ghost echo gigante 'stick / your' atrás)",
+    "elements": [
+      "OBJ-V06-10"
+    ],
+    "movements": "Fade-in + leve scale-up do cérebro 3D rosa realista e da tipografia serif itálico sobre o grid pontilhado; micro-flutuação orgânica até limpeza total em 3.00s (flash branco de 2 frames).",
+    "expressions": "Não aplicável.",
+    "transition_out": "Flash de grid branco limpo seguido de smash cut para fundo roxo saturado"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 4,
+    "t_start": 3.05,
+    "t_end": 4.2,
+    "f_start": 92,
+    "f_end": 126,
+    "environment_id": "ENV-V06-03",
+    "narration": "It's no accident.",
+    "on_screen_text": "it's no Accident | CAUTION WET FLOOR",
+    "elements": [
+      "OBJ-V06-11",
+      "OBJ-V06-12",
+      "OBJ-V06-13"
+    ],
+    "movements": "Smash cut direto no pico da ação da personagem escorregando sobre o fundo roxo com raios brancos no canto superior direito; micro-oscilação sutil de sustentação.",
+    "expressions": "EXP-V06-01: Expressão de susto/choque cômico e linguagem corporal extrema de queda no ar (braços e pernas lançados, bolsa caramelo voando).",
+    "transition_out": "Entrada dos dois globos oculares 3D já sobre o fundo roxo clareando rapidamente para branco"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 5,
+    "t_start": 4.2,
+    "t_end": 6.1,
+    "f_start": 126,
+    "f_end": 183,
+    "environment_id": "ENV-V06-02",
+    "narration": "It's the power of motion design.",
+    "on_screen_text": "Motion Design (com ghost echo gigante 'Motion Design' atrás)",
+    "elements": [
+      "OBJ-V06-14",
+      "OBJ-V06-15"
+    ],
+    "movements": "Fundo vira branco com grid pontilhado central enquanto os olhos 3D (pequeno topo-esq e gigante direita) se posicionam; 'Motion Design' entra em blur/fade-in; cursor roxo sobe e clica em 'Design' em ~5.20s.",
+    "expressions": "EXP-V06-02: Olhar hipnótico e atento — as íris roxas rotacionam sutilmente focando no texto e no clique do cursor.",
+    "transition_out": "Corte/deslize rápido para a composição vertical de máscaras"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 6,
+    "t_start": 6.1,
+    "t_end": 6.65,
+    "f_start": 183,
+    "f_end": 200,
+    "environment_id": "ENV-V06-02",
+    "narration": "Motion brings",
+    "on_screen_text": "Motion bring (vertical rotacionado -90°)",
+    "elements": [
+      "OBJ-V06-16"
+    ],
+    "movements": "Snap-in instantâneo das 3 máscaras teatrais 3D roxas nos cantos opostos e do texto vertical -90° mantidos em freeze beat curto de alto impacto.",
+    "expressions": "EXP-V06-03: Contraste explícito entre máscaras de Comédia (sorriso aberto alegre) e Tragédia (sobrancelhas caídas e boca melancólica).",
+    "transition_out": "Corte seco para o fundo creme vintage da TV retrô"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 7,
+    "t_start": 6.65,
+    "t_end": 8.45,
+    "f_start": 200,
+    "f_end": 254,
+    "environment_id": "ENV-V06-04",
+    "narration": "feeling to your story.",
+    "on_screen_text": "Feelings to your Story | Born in Rome (na tela da TV)",
+    "elements": [
+      "OBJ-V06-17",
+      "OBJ-V06-18"
+    ],
+    "movements": "Revelação escalonada em 3 tempos ('Feelings' → 'to your' → 'Story' com motion blur); montagem rápida de clipes cinematográficos dentro da TV retrô vermelha; em 8.25s um círculo roxo nasce no centro da tela CRT e expande em wipe circular full-screen.",
+    "expressions": "Storytelling emocional indireto via cinema vintage e cortes quentes na tela CRT.",
+    "transition_out": "Iris wipe circular roxo (#751AA8) expandindo de dentro da TV até cobrir 100% da tela"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 8,
+    "t_start": 8.45,
+    "t_end": 10.85,
+    "f_start": 254,
+    "f_end": 326,
+    "environment_id": "ENV-V06-05",
+    "narration": "Animated text captures eyes instantly.",
+    "on_screen_text": "Animated text Captures Eyes instantly",
+    "elements": [
+      "OBJ-V06-13",
+      "OBJ-V06-19"
+    ],
+    "movements": "'Animated' surge no centro e sobe; olho 3D P&B faz fade-in e 'text' surge atrás dele; todo o bloco sobe para revelar 'Captures Eyes instantly' em escalas variadas enquanto o olho rotaciona.",
+    "expressions": "EXP-V06-04: Globo ocular 3D P&B alerta, girando a pupila/íris para rastrear o texto animado em tempo real.",
+    "transition_out": "Crossfade suave via véu lavanda (#A260C4) para o fundo branco da Cena 9"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 9,
+    "t_start": 10.85,
+    "t_end": 14.65,
+    "f_start": 326,
+    "f_end": 440,
+    "environment_id": "ENV-V06-01",
+    "narration": "Visual metaphors make complicated concepts clear silently.",
+    "on_screen_text": "Visual metaphors | make complicated concepts clear",
+    "elements": [
+      "OBJ-V06-20"
+    ],
+    "movements": "Crossfade-in do título e do card vertical escuro com drop shadow; vídeo interno de gráfico 3D neon azul sobe continuamente formando picos luminosos; legenda inferior entra com blur-in em 11.75s; leve push-in do card em 14.25s–14.50s.",
+    "expressions": "Não aplicável (clareza silenciosa e ascensão analítica).",
+    "transition_out": "Corte seco para a composição da coluna coríntia"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 10,
+    "t_start": 14.65,
+    "t_end": 16.15,
+    "f_start": 440,
+    "f_end": 485,
+    "environment_id": "ENV-V06-06",
+    "narration": "This isn't decoration.",
+    "on_screen_text": "this isn't Decoration",
+    "elements": [
+      "OBJ-V06-21",
+      "OBJ-V06-22"
+    ],
+    "movements": "'this isn't' surge primeiro sobre fundo branco + faixa roxa inferior; coluna grega coríntia desliza de baixo para cima enquanto 'Decoration' entra com blur-in; diamante 3D facetado surge em 15.20s flutuando sobre o capitel.",
+    "expressions": "Não aplicável (metáfora arquitetônica de luxo/ornamento).",
+    "transition_out": "Corte seco para fundo roxo saturado"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 11,
+    "t_start": 16.15,
+    "t_end": 17.95,
+    "f_start": 485,
+    "f_end": 539,
+    "environment_id": "ENV-V06-03",
+    "narration": "It's strategic movement.",
+    "on_screen_text": "it's Strategic Movement.",
+    "elements": [
+      "OBJ-V06-13",
+      "OBJ-V06-23"
+    ],
+    "movements": "'it's Strategic' entra à esquerda; 'Movement.' surge translúcido enquanto o Rei de xadrez branco 3D entra inclinado (-14°) em diagonal ascendente pelo canto inferior direito sobrepondo 'Movement.'; em 17.50s a peça recua pela base e o texto faz fade-out.",
+    "expressions": "Não aplicável (gesto simbólico de jogada estratégica decisiva).",
+    "transition_out": "Corte seco de contraste máximo (roxo limpo → branco puro, diff 149.34)"
+  },
+  {
+    "source_video": "V06_motion_design_purple",
+    "scene_no": 12,
+    "t_start": 17.95,
+    "t_end": 19.07,
+    "f_start": 539,
+    "f_end": 571,
+    "environment_id": "ENV-V06-01",
+    "narration": "",
+    "on_screen_text": "Web Rank Studio | all right reserved | @alee.gfx_",
+    "elements": [
+      "OBJ-V06-24"
+    ],
+    "movements": "Entrada suave em blur/fade-in do logotipo tipográfico empilhado 'Web Rank Studio' e 'all right reserved' sincronizado a SFX de teclado/máquina de escrever; pico de nitidez em 18.25s–18.50s seguido de soft blur/fade-out para branco até 19.07s.",
+    "expressions": "Não aplicável.",
+    "transition_out": "Fade-out para branco puro"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 2.24,
+    "f_start": 0,
+    "f_end": 67,
+    "environment_id": "ENV-V07-01",
+    "narration": "Tired of poor marketing?",
+    "on_screen_text": "Tired of / poor marketing?",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-02",
+      "OBJ-V07-03"
+    ],
+    "movements": "White hook headline fades in word-by-word at center while two 3D ₹500 cash stacks swoop in from top-right and bottom-left with heavy directional motion blur (0.45s–1.00s), then hover in zero-gravity float.",
+    "expressions": "None (object metaphor of wasted ad spend)",
+    "transition_out": "Chromatic Hard Cut (MOT-V07-02) from vibrant orange (#FC4C1C) to bright white dot-grid (#FEFCFD) at 2.25s (diff=122.21)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 2,
+    "t_start": 2.25,
+    "t_end": 3.74,
+    "f_start": 68,
+    "f_end": 111,
+    "environment_id": "ENV-V07-02",
+    "narration": "Tons of strategies,",
+    "on_screen_text": "Tons / of strategies",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-04",
+      "OBJ-V07-05",
+      "OBJ-V07-06",
+      "OBJ-V07-07"
+    ],
+    "movements": "Blue 3D arrow streaks horizontally across the checklist clipboard into the 3D target bullseye (2.25s–2.50s) as a white 3D gear rolls in spinning from right; at 3.00s camera accelerates forward in a 3D fly-past zoom sending all objects and text past lens top-left with motion blur.",
+    "expressions": "None (corporate strategy iconography)",
+    "transition_out": "3D Camera Fly-Past Zoom-Through (MOT-V07-04) clearing the gear out top-left as the numeral '0' emerges"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 3,
+    "t_start": 3.75,
+    "t_end": 4.74,
+    "f_start": 112,
+    "f_end": 141,
+    "environment_id": "ENV-V07-02",
+    "narration": "zero results?",
+    "on_screen_text": "0 / results?",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-07",
+      "OBJ-V07-08"
+    ],
+    "movements": "Monumental royal-blue 3D numeral '0' pops into center with soft drop shadow as 'results?' fades inside its hollow core (3.75s–4.20s); from 4.25s to 4.75s camera dives exponentially through the hollow center of '0'.",
+    "expressions": "None (bold numerical punchline)",
+    "transition_out": "Portal Zoom-Through (MOT-V07-06) flying straight through the white interior of '0' into Scene 4 (diff=87.16)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 4,
+    "t_start": 4.75,
+    "t_end": 5.74,
+    "f_start": 142,
+    "f_end": 171,
+    "environment_id": "ENV-V07-02",
+    "narration": "Got a vision?",
+    "on_screen_text": "got a vision?",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-08"
+    ],
+    "movements": "Minimalist 1-second typographic breather emerging directly inside the cleared white portal of '0'; 'got a vision?' fades in cleanly with subtle continuous forward micro-zoom.",
+    "expressions": "None (aspirational minimalist pause)",
+    "transition_out": "Glass Lightbulb Overlay Glide (MOT-V07-07) fading and sweeping across the headline at 5.75s"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 5,
+    "t_start": 5.75,
+    "t_end": 7.49,
+    "f_start": 172,
+    "f_end": 224,
+    "environment_id": "ENV-V07-02",
+    "narration": "We shape brands,",
+    "on_screen_text": "We shape / brands",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-09"
+    ],
+    "movements": "Monumental 3D glass lightbulb with royal-blue screw cap (overlapping top-left watermark) fades in and glides smoothly leftward, physically uncovering 'We shape / brands' emerging from behind its right glass contour in Z-space.",
+    "expressions": "None (ideation / illumination metaphor)",
+    "transition_out": "Royal-Blue Color-Block Wipe (MOT-V07-08) sweeping across the lightbulb into Scene 6 at 7.50s–7.75s (diff=107.97)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 6,
+    "t_start": 7.5,
+    "t_end": 8.5,
+    "f_start": 225,
+    "f_end": 254,
+    "environment_id": "ENV-V07-03",
+    "narration": "we craft impact.",
+    "on_screen_text": "We craft / impact",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-10"
+    ],
+    "movements": "Deep-blue 3D target pierced dead-center by a metallic dart settles inside the royal-blue studio while 'We craft / impact' fades in boldly above; at 8.25s camera initiates a high-velocity horizontal whip-pan right-to-left with background color morph.",
+    "expressions": "None (precision impact iconography)",
+    "transition_out": "High-Speed Horizontal Whip-Pan + Background Color Morph (MOT-V07-09) from #0F4A9F to #FBFBFB (diffs 38.02–69.38)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 7,
+    "t_start": 8.5,
+    "t_end": 10.09,
+    "f_start": 255,
+    "f_end": 302,
+    "environment_id": "ENV-V07-04",
+    "narration": "We manage your social media,",
+    "on_screen_text": "We manage / your social media",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-11",
+      "OBJ-V07-12",
+      "OBJ-V07-13"
+    ],
+    "movements": "Live-action hand gripping an Instagram-feed smartphone surrounded by a vibrant 3D social icon burst and glowing cyan-magenta light ribbons whips in from right, decelerates to a crisp ~0.75s readability hold while 'We manage your social media' fades in, then launches straight upward.",
+    "expressions": "Confident upright presentation hand grip (EXP-V07-02) showcasing full command of social channels",
+    "transition_out": "High-Speed Vertical Whip-Pan Ascendente (MOT-V07-10) shooting smartphone out top and pulling eagle up from bottom (diff=61.93)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 8,
+    "t_start": 10.1,
+    "t_end": 10.74,
+    "f_start": 303,
+    "f_end": 321,
+    "environment_id": "ENV-V07-04",
+    "narration": "ads,",
+    "on_screen_text": "Ads",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-14"
+    ],
+    "movements": "Ultra-fast 0.64s staccato beat: bald eagle clutching the 3D blue Meta infinity loop rockets upward from bottom edge peaking sharply at 10.50s beneath bold 'Ads' typography, then clears immediately.",
+    "expressions": "Fierce, razor-focused predatory eagle gaze (EXP-V07-01) conveying paid-ads precision and targeting dominance",
+    "transition_out": "Quick Whip-Clear Flash Exit (MOT-V07-11) into a clean white beat at 10.75s (diff=32.96)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 9,
+    "t_start": 10.75,
+    "t_end": 12.99,
+    "f_start": 322,
+    "f_end": 389,
+    "environment_id": "ENV-V07-04",
+    "narration": "and brand presence end-to-end.",
+    "on_screen_text": "brand / presence",
+    "elements": [
+      "OBJ-V07-01"
+    ],
+    "movements": "Clean minimalist typographic breather: 'brand' fades in at 11.00s followed by nested 'presence' at 11.25s, then undergoes a smooth continuous scale push-in across 1.75s building climactic momentum.",
+    "expressions": "None (minimalist typographic tension builder)",
+    "transition_out": "High-Contrast Hard Cut (MOT-V07-12) from ice-white (#FBFBFB) to deep royal blue (#0F4A9F) at 13.00s (diff=158.99)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 10,
+    "t_start": 13.0,
+    "t_end": 14.74,
+    "f_start": 390,
+    "f_end": 441,
+    "environment_id": "ENV-V07-03",
+    "narration": "And make your brand unforgettable.",
+    "on_screen_text": "make your brand / unforgettable",
+    "elements": [
+      "OBJ-V07-01",
+      "OBJ-V07-15",
+      "OBJ-V07-16"
+    ],
+    "movements": "Dramatic royal-blue climax revealing a sculpted cobalt 3D brain gently breathing/levitating inside a chrome birdcage with its right gate wide open; 'make your brand / unforgettable' fades in progressively above (13.00s–13.75s).",
+    "expressions": "None (surrealist creative liberation metaphor)",
+    "transition_out": "Flash-Clean Hard Cut (MOT-V07-13) to absolute pure white (#FFFFFF) at 14.75s (diff=165.22 — peak of video)"
+  },
+  {
+    "source_video": "V07_brands_tailer",
+    "scene_no": 11,
+    "t_start": 14.75,
+    "t_end": 17.8,
+    "f_start": 442,
+    "f_end": 533,
+    "environment_id": "ENV-V07-05",
+    "narration": "DM us to grow your brand today.",
+    "on_screen_text": "BrandsTailer / DIGITAL MARKETING COMPANY / Let's grow your brand together / DM us today / +91 7905611477 / contact@brandstailer.com / www.brandstailer.com",
+    "elements": [
+      "OBJ-V07-17",
+      "OBJ-V07-18",
+      "OBJ-V07-19",
+      "OBJ-V07-20"
+    ],
+    "movements": "Orange vertical stroke draws an L-tick and sweeps right writing 'BrandsTailer' (14.75s–16.75s); simultaneously (15.75s–16.75s) royal-blue hero card expands vertically, charcoal 'DM us today' pill fades in, and orange contact card fires 3 white-outlined contact pills in cascade; at 17.00s–17.50s the 'B' emblem pops above and a black cursor types 'DIGITAL MARKETING COMPANY', holding steady until 17.80s.",
+    "expressions": "None (clean corporate UI conversion end card)",
+    "transition_out": "Static final hold to end of video (17.80s / f0533)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 1.9,
+    "f_start": 0,
+    "f_end": 57,
+    "environment_id": "ENV-V08-01",
+    "narration": "Every brand starts as a",
+    "on_screen_text": "Every Brand [Starts] / as a",
+    "elements": [
+      "OBJ-V08-01",
+      "OBJ-V08-02"
+    ],
+    "movements": "Digitação horizontal de 'Every Brand'; cursor ergue e alinha 'Starts', clica em t=1.00s disparando onda luminosa radial e pílula branca invertida, foge pelo canto superior esquerdo; texto troca para 'as a' em t=1.67s.",
+    "expressions": "EXP-V08-01: Ação ágil e tátil do cursor iniciando o projeto criativo.",
+    "transition_out": "Corte seco de alto contraste para fundo branco puro (diff: 187.80)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 2,
+    "t_start": 1.9,
+    "t_end": 3.15,
+    "f_start": 57,
+    "f_end": 94,
+    "environment_id": "ENV-V08-02",
+    "narration": "blank space.",
+    "on_screen_text": "Blank Space",
+    "elements": [
+      "OBJ-V08-03"
+    ],
+    "movements": "Entrada em escala gigante vazando as bordas (t=2.00s), zoom-out elástico estabilizando no centro (t=2.33s–2.67s); a tela branca inteira encolhe em cartão arredondado inclinado (-5°) despencando para revelar o crimson.",
+    "expressions": "N/A (respiro editorial minimalista que vira objeto físico descartado).",
+    "transition_out": "Queda do cartão arredondado para a cena da lixeira (diff: 93.67 → 142.95)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 3,
+    "t_start": 3.15,
+    "t_end": 7.85,
+    "f_start": 94,
+    "f_end": 235,
+    "environment_id": "ENV-V08-01",
+    "narration": "Unclear message, inconsistent visuals, low engagement.",
+    "on_screen_text": "Unclear Message / Inconsistent visuals / Low engagement",
+    "elements": [
+      "OBJ-V08-04",
+      "OBJ-V08-05",
+      "OBJ-V08-06",
+      "OBJ-V08-07",
+      "OBJ-V08-01",
+      "OBJ-V08-08"
+    ],
+    "movements": "Lixeira preta sobe fechada (t=3.33s) e abre a tampa (t=3.67s); as 3 pílulas glassmórficas caem e empilham-se em ângulos inclinados opostos sobre a boca do cesto (3.67s, 5.00s, 6.33s); em t=7.67s o cursor puxa para baixo uma cortina branca ondulada desde o topo.",
+    "expressions": "EXP-V08-02: Gesto de limpeza resolutiva do cursor varrendo o caos acumulado.",
+    "transition_out": "Wipe vertical de cortina branca ondulada puxada pelo cursor (diff: 192.66)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 4,
+    "t_start": 7.85,
+    "t_end": 9.55,
+    "f_start": 235,
+    "f_end": 286,
+    "environment_id": "ENV-V08-02",
+    "narration": "Then clarity enters.",
+    "on_screen_text": "Then [Clarity] Enters",
+    "elements": [
+      "OBJ-V08-01",
+      "OBJ-V08-08"
+    ],
+    "movements": "'Then' aparece à esquerda (t=8.00s), 'Enters' à direita (t=8.33s) enquanto o cursor arrasta diagonalmente uma caixa vermelha de borda preta tracejada revelando 'Clarity'; câmera faz zoom-in agressivo sobre a caixa vermelha.",
+    "expressions": "EXP-V08-03: Precisão cirúrgica de ferramenta de seleção de design.",
+    "transition_out": "Corte seco no pico do zoom-in da caixa vermelha para o mesh crimson (diff: 205.88)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 5,
+    "t_start": 9.55,
+    "t_end": 15.55,
+    "f_start": 286,
+    "f_end": 466,
+    "environment_id": "ENV-V08-01",
+    "narration": "Identity, movement, story, recognition.",
+    "on_screen_text": "Identity / Movement / Story / Recognition",
+    "elements": [
+      "OBJ-V08-09",
+      "OBJ-V08-10"
+    ],
+    "movements": "Olho vetorial abre centralizado (t=9.67s); os 4 badges surgem em elastic scale-in nos 4 cantos enquanto a íris carmesim desvia para fitar cada um (cima-dir → piscada #1 em 11.33s → cima-esq → baixo-esq → baixo-dir → piscada #2 de fechamento em 15.00s).",
+    "expressions": "EXP-V08-04 & EXP-V08-05: Rastreamento ocular ativo (gaze cueing) e 2 piscadas orgânicas expressivas dando consciência viva à marca.",
+    "transition_out": "Corte limpo dentro do gradiente crimson após a segunda piscada (diff: 31.79)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 6,
+    "t_start": 15.55,
+    "t_end": 18.85,
+    "f_start": 466,
+    "f_end": 565,
+    "environment_id": "ENV-V08-01",
+    "narration": "This is where brands come alive.",
+    "on_screen_text": "This is where / BRANDS / Come alive",
+    "elements": [
+      "OBJ-V08-11"
+    ],
+    "movements": "Troca tipográfica cadenciada ('This is where' → 'BRANDS' caixa alta pesada → 'Come alive.'); o pingo branco do 'i' quica alto em t=18.00s e aterrissa acendendo 'alive' de vinho fosco para branco puro brilhante.",
+    "expressions": "EXP-V08-06: Micro-personagem cinético no pingo do 'i' despertando a palavra 'alive'.",
+    "transition_out": "Corte seco no drop do groove funk-pop para azul-marinho NMC (diff: 68.84)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 7,
+    "t_start": 18.85,
+    "t_end": 20.2,
+    "f_start": 565,
+    "f_end": 605,
+    "environment_id": "ENV-V08-03",
+    "narration": "",
+    "on_screen_text": "nmc",
+    "elements": [
+      "OBJ-V08-12"
+    ],
+    "movements": "Coração branco central (t=19.00s) multiplica-se radialmente em flor de 6 pétalas (t=19.33s) e desliza para a esquerda revelando o wordmark 'nmc' (t=19.67s–20.00s).",
+    "expressions": "Metáfora orgânica calorosa (coração desabrochando em flor).",
+    "transition_out": "Corte seco no beat funk para o fundo teal da OTHM (diff: 42.52)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 8,
+    "t_start": 20.2,
+    "t_end": 22.2,
+    "f_start": 605,
+    "f_end": 665,
+    "environment_id": "ENV-V08-04",
+    "narration": "",
+    "on_screen_text": "othm qualifications / An Ofqual Regulated Awarding Organisation",
+    "elements": [
+      "OBJ-V08-13"
+    ],
+    "movements": "Logo 'othm qualifications' surge centralizado (t=20.33s); mockup da página web desliza em camada frontal (t=21.00s–21.33s) e rotaciona em perspectiva 3D isométrica para a esquerda posicionando o logo à direita (t=21.67s–22.00s).",
+    "expressions": "N/A (apresentação editorial de case de branding + web design).",
+    "transition_out": "Slide-up wipe vertical do fundo cinza-gelo AES (diff: 142.51)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 9,
+    "t_start": 22.2,
+    "t_end": 23.25,
+    "f_start": 665,
+    "f_end": 697,
+    "environment_id": "ENV-V08-05",
+    "narration": "",
+    "on_screen_text": "AES / APEX Engineering Services",
+    "elements": [
+      "OBJ-V08-14"
+    ],
+    "movements": "Entrada via slide-up wipe seguida de scale-up suave enquanto as fitas/setas 3D azul metálico giram ao redor do globo central.",
+    "expressions": "N/A (precisão técnica e engenharia 3D).",
+    "transition_out": "Slide-up wipe vertical do fundo preto Continental (diff: 201.62)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 10,
+    "t_start": 23.25,
+    "t_end": 24.9,
+    "f_start": 697,
+    "f_end": 746,
+    "environment_id": "ENV-V08-06",
+    "narration": "",
+    "on_screen_text": "Continental",
+    "elements": [
+      "OBJ-V08-15"
+    ],
+    "movements": "Logo dourado Continental sobe da parte inferior acompanhando o fundo preto (t=23.33s) e trava centralizado com micro-animação/brilho no ritmo do groove (t=23.67s–24.67s).",
+    "expressions": "N/A (prestígio corporativo de alto contraste ouro/preto).",
+    "transition_out": "Corte seco retornando ao gradiente crimson para o bloco de métricas (diff: 39.22)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 11,
+    "t_start": 24.9,
+    "t_end": 32.15,
+    "f_start": 746,
+    "f_end": 964,
+    "environment_id": "ENV-V08-07",
+    "narration": "",
+    "on_screen_text": "+2500 Followers / CTR upto 3.3x / +10000 impressions / +400 Engagement",
+    "elements": [
+      "OBJ-V08-16",
+      "OBJ-V08-17",
+      "OBJ-V08-18"
+    ],
+    "movements": "Faixa senoidal branca entra ondulando (t=25.33s); esfera branca luminosa rola pela crista exibindo '+2500 Followers', gira em 3D coin-flip (t=26.67s) para 'CTR upto 3.3x', sofre zoom-in lateral dramático (t=28.33s, diff: 77.24), alterna para '+10000 impressions' e gira novamente (t=30.00s) para '+400 Engagement'.",
+    "expressions": "Dinâmica fluida de aceleração e performance contínua sem atrito.",
+    "transition_out": "Wipe orgânico líquido branco da direita para esquerda (diff: 28.69 → 103.17)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 12,
+    "t_start": 32.15,
+    "t_end": 35.15,
+    "f_start": 964,
+    "f_end": 1053,
+    "environment_id": "ENV-V08-02",
+    "narration": "More reach, more retention, more trust.",
+    "on_screen_text": "More Reach / More Retention / More Trust",
+    "elements": [
+      "OBJ-V08-18"
+    ],
+    "movements": "'More Reach' desliza com o wipe branco; 'More Retention' entra em escala super ampliada vazando a margem esquerda para impacto central (t=33.33s–34.00s); 'More Trust' recua ao centro com leve drop-overshoot vertical em 'Trust' (t=34.33s).",
+    "expressions": "N/A (cadência retórica crescente em tríade editorial).",
+    "transition_out": "Corte seco de alto contraste do branco puro para o gradiente crimson (diff: 211.41)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 13,
+    "t_start": 35.15,
+    "t_end": 37.2,
+    "f_start": 1053,
+    "f_end": 1115,
+    "environment_id": "ENV-V08-01",
+    "narration": "Trusted by brands",
+    "on_screen_text": "Trusted / Trusted by / Brands (+ 8 logos de clientes)",
+    "elements": [
+      "OBJ-V08-19"
+    ],
+    "movements": "8 cards translúcidos de clientes entram em anel expandido cercando 'Trusted' (t=35.33s), contraem ao redor de 'Trusted by' (t=35.67s) e giram ~90° em sentido horário tipo roda-gigante (mantendo os cards na horizontal) ao redor de 'Brands' (t=36.00s–37.00s).",
+    "expressions": "N/A (prova social orbital de alta autoridade).",
+    "transition_out": "Corte dinâmico em whip-pan para 'WORLD WIDE'"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 14,
+    "t_start": 37.2,
+    "t_end": 39.2,
+    "f_start": 1115,
+    "f_end": 1175,
+    "environment_id": "ENV-V08-01",
+    "narration": "worldwide.",
+    "on_screen_text": "WORLD WIDE",
+    "elements": [
+      "OBJ-V08-20"
+    ],
+    "movements": "Câmera faz whip-pan horizontal rente às letras gigantes ('WORLD' → 'LD WIDE', t=37.33s–37.67s) seguido de zoom-out rápido travando 'W[GLOBO]RLD WIDE' centralizado enquanto os continentes no 'O' giram continuamente no eixo Y.",
+    "expressions": "N/A (alcance planetário contínuo).",
+    "transition_out": "Corte seco de maior contraste do vídeo para branco puro (diff: 216.85)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 15,
+    "t_start": 39.2,
+    "t_end": 42.6,
+    "f_start": 1175,
+    "f_end": 1277,
+    "environment_id": "ENV-V08-02",
+    "narration": "If you want to grow in 2026, make your brand",
+    "on_screen_text": "If You Want to Grow in 2026 / Make Your Brand",
+    "elements": [],
+    "movements": "Revelação palavra-por-palavra de 'If You Want to Grow in 2026' (t=39.33s–40.00s) com slow push-in sutil; whip-slide com forte motion blur horizontal (t=41.33s) troca instantaneamente para 'Make Your Brand', seguido pela descida de uma cortina crimson pelo topo.",
+    "expressions": "N/A (chamada estratégica incisiva).",
+    "transition_out": "Cortina crimson descendo de cima para baixo (diff: 91.46 → 110.38)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 16,
+    "t_start": 42.6,
+    "t_end": 44.3,
+    "f_start": 1277,
+    "f_end": 1328,
+    "environment_id": "ENV-V08-01",
+    "narration": "move.",
+    "on_screen_text": "MO / VE",
+    "elements": [
+      "OBJ-V08-21"
+    ],
+    "movements": "Bloco 2×2 'MO / VE' explode em t=43.00s com extrusão elástica e múltiplos ecos vermelhos-coral que recolhem em snap-back (t=43.33s) travando sólido e branco no centro (t=43.67s–44.00s).",
+    "expressions": "Pura energia cinética elástica materializando o verbo 'MOVE'.",
+    "transition_out": "Cortina branca subindo de baixo para cima (diff: 155.87)"
+  },
+  {
+    "source_video": "V08_cynosure_designs",
+    "scene_no": 17,
+    "t_start": 44.3,
+    "t_end": 50.02,
+    "f_start": 1328,
+    "f_end": 1498,
+    "environment_id": "ENV-V08-02",
+    "narration": "",
+    "on_screen_text": "CYNO SURE Designs",
+    "elements": [
+      "OBJ-V08-01",
+      "OBJ-V08-22"
+    ],
+    "movements": "Após breve respiro branco total (t=44.67s), o cursor arrasta fisicamente o logotipo 'CYNO SURE Designs' do quadrante inferior direito até o centro absoluto (t=45.00s–45.67s), solta-o com micro-assentamento e sai pelo canto superior esquerdo (t=46.00s–46.33s); hold estático limpo de 3.35s até o fim.",
+    "expressions": "EXP-V08-07: Assinatura autoral do cursor fechando o arco circular aberto na Cena 1.",
+    "transition_out": "Hold estático final limpo até 50.02s"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 1,
+    "t_start": 0.0,
+    "t_end": 1.25,
+    "f_start": 0,
+    "f_end": 38,
+    "environment_id": "ENV-V09-01",
+    "narration": "You're about to waste",
+    "on_screen_text": "you're [waste] About to",
+    "elements": [
+      "OBJ-V09-01",
+      "OBJ-V09-02",
+      "OBJ-V09-03"
+    ],
+    "movements": "Tipografia 'you're' entra letra-por-letra, quadrado vermelho expande horizontalmente revelando 'waste', 'About to' completa abaixo e nota de US$1 P&B gira em zoom-in no terço inferior.",
+    "expressions": "N/A (abertura gráfica financeira de impacto)",
+    "transition_out": "Corte dinâmico de substituição para o card vermelho do gráfico (diff 41.90)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 2,
+    "t_start": 1.25,
+    "t_end": 3.0,
+    "f_start": 38,
+    "f_end": 90,
+    "environment_id": "ENV-V09-01",
+    "narration": "thousands of dollars on ads.",
+    "on_screen_text": "on Ads. $1,000 (subindo de $151 -> $842 -> $1,000)",
+    "elements": [
+      "OBJ-V09-01",
+      "OBJ-V09-02",
+      "OBJ-V09-04"
+    ],
+    "movements": "Contador monetário rola rapidamente até $1,000 enquanto a linha branca dentro do grande card vermelho #E40202 desenha uma queda em zigue-zague.",
+    "expressions": "N/A (metáfora visual de perda financeira)",
+    "transition_out": "Corte rápido para o mockup de celular escuro com folhas vinho (diff 40.11)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 3,
+    "t_start": 3.0,
+    "t_end": 4.9,
+    "f_start": 90,
+    "f_end": 147,
+    "environment_id": "ENV-V09-02",
+    "narration": "Not because ads don't work,",
+    "on_screen_text": "Ads not because / don't work.",
+    "elements": [
+      "OBJ-V09-05",
+      "OBJ-V09-06",
+      "OBJ-V09-07"
+    ],
+    "movements": "Dois anúncios abrem simetricamente em leque atrás do iPhone central de skincare; réguas laterais deslizam; 'Ads not because' entra no topo e 'don't work.' brilha na base.",
+    "expressions": "N/A",
+    "transition_out": "Corte seco polar Preto -> Branco Off-White (diff 180.38)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 4,
+    "t_start": 4.9,
+    "t_end": 7.4,
+    "f_start": 147,
+    "f_end": 222,
+    "environment_id": "ENV-V09-03",
+    "narration": "but because your Instagram profile isn't ready.",
+    "on_screen_text": "But your BECAUSE INSTAGRAM / profile isn't ready.",
+    "elements": [
+      "OBJ-V09-08",
+      "OBJ-V09-09",
+      "OBJ-V09-10"
+    ],
+    "movements": "Onda curva cinza percorre atrás do iPhone dark mode cujo perfil 'Tina & luxuary' carrega em tempo real ganhando tintagem vermelha de alerta; palavras-chave entram palavra-por-palavra nos cantos opostos.",
+    "expressions": "N/A",
+    "transition_out": "Corte seco polar Branco -> Preto (diff 178.00)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 5,
+    "t_start": 7.4,
+    "t_end": 8.9,
+    "f_start": 222,
+    "f_end": 267,
+    "environment_id": "ENV-V09-04",
+    "narration": "Here's what actually happens.",
+    "on_screen_text": "Here's what / actually HAPPENS.",
+    "elements": [
+      "OBJ-V09-11",
+      "OBJ-V09-12"
+    ],
+    "movements": "Anel branco fino desenha ao redor da Polaroid inclinada enquanto um feixe luminoso diagonal varre a foto em f0240; textos entram sincronizados nos cantos superior esquerdo e inferior direito.",
+    "expressions": "EXP-V09-01 (homem barbudo confuso tocando a bochecha e encarando o celular)",
+    "transition_out": "Corte suave para iPhone inclinado em fundo preto profundo (diff 24.98)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 6,
+    "t_start": 8.9,
+    "t_end": 10.9,
+    "f_start": 267,
+    "f_end": 327,
+    "environment_id": "ENV-V09-05",
+    "narration": "You run ads, people click,",
+    "on_screen_text": "You run Ads.",
+    "elements": [
+      "OBJ-V09-13",
+      "OBJ-V09-14"
+    ],
+    "movements": "iPhone dark mode rotaciona de perspectiva 3D para visão frontal; texto fino 'You run Ads.' entra no topo esquerdo; cursor de mão entra pela direita clicando em 'Learn More' (f0315).",
+    "expressions": "EXP-V09-02 (gesto de clique tátil no anúncio)",
+    "transition_out": "Corte/salto direto para o perfil de destino do clique (diff 20.11)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 7,
+    "t_start": 10.9,
+    "t_end": 15.1,
+    "f_start": 327,
+    "f_end": 453,
+    "environment_id": "ENV-V09-06",
+    "narration": "they land on your profile. No clear bio, random posts,",
+    "on_screen_text": "no clearBio / Random post",
+    "elements": [
+      "OBJ-V09-10",
+      "OBJ-V09-15",
+      "OBJ-V09-16",
+      "OBJ-V09-17"
+    ],
+    "movements": "Perfil 'Tina & luxuary' carrega entre folhas de bordo vermelhas; seta pontilhada curva branca #1 liga 'no clear Bio' à bio; celular recua em zoom-out (f0420), grid brilha e seta pontilhada curva branca #2 liga 'Random post' ao grid.",
+    "expressions": "N/A",
+    "transition_out": "Troca interna rápida da tela do celular para um post antigo isolado"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 8,
+    "t_start": 15.1,
+    "t_end": 16.95,
+    "f_start": 453,
+    "f_end": 508,
+    "environment_id": "ENV-V09-06",
+    "narration": "last upload? Weeks ago.",
+    "on_screen_text": "Last upload / weeks ago",
+    "elements": [
+      "OBJ-V09-15",
+      "OBJ-V09-18",
+      "OBJ-V09-19"
+    ],
+    "movements": "'Last upload' entra acima do celular; em f0470-f0485 ocorre punch-in dramático (~1.8x) expondo a data 'June 7, 2021', seguido de 'weeks ago' com sublinhado branco em arco.",
+    "expressions": "N/A",
+    "transition_out": "Corte seco polar Preto -> Branco com Grid (diff 169.04)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 9,
+    "t_start": 16.95,
+    "t_end": 19.4,
+    "f_start": 508,
+    "f_end": 582,
+    "environment_id": "ENV-V09-07",
+    "narration": "They leave in four seconds.",
+    "on_screen_text": "they leave IN / 4s",
+    "elements": [
+      "OBJ-V09-20",
+      "OBJ-V09-21",
+      "OBJ-V09-22"
+    ],
+    "movements": "Galhos floridos de cerejeira brotam nos cantos; estátua 3D vermelha de Davi rompendo a moldura barroca desliza da direita; 'they leave IN' entra no topo esquerdo e '4s' cinza sobe atrás da cabeça da estátua.",
+    "expressions": "EXP-V09-03 (estátua 3D vermelha de Davi olhando criticamente para o smartphone)",
+    "transition_out": "Corte seco polar Branco -> Preto (diff 175.78)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 10,
+    "t_start": 19.4,
+    "t_end": 20.95,
+    "f_start": 582,
+    "f_end": 628,
+    "environment_id": "ENV-V09-08",
+    "narration": "Your money? Gone.",
+    "on_screen_text": "your gone MONEY",
+    "elements": [
+      "OBJ-V09-23",
+      "OBJ-V09-24"
+    ],
+    "movements": "Chuva diagonal de notas de dólar desfocadas cruza frente e fundo enquanto o post Instagram com o homem vermelho abrindo a carteira vazia dá pop-in sob 'your gone MONEY' (glow vermelho em 'gone').",
+    "expressions": "EXP-V09-04 (homem maduro desolado abrindo carteira vazia)",
+    "transition_out": "Corte seco polar Preto -> Tecido Seda Off-White (diff 175.90)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 11,
+    "t_start": 20.95,
+    "t_end": 23.9,
+    "f_start": 628,
+    "f_end": 717,
+    "environment_id": "ENV-V09-09",
+    "narration": "This is the mistake 8 out of 10 businesses make.",
+    "on_screen_text": "IS This the MISTAKE / 8\\10 / BUSINESSES make",
+    "elements": [
+      "OBJ-V09-25",
+      "OBJ-V09-26"
+    ],
+    "movements": "Sobre seda off-white com a escultura branca do empresário, um disco de vidro fosco surge no centro (f0645) desfocando a estátua por trás; '8' e '\\10' saltam sequencialmente em vermelho vivo seguidos por 'BUSINESSES make'.",
+    "expressions": "EXP-V09-05 (escultura branca pensativa com a mão no rosto atrás do laptop)",
+    "transition_out": "Corte/flash para branco puro (diff 45.66)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 12,
+    "t_start": 23.9,
+    "t_end": 25.95,
+    "f_start": 717,
+    "f_end": 778,
+    "environment_id": "ENV-V09-10",
+    "narration": "They think ads bring sales.",
+    "on_screen_text": "they THINK / Ads BRING SALES",
+    "elements": [
+      "OBJ-V09-27",
+      "OBJ-V09-28"
+    ],
+    "movements": "Dial circular cinza gira suavemente enquanto a colagem vermelha de papel rasgado desliza da esquerda para o centro; 'they THINK' encaixa no rasgo superior e 'Ads BRING SALES' completa à direita inferior.",
+    "expressions": "EXP-V09-01 (recorte rasgado vermelho do homem barbudo espantado com celular)",
+    "transition_out": "Corte seco polar mais brusco do vídeo: Branco Puro -> Preto Sólido (diff 191.97)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 13,
+    "t_start": 25.95,
+    "t_end": 26.95,
+    "f_start": 778,
+    "f_end": 808,
+    "environment_id": "ENV-V09-11",
+    "narration": "Wrong.",
+    "on_screen_text": "WRONG",
+    "elements": [
+      "OBJ-V09-29",
+      "OBJ-V09-30"
+    ],
+    "movements": "Pop-in seco do emoji 3D amarelo de 'pare' com halo luminoso acima de 'WRONG' em vermelho, imediatamente envolvido por rabisco circular branco desenhado em alta velocidade.",
+    "expressions": "EXP-V09-06 (emoji com olhos fechados e palma erguida rejeitando a afirmação)",
+    "transition_out": "Corte rápido para o dark tech grid de anúncio (diff 42.32)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 14,
+    "t_start": 26.95,
+    "t_end": 28.95,
+    "f_start": 808,
+    "f_end": 868,
+    "environment_id": "ENV-V09-12",
+    "narration": "Ads bring attention.",
+    "on_screen_text": "Ads bring Attention.",
+    "elements": [
+      "OBJ-V09-31",
+      "OBJ-V09-32"
+    ],
+    "movements": "Anúncio Instagram com vídeo real em reprodução sobe com linha branca traseira; 3 cards de ícones vermelhos (Click, Like, Eye) dão pop-in sequencial micro-animados acima de 'Ads bring Attention.'.",
+    "expressions": "N/A (criadora falando no vídeo real dentro do anúncio)",
+    "transition_out": "Push/slide vertical trazendo o mockup de perfil (diff 97.40)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 15,
+    "t_start": 28.95,
+    "t_end": 30.45,
+    "f_start": 868,
+    "f_end": 913,
+    "environment_id": "ENV-V09-12",
+    "narration": "Your profile makes the sale.",
+    "on_screen_text": "your profile MAKES / the sale.",
+    "elements": [
+      "OBJ-V09-33",
+      "OBJ-V09-34"
+    ],
+    "movements": "iPhone claro com perfil 'dark_emeralds' sobe pela borda inferior; 'your profile MAKES' surge no topo direito; caixa vermelha 'the sale.' recebe selo estrela de 12 pontas deslizando da esquerda para a direita.",
+    "expressions": "N/A",
+    "transition_out": "Corte seco polar Preto -> Estúdio Bege Claro com luz de janela (diff 141.89)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 16,
+    "t_start": 30.45,
+    "t_end": 33.15,
+    "f_start": 913,
+    "f_end": 994,
+    "environment_id": "ENV-V09-13",
+    "narration": "Before we run a single ad,",
+    "on_screen_text": "Before WE RUN / a AD SINGLE",
+    "elements": [
+      "OBJ-V09-35",
+      "OBJ-V09-36"
+    ],
+    "movements": "Wireframe cinza de criação de anúncio Meta/IG se autoconstroi em camadas sob raios solares diagonais; cursor de mão branco entra da direita para clicar no centro; textos entram no topo esquerdo e base direita.",
+    "expressions": "EXP-V09-02 (cursor branco clicando no wireframe)",
+    "transition_out": "Fechamento radial de vinheta preta + blur progressivo (diff 127.86)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 17,
+    "t_start": 33.15,
+    "t_end": 34.75,
+    "f_start": 994,
+    "f_end": 1042,
+    "environment_id": "ENV-V09-14",
+    "narration": "we fix five things.",
+    "on_screen_text": "We fix 5 THINGS",
+    "elements": [
+      "OBJ-V09-35"
+    ],
+    "movements": "Fundo wireframe desfoca pesadamente enquanto 'We fix', o numeral gigante '5' vermelho e 'THINGS' preto sobreposto surgem em camadas sendo engolidos pela íris preta até blackout total #000000 em f1035.",
+    "expressions": "N/A",
+    "transition_out": "Iris Vignette Close to Blackout total (br=0.0) reabrindo para o Item #1 (diff 61.28)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 18,
+    "t_start": 34.75,
+    "t_end": 38.9,
+    "f_start": 1042,
+    "f_end": 1167,
+    "environment_id": "ENV-V09-15",
+    "narration": "One. A bio that clearly says what you do in ten words.",
+    "on_screen_text": "#1 (destaque na bio real @Socialheaven dentro de caixa tracejada vermelha)",
+    "elements": [
+      "OBJ-V09-37",
+      "OBJ-V09-38",
+      "OBJ-V09-39"
+    ],
+    "movements": "Numeral metálico #1 surge sobre a curva S branca; iPhone @Socialheaven carrega e aproxima em zoom-in; caixa tracejada vermelha envolve a bio enquanto todo o resto da tela recebe Gaussian blur seletivo.",
+    "expressions": "N/A",
+    "transition_out": "Zoom-out rápido e corte modular para o Item #2 (diff 52.10)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 19,
+    "t_start": 38.9,
+    "t_end": 43.4,
+    "f_start": 1167,
+    "f_end": 1302,
+    "environment_id": "ENV-V09-15",
+    "narration": "Two. Highlight covers that answer common questions instantly.",
+    "on_screen_text": "#2 / highlights covers / Common QUESTIONS / instantly",
+    "elements": [
+      "OBJ-V09-37",
+      "OBJ-V09-38",
+      "OBJ-V09-40"
+    ],
+    "movements": "Numeral #2 dá lugar a 'highlights covers' no topo; seta pontilhada curva vermelha desce pelo lado direito externo apontando para os 5 ícones de highlights; área inferior do celular recebe véu claro com 'Common QUESTIONS' e 'instantly' entra no rodapé.",
+    "expressions": "N/A",
+    "transition_out": "Corte limpo para o layout flat do Item #3 (diff 33.10)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 20,
+    "t_start": 43.4,
+    "t_end": 48.4,
+    "f_start": 1302,
+    "f_end": 1452,
+    "environment_id": "ENV-V09-16",
+    "narration": "Three. Your last nine posts show proof, results, testimonials.",
+    "on_screen_text": "#3 / your LAST / 9 posts / show proof -> [Results] -> Testimonials",
+    "elements": [
+      "OBJ-V09-37",
+      "OBJ-V09-41",
+      "OBJ-V09-42"
+    ],
+    "movements": "Numeral #3 abre sobre o perfil flat; topo escurece isolando exatamente o quadrado 3×3 dos últimos 9 posts; abaixo desenha-se um fluxograma vertical em 3 passos (show proof -> caixa Results -> Testimonials) sincronizado à fala.",
+    "expressions": "N/A",
+    "transition_out": "Corte limpo para fundo carbon-matrix com #4 (diff 19.17)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 21,
+    "t_start": 48.4,
+    "t_end": 54.4,
+    "f_start": 1452,
+    "f_end": 1632,
+    "environment_id": "ENV-V09-16",
+    "narration": "Four. A clear call to action. WhatsApp link, booking link, something people can actually click.",
+    "on_screen_text": "#4 / A clear call to action. / Something people can actually click",
+    "elements": [
+      "OBJ-V09-14",
+      "OBJ-V09-19",
+      "OBJ-V09-22",
+      "OBJ-V09-37",
+      "OBJ-V09-43",
+      "OBJ-V09-44"
+    ],
+    "movements": "Numeral #4 abre enquanto a estátua 3D vermelha de Davi sobe da borda inferior; 'A clear call to action.' ganha sublinhado curvo; mão clica sequencialmente nos ícones WhatsApp e BOOKING (rack focus); em f1590 tudo limpa isolando o terceiro botão clicável sob 'Something people can actually click'.",
+    "expressions": "EXP-V09-03 (estátua vermelha de Davi olhando o celular); EXP-V09-02 (mão clicando nos botões CTA)",
+    "transition_out": "Wipe circular/radial vermelho-vinho translúcido (#2D0B0D) varrendo a tela (f1620, diff 35.85)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 22,
+    "t_start": 54.4,
+    "t_end": 60.4,
+    "f_start": 1632,
+    "f_end": 1812,
+    "environment_id": "ENV-V09-17",
+    "narration": "Five. Consistent branding. Same colors, same fonts, same vibe.",
+    "on_screen_text": "#5 / CONSISTENT BRANDING / same colors / same fonts / same vibe",
+    "elements": [
+      "OBJ-V09-37",
+      "OBJ-V09-38",
+      "OBJ-V09-45"
+    ],
+    "movements": "Numeral #5 abre com o iPhone @Socialheaven central; o celular desliza para a base (f1680) liberando o centro para 'CONSISTENT BRANDING', de onde brotam 3 setas pontilhadas curvas vermelhas conectando 'same colors', 'same fonts' e 'same vibe'.",
+    "expressions": "N/A",
+    "transition_out": "Corte seco polar explosivo Preto -> Branco Puro (diff 187.15)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 23,
+    "t_start": 60.4,
+    "t_end": 63.35,
+    "f_start": 1812,
+    "f_end": 1900,
+    "environment_id": "ENV-V09-18",
+    "narration": "Your Instagram profile is your storefront.",
+    "on_screen_text": "Your Instagram profile is your storefront",
+    "elements": [
+      "OBJ-V09-46",
+      "OBJ-V09-47"
+    ],
+    "movements": "Dois iPhones bokeh nos cantos fazem leve parallax enquanto o texto vermelho é digitado caractere-por-caractere acima da mira vermelha 2×2; modelo 3D de vitrine de loja dá pop-in elástico no centro exato da mira.",
+    "expressions": "N/A",
+    "transition_out": "Corte dinâmico para o grid arquitetônico branco (diff 96.34)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 24,
+    "t_start": 63.35,
+    "t_end": 65.9,
+    "f_start": 1900,
+    "f_end": 1977,
+    "environment_id": "ENV-V09-19",
+    "narration": "Would you invite customers into a messy shop?",
+    "on_screen_text": "Would you 😡 invite customers / into a messy shop?",
+    "elements": [
+      "OBJ-V09-48",
+      "OBJ-V09-49"
+    ],
+    "movements": "Card do perfil caótico 'clumsiec' entra em blur-to-sharp sobre o grid branco; 'Would you' ganha emoji 3D vermelho raivoso pulando ao lado; 'invite customers' e 'into a messy shop?' completam em sincronia.",
+    "expressions": "EXP-V09-07 (emoji vermelho raivoso 😡 reforçando repulsa)",
+    "transition_out": "Expansão vertical do grande bloco vermelho (diff 56.57)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 25,
+    "t_start": 65.9,
+    "t_end": 68.45,
+    "f_start": 1977,
+    "f_end": 2053,
+    "environment_id": "ENV-V09-19",
+    "narration": "If you're running ads, or planning to,",
+    "on_screen_text": "or planning to... / If you're running ads,",
+    "elements": [
+      "OBJ-V09-15",
+      "OBJ-V09-25",
+      "OBJ-V09-50"
+    ],
+    "movements": "Bloco vermelho puro #DF0202 expande rapidamente para cima revelando a escultura 3D branca do empresário em alto contraste; folha de bordo vermelha reaparece no canto inferior esquerdo; frases entram abaixo e dentro do card.",
+    "expressions": "EXP-V09-05 (escultura branca pensativa ao laptop sobre vermelho vivo)",
+    "transition_out": "Retração/corte rápido revelando canvas branco e curva vermelha (diff 104.32)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 26,
+    "t_start": 68.45,
+    "t_end": 72.35,
+    "f_start": 2053,
+    "f_end": 2170,
+    "environment_id": "ENV-V09-19",
+    "narration": "comment or DM 'PROFILE', and we'll audit your Instagram for free.",
+    "on_screen_text": "Comment or DM \"PROFILE\" and we'll audit your Instagram for free",
+    "elements": [
+      "OBJ-V09-51",
+      "OBJ-V09-52"
+    ],
+    "movements": "Curva orgânica vermelha traça o canvas branco e se preenche suavemente com véu rosa-salmão #F8D4D4; iPhone 'travelprofile' gira da direita para repousar inclinado à esquerda; CTA entra palavra-por-palavra destacando \"PROFILE\".",
+    "expressions": "N/A",
+    "transition_out": "Corte limpo para tela final de marca (diff 40.47)"
+  },
+  {
+    "source_video": "V09_social_heaven",
+    "scene_no": 27,
+    "t_start": 72.35,
+    "t_end": 77.63,
+    "f_start": 2170,
+    "f_end": 2328,
+    "environment_id": "ENV-V09-20",
+    "narration": "Follow Social Heaven for marketing that actually works.",
+    "on_screen_text": "FOLLOW / Social Heaven / for marketing that actually works.",
+    "elements": [
+      "OBJ-V09-53",
+      "OBJ-V09-54",
+      "OBJ-V09-55"
+    ],
+    "movements": "Ornamentos espirais pretos giram nos cantos opostos; botão 3D vermelho FOLLOW entra no topo; logo circular Social Heaven gira da direita e trava disparando pulso circular rosa (#F9E5E5); tagline digita destacando 'works.' em vermelho antes da íris elíptica preta fechar em #000000 (f2280-f2310).",
+    "expressions": "N/A",
+    "transition_out": "Iris Vignette Close to Black (#000000, diff 160.03) até o último frame f2328"
+  }
+]
