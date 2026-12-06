@@ -1,0 +1,1418 @@
+{
+  "version": "video_03_por_que_2027",
+  "voice": "pt-BR-ThalitaMultilingualNeural",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "total_duration": 37.6,
+  "key_sync_points": {
+    "t_flip_2027": 5.438,
+    "t_plan": 8.74,
+    "s4_cards": {
+      "kit": 15.272,
+      "temas": 16.5,
+      "presente": 17.684
+    },
+    "t_s5_click": 24.626,
+    "t_music_stop": 25.216,
+    "t_sharp_click": 25.396,
+    "t_bell": 29.936,
+    "t_neon_on": 30.196
+  },
+  "scenes": [
+    {
+      "scene": "S1",
+      "id": "v3_s1",
+      "t_start": 0.0,
+      "t_voice_start": 0.16,
+      "t_voice_end": 4.288,
+      "t_end": 4.288,
+      "word_count": 15
+    },
+    {
+      "scene": "S2",
+      "id": "v3_s2",
+      "t_start": 4.288,
+      "t_voice_start": 4.488,
+      "t_voice_end": 9.816,
+      "t_end": 9.816,
+      "word_count": 13
+    },
+    {
+      "scene": "S3",
+      "id": "v3_s3",
+      "t_start": 9.816,
+      "t_voice_start": 10.016,
+      "t_voice_end": 14.672,
+      "t_end": 14.672,
+      "word_count": 16
+    },
+    {
+      "scene": "S4",
+      "id": "v3_s4",
+      "t_start": 14.672,
+      "t_voice_start": 14.852,
+      "t_voice_end": 19.964,
+      "t_end": 19.964,
+      "word_count": 15
+    },
+    {
+      "scene": "S5",
+      "id": "v3_s5",
+      "t_start": 19.964,
+      "t_voice_start": 20.184,
+      "t_voice_end": 25.176,
+      "t_end": 25.176,
+      "word_count": 17
+    },
+    {
+      "scene": "S6",
+      "id": "v3_s6",
+      "t_start": 25.176,
+      "t_voice_start": 25.656,
+      "t_voice_end": 29.856,
+      "t_end": 29.856,
+      "word_count": 11
+    },
+    {
+      "scene": "S7",
+      "id": "v3_s7",
+      "t_start": 29.856,
+      "t_voice_start": 30.376,
+      "t_voice_end": 35.848,
+      "t_end": 37.598,
+      "word_count": 13
+    }
+  ],
+  "audio_clips": [
+    {
+      "id": "v3_s1",
+      "scene": "S1",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s1.mp3",
+      "t_start": 0.16,
+      "t_end": 4.288,
+      "duration": 4.128,
+      "text": "Muita gente perguntou: por que primeiro de janeiro de dois mil e vinte e sete?"
+    },
+    {
+      "id": "v3_s2",
+      "scene": "S2",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s2.mp3",
+      "t_start": 4.488,
+      "t_end": 9.816,
+      "duration": 5.328,
+      "text": "Porque um ano letivo inesquecível não começa em fevereiro. Ele começa no planejamento!"
+    },
+    {
+      "id": "v3_s3",
+      "scene": "S3",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s3.mp3",
+      "t_start": 10.016,
+      "t_end": 14.672,
+      "duration": 4.656,
+      "text": "E no primeiro dia do ano, a gente libera a nossa primeira coleção completa de estreia!"
+    },
+    {
+      "id": "v3_s4",
+      "scene": "S4",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s4.mp3",
+      "t_start": 14.852,
+      "t_end": 19.964,
+      "duration": 5.112,
+      "text": "Vai ter kit de boas-vindas, temas inéditos, e um presente especial pra quem chegar primeiro!"
+    },
+    {
+      "id": "v3_s5",
+      "scene": "S5",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s5.mp3",
+      "t_start": 20.184,
+      "t_end": 25.176,
+      "duration": 4.992,
+      "text": "E você já pode escolher com a gente: qual tema não pode faltar na sua sala em 2027?"
+    },
+    {
+      "id": "v3_s6",
+      "scene": "S6",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s6.mp3",
+      "t_start": 25.656,
+      "t_end": 29.856,
+      "duration": 4.2,
+      "text": "Comenta aqui embaixo! Os temas mais pedidos entram direto na estreia!"
+    },
+    {
+      "id": "v3_s7",
+      "scene": "S7",
+      "file": "C:\\Users\\PICHAU\\.gemini\\antigravity\\scratch\\motion-video-library\\brands\\atelie-brincante\\video_03_fechamento_grade\\audio\\v3_s7.mp3",
+      "t_start": 30.376,
+      "t_end": 35.848,
+      "duration": 5.472,
+      "text": "A contagem regressiva já começou! Dia primeiro de janeiro, as portas se abrem!"
+    }
+  ],
+  "words": [
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c0",
+      "chunk_start": 0.206,
+      "chunk_end": 1.3728,
+      "word_idx": 0,
+      "text": "Muita",
+      "t_start": 0.206,
+      "t_end": 0.4962,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c0",
+      "chunk_start": 0.206,
+      "chunk_end": 1.3728,
+      "word_idx": 1,
+      "text": "gente",
+      "t_start": 0.4962,
+      "t_end": 0.7194,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c0",
+      "chunk_start": 0.206,
+      "chunk_end": 1.3728,
+      "word_idx": 2,
+      "text": "perguntou",
+      "t_start": 0.7194,
+      "t_end": 1.2328,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c1",
+      "chunk_start": 1.4448,
+      "chunk_end": 2.3438,
+      "word_idx": 0,
+      "text": "por",
+      "t_start": 1.4448,
+      "t_end": 1.5452,
+      "highlight": true
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c1",
+      "chunk_start": 1.4448,
+      "chunk_end": 2.3438,
+      "word_idx": 1,
+      "text": "que",
+      "t_start": 1.5453,
+      "t_end": 1.735,
+      "highlight": true
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c1",
+      "chunk_start": 1.4448,
+      "chunk_end": 2.3438,
+      "word_idx": 2,
+      "text": "primeiro",
+      "t_start": 1.735,
+      "t_end": 2.2038,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c2",
+      "chunk_start": 2.2038,
+      "chunk_end": 2.9576,
+      "word_idx": 0,
+      "text": "de",
+      "t_start": 2.2038,
+      "t_end": 2.2707,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c2",
+      "chunk_start": 2.2038,
+      "chunk_end": 2.9576,
+      "word_idx": 1,
+      "text": "janeiro",
+      "t_start": 2.2707,
+      "t_end": 2.7283,
+      "highlight": true
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c2",
+      "chunk_start": 2.2038,
+      "chunk_end": 2.9576,
+      "word_idx": 2,
+      "text": "de",
+      "t_start": 2.7283,
+      "t_end": 2.8176,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c3",
+      "chunk_start": 2.8176,
+      "chunk_end": 3.4821,
+      "word_idx": 0,
+      "text": "dois",
+      "t_start": 2.8176,
+      "t_end": 3.052,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c3",
+      "chunk_start": 2.8176,
+      "chunk_end": 3.4821,
+      "word_idx": 1,
+      "text": "mil",
+      "t_start": 3.052,
+      "t_end": 3.2975,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c3",
+      "chunk_start": 2.8176,
+      "chunk_end": 3.4821,
+      "word_idx": 2,
+      "text": "e",
+      "t_start": 3.2975,
+      "t_end": 3.3421,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c4",
+      "chunk_start": 3.3421,
+      "chunk_end": 4.1183,
+      "word_idx": 0,
+      "text": "vinte",
+      "t_start": 3.3421,
+      "t_end": 3.543,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c4",
+      "chunk_start": 3.3421,
+      "chunk_end": 4.1183,
+      "word_idx": 1,
+      "text": "e",
+      "t_start": 3.543,
+      "t_end": 3.5542,
+      "highlight": false
+    },
+    {
+      "scene": "S1",
+      "chunk_id": "v3_s1_c4",
+      "chunk_start": 3.3421,
+      "chunk_end": 4.1183,
+      "word_idx": 2,
+      "text": "sete",
+      "t_start": 3.5542,
+      "t_end": 3.9783,
+      "highlight": true
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c0",
+      "chunk_start": 4.5438,
+      "chunk_end": 5.2307,
+      "word_idx": 0,
+      "text": "Porque",
+      "t_start": 4.5438,
+      "t_end": 4.7893,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c0",
+      "chunk_start": 4.5438,
+      "chunk_end": 5.2307,
+      "word_idx": 1,
+      "text": "um",
+      "t_start": 4.7893,
+      "t_end": 4.9344,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c0",
+      "chunk_start": 4.5438,
+      "chunk_end": 5.2307,
+      "word_idx": 2,
+      "text": "ano",
+      "t_start": 4.9344,
+      "t_end": 5.0907,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c1",
+      "chunk_start": 5.0907,
+      "chunk_end": 6.8825,
+      "word_idx": 0,
+      "text": "letivo",
+      "t_start": 5.0907,
+      "t_end": 5.671,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c1",
+      "chunk_start": 5.0907,
+      "chunk_end": 6.8825,
+      "word_idx": 1,
+      "text": "inesquecível",
+      "t_start": 5.671,
+      "t_end": 6.5081,
+      "highlight": true
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c1",
+      "chunk_start": 5.0907,
+      "chunk_end": 6.8825,
+      "word_idx": 2,
+      "text": "não",
+      "t_start": 6.5081,
+      "t_end": 6.7425,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c2",
+      "chunk_start": 6.7425,
+      "chunk_end": 7.8535,
+      "word_idx": 0,
+      "text": "começa",
+      "t_start": 6.7425,
+      "t_end": 7.1331,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c2",
+      "chunk_start": 6.7425,
+      "chunk_end": 7.8535,
+      "word_idx": 1,
+      "text": "em",
+      "t_start": 7.1331,
+      "t_end": 7.1777,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c2",
+      "chunk_start": 6.7425,
+      "chunk_end": 7.8535,
+      "word_idx": 2,
+      "text": "fevereiro",
+      "t_start": 7.1778,
+      "t_end": 7.7135,
+      "highlight": true
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c3",
+      "chunk_start": 8.026,
+      "chunk_end": 8.8803,
+      "word_idx": 0,
+      "text": "Ele",
+      "t_start": 8.026,
+      "t_end": 8.238,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c3",
+      "chunk_start": 8.026,
+      "chunk_end": 8.8803,
+      "word_idx": 1,
+      "text": "começa",
+      "t_start": 8.238,
+      "t_end": 8.6621,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c3",
+      "chunk_start": 8.026,
+      "chunk_end": 8.8803,
+      "word_idx": 2,
+      "text": "no",
+      "t_start": 8.6621,
+      "t_end": 8.7403,
+      "highlight": false
+    },
+    {
+      "scene": "S2",
+      "chunk_id": "v3_s2_c4",
+      "chunk_start": 8.7403,
+      "chunk_end": 9.628,
+      "word_idx": 0,
+      "text": "planejamento",
+      "t_start": 8.7403,
+      "t_end": 9.488,
+      "highlight": true
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c0",
+      "chunk_start": 10.062,
+      "chunk_end": 10.7823,
+      "word_idx": 0,
+      "text": "E",
+      "t_start": 10.062,
+      "t_end": 10.129,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c0",
+      "chunk_start": 10.062,
+      "chunk_end": 10.7823,
+      "word_idx": 1,
+      "text": "no",
+      "t_start": 10.129,
+      "t_end": 10.2071,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c0",
+      "chunk_start": 10.062,
+      "chunk_end": 10.7823,
+      "word_idx": 2,
+      "text": "primeiro",
+      "t_start": 10.2071,
+      "t_end": 10.6423,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c1",
+      "chunk_start": 10.6423,
+      "chunk_end": 11.3404,
+      "word_idx": 0,
+      "text": "dia",
+      "t_start": 10.6423,
+      "t_end": 10.8432,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c1",
+      "chunk_start": 10.6423,
+      "chunk_end": 11.3404,
+      "word_idx": 1,
+      "text": "do",
+      "t_start": 10.8433,
+      "t_end": 10.966,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c1",
+      "chunk_start": 10.6423,
+      "chunk_end": 11.3404,
+      "word_idx": 2,
+      "text": "ano",
+      "t_start": 10.966,
+      "t_end": 11.2004,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c2",
+      "chunk_start": 11.379,
+      "chunk_end": 12.1662,
+      "word_idx": 0,
+      "text": "a",
+      "t_start": 11.379,
+      "t_end": 11.4347,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c2",
+      "chunk_start": 11.379,
+      "chunk_end": 12.1662,
+      "word_idx": 1,
+      "text": "gente",
+      "t_start": 11.4347,
+      "t_end": 11.6803,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c2",
+      "chunk_start": 11.379,
+      "chunk_end": 12.1662,
+      "word_idx": 2,
+      "text": "libera",
+      "t_start": 11.6803,
+      "t_end": 12.0262,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c3",
+      "chunk_start": 12.0263,
+      "chunk_end": 12.914,
+      "word_idx": 0,
+      "text": "a",
+      "t_start": 12.0263,
+      "t_end": 12.0374,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c3",
+      "chunk_start": 12.0263,
+      "chunk_end": 12.914,
+      "word_idx": 1,
+      "text": "nossa",
+      "t_start": 12.0374,
+      "t_end": 12.2606,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c3",
+      "chunk_start": 12.0263,
+      "chunk_end": 12.914,
+      "word_idx": 2,
+      "text": "primeira",
+      "t_start": 12.2606,
+      "t_end": 12.774,
+      "highlight": true
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c4",
+      "chunk_start": 12.774,
+      "chunk_end": 14.0078,
+      "word_idx": 0,
+      "text": "coleção",
+      "t_start": 12.774,
+      "t_end": 13.1758,
+      "highlight": true
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c4",
+      "chunk_start": 12.774,
+      "chunk_end": 14.0078,
+      "word_idx": 1,
+      "text": "completa",
+      "t_start": 13.1758,
+      "t_end": 13.8008,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c4",
+      "chunk_start": 12.774,
+      "chunk_end": 14.0078,
+      "word_idx": 2,
+      "text": "de",
+      "t_start": 13.8008,
+      "t_end": 13.8678,
+      "highlight": false
+    },
+    {
+      "scene": "S3",
+      "chunk_id": "v3_s3_c5",
+      "chunk_start": 13.8678,
+      "chunk_end": 14.4765,
+      "word_idx": 0,
+      "text": "estreia",
+      "t_start": 13.8678,
+      "t_end": 14.3365,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c0",
+      "chunk_start": 14.8962,
+      "chunk_end": 15.7774,
+      "word_idx": 0,
+      "text": "Vai",
+      "t_start": 14.8962,
+      "t_end": 15.1175,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c0",
+      "chunk_start": 14.8962,
+      "chunk_end": 15.7774,
+      "word_idx": 1,
+      "text": "ter",
+      "t_start": 15.1175,
+      "t_end": 15.2723,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c0",
+      "chunk_start": 14.8962,
+      "chunk_end": 15.7774,
+      "word_idx": 2,
+      "text": "kit",
+      "t_start": 15.2723,
+      "t_end": 15.6374,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c1",
+      "chunk_start": 15.6374,
+      "chunk_end": 16.8504,
+      "word_idx": 0,
+      "text": "de",
+      "t_start": 15.6374,
+      "t_end": 15.7037,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c1",
+      "chunk_start": 15.6374,
+      "chunk_end": 16.8504,
+      "word_idx": 1,
+      "text": "boas-vindas",
+      "t_start": 15.7038,
+      "t_end": 16.3564,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c1",
+      "chunk_start": 15.6374,
+      "chunk_end": 16.8504,
+      "word_idx": 2,
+      "text": "temas",
+      "t_start": 16.5002,
+      "t_end": 16.7104,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c2",
+      "chunk_start": 16.7104,
+      "chunk_end": 17.8239,
+      "word_idx": 0,
+      "text": "inéditos",
+      "t_start": 16.7104,
+      "t_end": 17.3631,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c2",
+      "chunk_start": 16.7104,
+      "chunk_end": 17.8239,
+      "word_idx": 1,
+      "text": "e",
+      "t_start": 17.5511,
+      "t_end": 17.6175,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c2",
+      "chunk_start": 16.7104,
+      "chunk_end": 17.8239,
+      "word_idx": 2,
+      "text": "um",
+      "t_start": 17.6175,
+      "t_end": 17.6839,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c3",
+      "chunk_start": 17.6839,
+      "chunk_end": 18.8858,
+      "word_idx": 0,
+      "text": "presente",
+      "t_start": 17.6839,
+      "t_end": 18.0268,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c3",
+      "chunk_start": 17.6839,
+      "chunk_end": 18.8858,
+      "word_idx": 1,
+      "text": "especial",
+      "t_start": 18.0268,
+      "t_end": 18.602,
+      "highlight": true
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c3",
+      "chunk_start": 17.6839,
+      "chunk_end": 18.8858,
+      "word_idx": 2,
+      "text": "pra",
+      "t_start": 18.602,
+      "t_end": 18.7458,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c4",
+      "chunk_start": 18.7458,
+      "chunk_end": 19.7929,
+      "word_idx": 0,
+      "text": "quem",
+      "t_start": 18.7458,
+      "t_end": 18.8896,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c4",
+      "chunk_start": 18.7458,
+      "chunk_end": 19.7929,
+      "word_idx": 1,
+      "text": "chegar",
+      "t_start": 18.8896,
+      "t_end": 19.1883,
+      "highlight": false
+    },
+    {
+      "scene": "S4",
+      "chunk_id": "v3_s4_c4",
+      "chunk_start": 18.7458,
+      "chunk_end": 19.7929,
+      "word_idx": 2,
+      "text": "primeiro",
+      "t_start": 19.1883,
+      "t_end": 19.6529,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c0",
+      "chunk_start": 20.23,
+      "chunk_end": 20.7271,
+      "word_idx": 0,
+      "text": "E",
+      "t_start": 20.23,
+      "t_end": 20.297,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c0",
+      "chunk_start": 20.23,
+      "chunk_end": 20.7271,
+      "word_idx": 1,
+      "text": "você",
+      "t_start": 20.297,
+      "t_end": 20.509,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c0",
+      "chunk_start": 20.23,
+      "chunk_end": 20.7271,
+      "word_idx": 2,
+      "text": "já",
+      "t_start": 20.509,
+      "t_end": 20.5871,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c1",
+      "chunk_start": 20.5871,
+      "chunk_end": 21.341,
+      "word_idx": 0,
+      "text": "pode",
+      "t_start": 20.5871,
+      "t_end": 20.788,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c1",
+      "chunk_start": 20.5871,
+      "chunk_end": 21.341,
+      "word_idx": 1,
+      "text": "escolher",
+      "t_start": 20.788,
+      "t_end": 21.0893,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c1",
+      "chunk_start": 20.5871,
+      "chunk_end": 21.341,
+      "word_idx": 2,
+      "text": "com",
+      "t_start": 21.0894,
+      "t_end": 21.201,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c2",
+      "chunk_start": 21.201,
+      "chunk_end": 22.1445,
+      "word_idx": 0,
+      "text": "a",
+      "t_start": 21.201,
+      "t_end": 21.2456,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c2",
+      "chunk_start": 21.201,
+      "chunk_end": 22.1445,
+      "word_idx": 1,
+      "text": "gente",
+      "t_start": 21.2456,
+      "t_end": 21.6139,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c2",
+      "chunk_start": 21.201,
+      "chunk_end": 22.1445,
+      "word_idx": 2,
+      "text": "qual",
+      "t_start": 21.8148,
+      "t_end": 22.0045,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c3",
+      "chunk_start": 22.0045,
+      "chunk_end": 22.8253,
+      "word_idx": 0,
+      "text": "tema",
+      "t_start": 22.0045,
+      "t_end": 22.3059,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c3",
+      "chunk_start": 22.0045,
+      "chunk_end": 22.8253,
+      "word_idx": 1,
+      "text": "não",
+      "t_start": 22.3059,
+      "t_end": 22.451,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c3",
+      "chunk_start": 22.0045,
+      "chunk_end": 22.8253,
+      "word_idx": 2,
+      "text": "pode",
+      "t_start": 22.451,
+      "t_end": 22.6853,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c4",
+      "chunk_start": 22.6853,
+      "chunk_end": 23.4838,
+      "word_idx": 0,
+      "text": "faltar",
+      "t_start": 22.6853,
+      "t_end": 23.0536,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c4",
+      "chunk_start": 22.6853,
+      "chunk_end": 23.4838,
+      "word_idx": 1,
+      "text": "na",
+      "t_start": 23.0536,
+      "t_end": 23.1541,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c4",
+      "chunk_start": 22.6853,
+      "chunk_end": 23.4838,
+      "word_idx": 2,
+      "text": "sua",
+      "t_start": 23.1541,
+      "t_end": 23.3438,
+      "highlight": true
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c5",
+      "chunk_start": 23.3438,
+      "chunk_end": 25.0017,
+      "word_idx": 0,
+      "text": "sala",
+      "t_start": 23.3438,
+      "t_end": 23.6786,
+      "highlight": false
+    },
+    {
+      "scene": "S5",
+      "chunk_id": "v3_s5_c5",
+      "chunk_start": 23.3438,
+      "chunk_end": 25.0017,
+      "word_idx": 1,
+      "text": "em 2027",
+      "t_start": 23.6786,
+      "t_end": 24.8617,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c0",
+      "chunk_start": 25.7118,
+      "chunk_end": 26.8898,
+      "word_idx": 0,
+      "text": "Comenta",
+      "t_start": 25.7118,
+      "t_end": 26.0689,
+      "highlight": true
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c0",
+      "chunk_start": 25.7118,
+      "chunk_end": 26.8898,
+      "word_idx": 1,
+      "text": "aqui",
+      "t_start": 26.069,
+      "t_end": 26.2364,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c0",
+      "chunk_start": 25.7118,
+      "chunk_end": 26.8898,
+      "word_idx": 2,
+      "text": "embaixo",
+      "t_start": 26.2364,
+      "t_end": 26.7498,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c1",
+      "chunk_start": 27.0524,
+      "chunk_end": 27.9625,
+      "word_idx": 0,
+      "text": "Os",
+      "t_start": 27.0524,
+      "t_end": 27.1752,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c1",
+      "chunk_start": 27.0524,
+      "chunk_end": 27.9625,
+      "word_idx": 1,
+      "text": "temas",
+      "t_start": 27.1752,
+      "t_end": 27.4877,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c1",
+      "chunk_start": 27.0524,
+      "chunk_end": 27.9625,
+      "word_idx": 2,
+      "text": "mais",
+      "t_start": 27.4877,
+      "t_end": 27.8225,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c2",
+      "chunk_start": 27.8225,
+      "chunk_end": 29.1455,
+      "word_idx": 0,
+      "text": "pedidos",
+      "t_start": 27.8225,
+      "t_end": 28.3359,
+      "highlight": true
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c2",
+      "chunk_start": 27.8225,
+      "chunk_end": 29.1455,
+      "word_idx": 1,
+      "text": "entram",
+      "t_start": 28.3359,
+      "t_end": 28.6707,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c2",
+      "chunk_start": 27.8225,
+      "chunk_end": 29.1455,
+      "word_idx": 2,
+      "text": "direto",
+      "t_start": 28.6707,
+      "t_end": 29.0055,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c3",
+      "chunk_start": 29.0055,
+      "chunk_end": 29.6812,
+      "word_idx": 0,
+      "text": "na",
+      "t_start": 29.0055,
+      "t_end": 29.0837,
+      "highlight": false
+    },
+    {
+      "scene": "S6",
+      "chunk_id": "v3_s6_c3",
+      "chunk_start": 29.0055,
+      "chunk_end": 29.6812,
+      "word_idx": 1,
+      "text": "estreia",
+      "t_start": 29.0837,
+      "t_end": 29.5412,
+      "highlight": true
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c0",
+      "chunk_start": 30.4226,
+      "chunk_end": 32.1649,
+      "word_idx": 0,
+      "text": "A",
+      "t_start": 30.4226,
+      "t_end": 30.5135,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c0",
+      "chunk_start": 30.4226,
+      "chunk_end": 32.1649,
+      "word_idx": 1,
+      "text": "contagem",
+      "t_start": 30.5135,
+      "t_end": 31.184,
+      "highlight": true
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c0",
+      "chunk_start": 30.4226,
+      "chunk_end": 32.1649,
+      "word_idx": 2,
+      "text": "regressiva",
+      "t_start": 31.184,
+      "t_end": 32.0249,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c1",
+      "chunk_start": 32.0249,
+      "chunk_end": 33.4376,
+      "word_idx": 0,
+      "text": "já",
+      "t_start": 32.0249,
+      "t_end": 32.218,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c1",
+      "chunk_start": 32.0249,
+      "chunk_end": 33.4376,
+      "word_idx": 1,
+      "text": "começou",
+      "t_start": 32.218,
+      "t_end": 32.7294,
+      "highlight": true
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c1",
+      "chunk_start": 32.0249,
+      "chunk_end": 33.4376,
+      "word_idx": 2,
+      "text": "Dia",
+      "t_start": 33.059,
+      "t_end": 33.2976,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c2",
+      "chunk_start": 33.2976,
+      "chunk_end": 34.4149,
+      "word_idx": 0,
+      "text": "primeiro",
+      "t_start": 33.2976,
+      "t_end": 33.7407,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c2",
+      "chunk_start": 33.2976,
+      "chunk_end": 34.4149,
+      "word_idx": 1,
+      "text": "de",
+      "t_start": 33.7408,
+      "t_end": 33.7976,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c2",
+      "chunk_start": 33.2976,
+      "chunk_end": 34.4149,
+      "word_idx": 2,
+      "text": "janeiro",
+      "t_start": 33.7976,
+      "t_end": 34.2749,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c3",
+      "chunk_start": 34.4226,
+      "chunk_end": 35.2898,
+      "word_idx": 0,
+      "text": "as",
+      "t_start": 34.4226,
+      "t_end": 34.593,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c3",
+      "chunk_start": 34.4226,
+      "chunk_end": 35.2898,
+      "word_idx": 1,
+      "text": "portas",
+      "t_start": 34.593,
+      "t_end": 35.0021,
+      "highlight": true
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c3",
+      "chunk_start": 34.4226,
+      "chunk_end": 35.2898,
+      "word_idx": 2,
+      "text": "se",
+      "t_start": 35.0021,
+      "t_end": 35.1498,
+      "highlight": false
+    },
+    {
+      "scene": "S7",
+      "chunk_id": "v3_s7_c4",
+      "chunk_start": 35.1499,
+      "chunk_end": 35.6649,
+      "word_idx": 0,
+      "text": "abrem",
+      "t_start": 35.1499,
+      "t_end": 35.5249,
+      "highlight": true
+    }
+  ],
+  "sfx_events": [
+    {
+      "time_sec": 0.04,
+      "type": "whoosh_punch",
+      "gain": 0.56,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 0.81,
+      "type": "ui_pop",
+      "gain": 0.52,
+      "pan": -0.25
+    },
+    {
+      "time_sec": 1.31,
+      "type": "ui_pop",
+      "gain": 0.52,
+      "pan": 0.25
+    },
+    {
+      "time_sec": 1.81,
+      "type": "ui_pop",
+      "gain": 0.52,
+      "pan": -0.15
+    },
+    {
+      "time_sec": 4.288,
+      "type": "whoosh_up",
+      "gain": 0.5,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 5.438,
+      "type": "paper_flip",
+      "gain": 0.65,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 8.74,
+      "type": "ui_ding",
+      "gain": 0.52,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 9.816,
+      "type": "whoosh_punch",
+      "gain": 0.54,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 10.076,
+      "type": "tape_pop",
+      "gain": 0.72,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 11.366,
+      "type": "riser_reveal",
+      "gain": 0.45,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 14.672,
+      "type": "whoosh_up",
+      "gain": 0.5,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 15.272,
+      "type": "ui_pop",
+      "gain": 0.62,
+      "pan": -0.2
+    },
+    {
+      "time_sec": 16.5,
+      "type": "ui_pop",
+      "gain": 0.62,
+      "pan": 0.2
+    },
+    {
+      "time_sec": 17.684,
+      "type": "ui_ding",
+      "gain": 0.6,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 19.964,
+      "type": "whoosh_punch",
+      "gain": 0.52,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 20.584,
+      "type": "ui_pop",
+      "gain": 0.34,
+      "pan": -0.15
+    },
+    {
+      "time_sec": 21.034,
+      "type": "ui_pop",
+      "gain": 0.34,
+      "pan": 0.15
+    },
+    {
+      "time_sec": 21.484,
+      "type": "ui_pop",
+      "gain": 0.34,
+      "pan": -0.15
+    },
+    {
+      "time_sec": 21.934,
+      "type": "ui_pop",
+      "gain": 0.34,
+      "pan": 0.15
+    },
+    {
+      "time_sec": 24.626,
+      "type": "sharp_click",
+      "gain": 0.6,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 25.396,
+      "type": "sharp_click",
+      "gain": 0.9,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 25.906,
+      "type": "ui_pop",
+      "gain": 0.32,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 26.066,
+      "type": "ui_pop",
+      "gain": 0.32,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 26.226,
+      "type": "ui_pop",
+      "gain": 0.32,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 26.386,
+      "type": "ui_pop",
+      "gain": 0.32,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 29.856,
+      "type": "paper_flip",
+      "gain": 0.52,
+      "pan": 0.0
+    },
+    {
+      "time_sec": 29.936,
+      "type": "school_bell",
+      "gain": 0.48,
+      "pan": 0.0
+    }
+  ]
+}

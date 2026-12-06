@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Vídeo 03: Por que 01.01.2027?</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 720px; height: 1280px; overflow: hidden;
+    background: #22040B; font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage {
+    position: relative; width: 720px; height: 1280px;
+    overflow: hidden; background: #651424; perspective: 1400px;
+  }
+  .scene {
+    position: absolute; inset: 0; opacity: 0;
+    transform-style: preserve-3d; overflow: hidden;
+  }
+  .bg-burgundy-wall {
+    position: absolute; inset: -30px;
+    background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat;
+  }
+  .bg-vignette {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, rgba(101,20,36,0.08) 12%, rgba(36,4,12,0.58) 72%, rgba(16,1,5,0.90) 100%);
+  }
+  .bg-cream-studio {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, #FBF0DF 0%, #FBF0DF 68%, #F2DEC6 100%);
+  }
+  .line-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(101,20,36,0.065) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(101,20,36,0.065) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .dot-grid {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(101,20,36,0.13) 1.5px, transparent 1.5px);
+    background-size: 32px 32px;
+  }
+  .orange-burg-bg {
+    position: absolute; inset: -40px;
+    background:
+      radial-gradient(circle at 50% 34%, rgba(255,88,37,0.85) 0%, rgba(168,36,28,0.65) 38%, rgba(101,20,36,1) 74%, #2B0610 100%);
+  }
+
+  /* ---- S1: Giant 01.01.2027 + 3 Floating Question Bubbles ---- */
+  #s1-date-hero {
+    position: absolute; left: 50%; top: 42%;
+    transform: translate(-50%, -50%);
+    font-family: Georgia, serif; font-size: 98px; font-weight: 700;
+    letter-spacing: 2px; color: #FFF4EC; white-space: nowrap;
+    text-shadow: 0 0 12px #FFF4EC, 0 0 32px #FF5825, 0 0 68px rgba(255,88,37,0.85);
+  }
+  .q-bubble {
+    position: absolute; padding: 16px 32px; border-radius: 999px;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    font-size: 29px; font-weight: 800; letter-spacing: -0.3px;
+    box-shadow: 0 16px 40px rgba(14,1,5,0.62);
+    opacity: 0; white-space: nowrap;
+  }
+  .q-bubble.cream { background: #FFF4EC; color: #651424; border: 3px solid #FFC4A3; }
+  .q-bubble.orange { background: #FF5825; color: #FFF4EC; }
+
+  /* ---- S2: 3D Flip Year Card 2026 -> 2027 + JAN--FEV Timeline ---- */
+  #s2-year-stage {
+    position: absolute; left: 50%; top: 34%;
+    width: 460px; height: 260px; margin: -130px 0 0 -230px;
+    perspective: 1200px;
+  }
+  #s2-year-card {
+    position: relative; width: 100%; height: 100%;
+    transform-style: preserve-3d;
+  }
+  .year-face {
+    position: absolute; inset: 0; border-radius: 28px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 132px; font-weight: 700;
+    backface-visibility: hidden;
+    box-shadow: 0 28px 65px rgba(101,20,36,0.22);
+  }
+  .year-2026 {
+    background: #E2DCD5; color: #8A8078; border: 4px solid #C8BEB4;
+  }
+  .year-2027 {
+    background: linear-gradient(145deg, #FF5825 0%, #D93B0E 100%);
+    color: #FFF4EC; border: 5px solid #FFC4A3;
+    transform: rotateX(180deg);
+    text-shadow: 0 8px 26px rgba(101,20,36,0.35);
+  }
+  #s2-timeline-wrap {
+    position: absolute; left: 66px; right: 66px; top: 58%;
+    height: 180px; opacity: 0;
+  }
+  .tl-track {
+    position: absolute; left: 40px; right: 40px; top: 82px;
+    height: 10px; border-radius: 5px; background: #E3CFC0;
+    overflow: hidden;
+  }
+  #s2-tl-fill {
+    width: 0%; height: 100%; background: linear-gradient(90deg, #FF5825, #651424);
+  }
+  .tl-node {
+    position: absolute; top: 66px; width: 42px; height: 42px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", sans-serif; font-weight: 800; font-size: 16px;
+  }
+  #s2-node-jan {
+    left: 24px; background: #FF5825; color: #FFF4EC;
+    box-shadow: 0 0 0 8px rgba(255,88,37,0.22), 0 10px 24px rgba(255,88,37,0.45);
+  }
+  #s2-node-fev {
+    right: 24px; background: #D7C6B9; color: #651424;
+  }
+  .tl-label {
+    position: absolute; top: 120px;
+    font-family: "Segoe UI", sans-serif; font-weight: 800; font-size: 24px;
+    color: #651424;
+  }
+  #s2-pin-badge {
+    position: absolute; left: 0px; top: 0px;
+    padding: 10px 22px; border-radius: 14px;
+    background: #651424; color: #FFF4EC;
+    font-family: "Segoe UI", sans-serif; font-size: 22px; font-weight: 800;
+    box-shadow: 0 12px 28px rgba(101,20,36,0.32);
+    opacity: 0;
+  }
+
+  /* ---- S3: Sealed 3D Atelier Box + DROP 01 Badge ---- */
+  #s3-box-wrap {
+    position: absolute; left: 50%; top: 43%;
+    width: 580px; height: 580px; margin: -290px 0 0 -290px;
+  }
+  #s3-box-wrap img {
+    width: 100%; height: 100%; object-fit: cover;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 56%, transparent 74%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 56%, transparent 74%);
+  }
+  #s3-glow-ring {
+    position: absolute; left: 50%; top: 43%;
+    width: 520px; height: 520px; margin: -260px 0 0 -260px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,88,37,0.42) 0%, rgba(255,196,163,0.12) 45%, transparent 72%);
+    mix-blend-mode: screen;
+  }
+  #s3-drop-pill {
+    position: absolute; left: 50%; top: 15%;
+    transform: translateX(-50%);
+    padding: 14px 36px; border-radius: 999px;
+    background: #FF5825; color: #FFF4EC;
+    border: 3px solid #FFC4A3;
+    font-family: "Segoe UI", sans-serif; font-size: 28px; font-weight: 900; letter-spacing: 2px;
+    box-shadow: 0 14px 36px rgba(255,88,37,0.52);
+    opacity: 0;
+  }
+
+  /* ---- S4: 3 Beat-Synced Spoiler Cards on Cream Studio ---- */
+  .s4-stage-card {
+    position: absolute; inset: 0; opacity: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding-bottom: 130px;
+  }
+  .s4-tag {
+    padding: 12px 30px; border-radius: 999px;
+    font-family: "Segoe UI", sans-serif; font-size: 26px; font-weight: 900; letter-spacing: 1px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 28px rgba(101,20,36,0.22);
+  }
+  .s4-tag.orange { background: #FF5825; color: #FFF4EC; }
+  .s4-tag.burg { background: #651424; color: #FFF4EC; }
+  .s4-3d-img {
+    width: 500px; height: 500px; object-fit: contain;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+  }
+  #s4-fan-wrap {
+    position: relative; width: 520px; height: 470px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .fan-card {
+    position: absolute; width: 280px; height: 380px; border-radius: 24px;
+    overflow: hidden; border: 5px solid #FFF4EC;
+    box-shadow: 0 24px 55px rgba(101,20,36,0.32);
+    background: #651424;
+  }
+  .fan-card img { width: 100%; height: 100%; object-fit: cover; filter: blur(9px) brightness(0.95); transform: scale(1.1); }
+  #s4-q-badge {
+    position: relative; z-index: 10;
+    width: 128px; height: 128px; border-radius: 50%;
+    background: #FF5825; color: #FFF4EC; border: 6px solid #FFF4EC;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 74px; font-weight: 700;
+    box-shadow: 0 18px 46px rgba(101,20,36,0.45), 0 0 36px rgba(255,88,37,0.6);
+  }
+
+  /* ---- S5: Interactive 3D Theme Selector Carousel + Vector Cursor ---- */
+  #s5-ui-card {
+    position: absolute; left: 50%; top: 41%;
+    width: 600px; height: 440px; margin: -220px 0 0 -300px;
+    border-radius: 32px; background: #FFF4EC;
+    border: 4px solid #FFC4A3;
+    box-shadow: 0 38px 90px rgba(20,2,6,0.68);
+    padding: 36px 32px; overflow: hidden;
+  }
+  .s5-ui-hdr {
+    font-family: "Segoe UI", sans-serif; font-size: 24px; font-weight: 800;
+    color: #651424; text-transform: uppercase; letter-spacing: 1.5px;
+    text-align: center; margin-bottom: 26px;
+  }
+  .s5-pills-grid {
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;
+  }
+  .theme-pill {
+    padding: 16px 28px; border-radius: 999px;
+    background: #FCE3D2; color: #651424;
+    border: 3px solid #FFC4A3;
+    font-family: "Segoe UI", sans-serif; font-size: 27px; font-weight: 800;
+    box-shadow: 0 8px 18px rgba(101,20,36,0.12);
+  }
+  .theme-pill.active {
+    background: #FF5825; color: #FFF4EC; border-color: #651424;
+    box-shadow: 0 12px 30px rgba(255,88,37,0.45);
+  }
+  #s5-cursor {
+    position: absolute; left: 0; top: 0; width: 64px; height: 64px; z-index: 30;
+    filter: drop-shadow(0 10px 14px rgba(15,2,6,0.48));
+  }
+
+  /* ---- S6: Dead Silence + Sharp Click + Live Comment Bubble ---- */
+  #s6-comment-box {
+    position: absolute; left: 50%; top: 41%;
+    width: 600px; min-height: 210px; margin: -105px 0 0 -300px;
+    border-radius: 30px; background: #FFF4EC;
+    border: 5px solid #FF5825;
+    box-shadow: 0 34px 85px rgba(10,1,4,0.88), 0 0 46px rgba(255,88,37,0.48);
+    padding: 32px 36px; display: flex; flex-direction: column; justify-content: center;
+  }
+  .s6-top-row {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 18px;
+  }
+  .s6-mini-dot {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: #FF5825; color: #FFF4EC; display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", sans-serif; font-weight: 900; font-size: 22px;
+  }
+  .s6-handle {
+    font-family: "Segoe UI", sans-serif; font-size: 22px; font-weight: 800; color: #651424;
+  }
+  #s6-typed {
+    font-family: Georgia, serif; font-size: 38px; font-weight: 700; color: #651424;
+    line-height: 1.25;
+  }
+  .s6-cursor-bar {
+    display: inline-block; width: 4px; height: 38px; background: #FF5825;
+    vertical-align: middle; margin-left: 4px;
+  }
+  .s6-spark {
+    position: absolute; font-size: 46px; opacity: 0;
+  }
+
+  /* ---- S7: FINALE — 100% SOLID OPAQUE 3D CALENDAR DATE CARD ---- */
+  #s7-bg-panel {
+    position: absolute; inset: 0;
+    background: url("assets/wall_panel_3d_craft.jpg") center/cover no-repeat;
+    opacity: 0.16; filter: blur(8px) brightness(0.58);
+  }
+  #s7-top-logo-wrap {
+    position: absolute; left: 50%; top: 18%;
+    width: 220px; height: 220px; margin: -110px 0 0 -110px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s7-top-halo {
+    position: absolute; inset: -14px; border-radius: 50%;
+    border: 3px solid rgba(255,88,37,0.78);
+    background: radial-gradient(circle, rgba(255,244,236,0.70) 0%, rgba(255,88,37,0.34) 55%, rgba(101,20,36,0) 78%);
+    filter: blur(12px);
+  }
+  #s7-top-logo {
+    position: relative; width: 175px; height: 175px; object-fit: contain;
+    filter: blur(19px);
+  }
+  #s7-card-wrap {
+    position: absolute; left: 50%; top: 51%;
+    width: 576px; height: 390px; margin: -195px 0 0 -288px;
+    transform-style: preserve-3d;
+  }
+  #s7-card-solid {
+    position: relative; width: 100%; height: 100%; border-radius: 26px;
+    background-color: #2B0610; border: 4px solid #FF5825;
+    box-shadow: 0 36px 90px rgba(8,1,3,0.92), 0 0 44px rgba(255,88,37,0.62);
+    overflow: hidden;
+  }
+  #s7-card-header {
+    width: 100%; height: 86px; background-color: #FF5825;
+    border-bottom: 5px solid #FFC4A3;
+    display: flex; align-items: center; justify-content: space-evenly; padding: 0 72px;
+  }
+  .s7-ring {
+    width: 24px; height: 48px; border-radius: 12px;
+    background: linear-gradient(180deg, #FFF4EC 0%, #FFC4A3 65%, #D67A4B 100%);
+    border: 2px solid #651424; box-shadow: 0 6px 12px rgba(20,2,6,0.55);
+    transform: translateY(-10px);
+  }
+  #s7-card-body {
+    width: 100%; height: 304px; background-color: #2B0610;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+  }
+  #s7-neon-date {
+    font-family: Georgia, serif; font-size: 88px; font-weight: 700;
+    letter-spacing: 3px; color: #FFF4EC;
+    text-shadow: 0 0 8px #FFF4EC, 0 0 24px #FF5825, 0 0 54px #FF5825, 0 0 105px rgba(255,88,37,0.95);
+  }
+  #s7-sub-tag {
+    font-family: "Segoe UI", sans-serif; font-size: 22px; font-weight: 800;
+    letter-spacing: 5px; color: #FFC4A3; opacity: 0.92;
+  }
+
+  /* ---- Z4: CENTERED KARAOKE CAPTIONS ---- */
+  #kinetic-caption {
+    position: absolute; left: 36px; right: 36px; bottom: 126px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 10px 14px; z-index: 50; min-height: 110px;
+  }
+  .k-word {
+    display: inline-block; font-family: Georgia, serif;
+    font-size: 45px; font-weight: 700; line-height: 1.15;
+    padding: 5px 12px; border-radius: 14px;
+  }
+  .k-word.on-dark { color: #FFF4EC; text-shadow: 0 5px 22px rgba(14,1,5,0.92); }
+  .k-word.on-dark.hl { background: #FF5825; color: #FFF4EC; box-shadow: 0 10px 28px rgba(255,88,37,0.52); text-shadow: none; }
+  .k-word.on-light { color: #651424; text-shadow: 0 4px 16px rgba(101,20,36,0.12); }
+  .k-word.on-light.hl { background: #FF5825; color: #FFF4EC; box-shadow: 0 10px 26px rgba(255,88,37,0.38); text-shadow: none; }
+
+  #dust-canvas { position: absolute; inset: 0; z-index: 42; pointer-events: none; }
+  #fade-overlay { position: absolute; inset: 0; background: #180208; opacity: 0; z-index: 70; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1: Giant 01.01.2027 + 3 Floating Question Bubbles -->
+  <div id="scene-S1" class="scene">
+    <div class="bg-burgundy-wall" id="s1-bg"></div>
+    <div class="bg-vignette"></div>
+    <div id="s1-date-hero">01.01.2027</div>
+    <div id="s1-q1" class="q-bubble cream" style="left:68px; top:255px;">Por quê?</div>
+    <div id="s1-q2" class="q-bubble orange" style="right:62px; top:300px;">O que vai ter?</div>
+    <div id="s1-q3" class="q-bubble cream" style="left:165px; top:685px;">Como funciona?</div>
+  </div>
+
+  <!-- S2: Cream Studio + 3D Flip 2026->2027 + JAN--FEV Timeline -->
+  <div id="scene-S2" class="scene">
+    <div class="bg-cream-studio"></div>
+    <div class="line-grid"></div>
+    <div id="s2-year-stage">
+      <div id="s2-year-card">
+        <div class="year-face year-2026">2026</div>
+        <div class="year-face year-2027">2027</div>
+      </div>
+    </div>
+    <div id="s2-timeline-wrap">
+      <div id="s2-pin-badge">01 JAN • PLANEJAMENTO</div>
+      <div class="tl-track"><div id="s2-tl-fill"></div></div>
+      <div id="s2-node-jan" class="tl-node">01</div>
+      <div id="s2-node-fev" class="tl-node">02</div>
+      <div class="tl-label" style="left:16px;">JAN</div>
+      <div class="tl-label" style="right:18px; opacity:0.5;">FEV</div>
+    </div>
+  </div>
+
+  <!-- S3: Burgundy Wall + Sealed 3D Atelier Box + DROP 01 Badge -->
+  <div id="scene-S3" class="scene">
+    <div class="bg-burgundy-wall"></div>
+    <div class="bg-vignette"></div>
+    <div id="s3-glow-ring"></div>
+    <div id="s3-drop-pill">DROP 01 • 2027</div>
+    <div id="s3-box-wrap"><img src="assets/sealed_atelier_box_3d.jpg" alt="" /></div>
+  </div>
+
+  <!-- S4: Cream Studio + 3 Beat-Synced Spoiler Cards (#01, #02, #03) -->
+  <div id="scene-S4" class="scene">
+    <div class="bg-cream-studio"></div>
+    <div class="dot-grid"></div>
+
+    <div id="s4-card-1" class="s4-stage-card">
+      <div class="s4-tag orange">#01 • KIT BOAS-VINDAS</div>
+      <img class="s4-3d-img" src="assets/classroom_craft_cluster_3d.jpg" alt="" />
+    </div>
+
+    <div id="s4-card-2" class="s4-stage-card">
+      <div class="s4-tag burg">#02 • TEMAS INÉDITOS</div>
+      <div id="s4-fan-wrap">
+        <div class="fan-card" style="transform:translateX(-115px) rotate(-14deg) scale(0.92);"><img src="assets/wall_panel_3d_craft.jpg" alt="" /></div>
+        <div class="fan-card" style="transform:translateX(115px) rotate(14deg) scale(0.92);"><img src="assets/calendar_page_3d.jpg" alt="" /></div>
+        <div class="fan-card" style="transform:translateY(-14px) scale(1.0); z-index:4;"><img src="assets/wall_panel_3d_craft.jpg" alt="" /></div>
+        <div id="s4-q-badge">?</div>
+      </div>
+    </div>
+
+    <div id="s4-card-3" class="s4-stage-card">
+      <div class="s4-tag orange">#03 • PRESENTE SURPRESA</div>
+      <img class="s4-3d-img" src="assets/surprise_gift_3d.jpg" alt="" />
+    </div>
+  </div>
+
+  <!-- S5: Orange->Burgundy + 3D Theme Selector Carousel + Vector Cursor -->
+  <div id="scene-S5" class="scene">
+    <div class="orange-burg-bg" id="s5-bg"></div>
+    <div id="s5-ui-card">
+      <div class="s5-ui-hdr">Qual tema entra na estreia?</div>
+      <div class="s5-pills-grid">
+        <div id="tp-1" class="theme-pill">Fazendinha</div>
+        <div id="tp-2" class="theme-pill">Fundo do Mar</div>
+        <div id="tp-3" class="theme-pill">Aquarela</div>
+        <div id="tp-4" class="theme-pill">Espaço</div>
+        <div id="tp-5" class="theme-pill">Seu tema...</div>
+      </div>
+    </div>
+    <svg id="s5-cursor" viewBox="0 0 64 64">
+      <path d="M12 6 L12 52 L24 40 L34 58 L42 54 L32 36 L48 36 Z" fill="#FFF4EC" stroke="#651424" stroke-width="4" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- S6: Dead Silence + Sharp Click + Live Comment Box -->
+  <div id="scene-S6" class="scene">
+    <div class="bg-burgundy-wall"></div>
+    <div class="bg-vignette"></div>
+    <div id="s6-comment-box">
+      <div class="s6-top-row">
+        <div class="s6-mini-dot">💬</div>
+        <div class="s6-handle">COMENTÁRIOS • ESTREIA 2027</div>
+      </div>
+      <div><span id="s6-typed"></span><span id="s6-bar" class="s6-cursor-bar"></span></div>
+    </div>
+    <div id="s6-sp1" class="s6-spark" style="left:110px; top:275px;">✨</div>
+    <div id="s6-sp2" class="s6-spark" style="right:100px; top:260px;">🧡</div>
+    <div id="s6-sp3" class="s6-spark" style="right:140px; top:680px;">✨</div>
+  </div>
+
+  <!-- S7: FINALE — Solid Opaque 3D Calendar Card 01.01.2027 + AS PORTAS SE ABREM -->
+  <div id="scene-S7" class="scene">
+    <div class="bg-burgundy-wall"></div>
+    <div id="s7-bg-panel"></div>
+    <div class="bg-vignette"></div>
+    <div id="s7-top-logo-wrap">
+      <div id="s7-top-halo"></div>
+      <img id="s7-top-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s7-card-wrap">
+      <div id="s7-card-solid">
+        <div id="s7-card-header">
+          <div class="s7-ring"></div><div class="s7-ring"></div>
+          <div class="s7-ring"></div><div class="s7-ring"></div>
+        </div>
+        <div id="s7-card-body">
+          <div id="s7-neon-date">01.01.2027</div>
+          <div id="s7-sub-tag">AS PORTAS SE ABREM</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="dust-canvas" width="720" height="1280"></canvas>
+  <div id="kinetic-caption"></div>
+  <div id="fade-overlay"></div>
+</div>
+
+<script>
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const norm = (t, t0, t1) => clamp((t - t0) / Math.max(0.0001, t1 - t0), 0, 1);
+const easeOutExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const easeInOutQuart = x => x < 0.5 ? 8*x*x*x*x : 1 - Math.pow(-2*x + 2, 4)/2;
+const easeOutCubic = x => 1 - Math.pow(1 - x, 3);
+function springOut(x, zeta = 0.58, omega = 13.5) {
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  const wd = omega * Math.sqrt(Math.max(0.01, 1 - zeta * zeta));
+  const f = (u) => 1 - Math.exp(-zeta*omega*u)*(Math.cos(wd*u)+(zeta/Math.sqrt(1-zeta*zeta))*Math.sin(wd*u));
+  return f(x) / f(1);
+}
+
+let seed = 202703;
+const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const dust = Array.from({ length: 54 }, () => ({
+  x: rand() * 720, y: rand() * 1280, r: 1.5 + rand() * 3.8,
+  vx: (rand() - 0.4) * 18, vy: -(12 + rand() * 24), phase: rand() * 6.28,
+  alpha: 0.16 + rand() * 0.44,
+  color: rand() > 0.4 ? '#FFF4EC' : (rand() > 0.5 ? '#FFC4A3' : '#FF5825')
+}));
+
+let TL = null, SC = {}, CHUNKS = [], READY = false;
+
+async function init() {
+  const resp = await fetch('master_timeline.json');
+  TL = await resp.json();
+  TL.scenes.forEach(s => { SC[s.scene] = s; });
+  const map = new Map();
+  for (const w of TL.words) {
+    if (!map.has(w.chunk_id)) {
+      map.set(w.chunk_id, { id: w.chunk_id, scene: w.scene, start: w.chunk_start, end: w.chunk_end, words: [] });
+    }
+    map.get(w.chunk_id).words.push(w);
+  }
+  CHUNKS = Array.from(map.values());
+  READY = true;
+  window.renderFrame(0);
+}
+window.isReady = () => READY && Array.from(document.images).every(im => im.complete && im.naturalWidth > 0);
+
+const els = {
+  S1: document.getElementById('scene-S1'),
+  S2: document.getElementById('scene-S2'),
+  S3: document.getElementById('scene-S3'),
+  S4: document.getElementById('scene-S4'),
+  S5: document.getElementById('scene-S5'),
+  S6: document.getElementById('scene-S6'),
+  S7: document.getElementById('scene-S7'),
+};
+const capBox = document.getElementById('kinetic-caption');
+const dustCanvas = document.getElementById('dust-canvas');
+const dCtx = dustCanvas.getContext('2d');
+const fadeOv = document.getElementById('fade-overlay');
+let lastChunkId = null;
+
+function renderCaption(t, activeScene) {
+  if (t > SC.S7.t_voice_end + 0.15) {
+    capBox.innerHTML = ''; lastChunkId = null; return;
+  }
+  const active = CHUNKS.find(c => t >= c.start - 0.04 && t <= c.end);
+  if (!active) { capBox.innerHTML = ''; lastChunkId = null; return; }
+  const isLight = (activeScene === 'S2' || activeScene === 'S4');
+  const clsBase = isLight ? 'on-light' : 'on-dark';
+
+  if (lastChunkId !== active.id) {
+    capBox.innerHTML = active.words.map((w, i) =>
+      `<span class="k-word ${clsBase}" id="kw-${i}">${w.text}</span>`
+    ).join('');
+    lastChunkId = active.id;
+  }
+  active.words.forEach((w, i) => {
+    const sp = document.getElementById(`kw-${i}`);
+    if (!sp) return;
+    const p = norm(t, w.t_start - 0.04, w.t_start + 0.14);
+    const e = springOut(p, 0.56, 15.0);
+    const spoken = t >= w.t_start - 0.04;
+    const isCur = t >= w.t_start - 0.04 && t <= w.t_end + 0.08;
+    const op = spoken ? lerp(0.35, 1.0, clamp(p * 2.2, 0, 1)) : 0.28;
+    const sc = spoken ? (isCur ? lerp(0.92, 1.06, e) : 1.0) : 0.94;
+    const ty = spoken ? lerp(10, 0, easeOutExpo(p)) : 6;
+    sp.style.opacity = op.toFixed(3);
+    sp.style.transform = `translate3d(0, ${ty.toFixed(1)}px, 0) scale(${sc.toFixed(4)})`;
+    if (w.highlight) {
+      if (spoken) sp.classList.add('hl');
+      else sp.classList.remove('hl');
+    }
+  });
+}
+
+function drawDust(t, isDark) {
+  dCtx.clearRect(0, 0, 720, 1280);
+  if (!isDark) return;
+  for (const p of dust) {
+    const x = ((p.x + p.vx * t + Math.sin(t * 1.1 + p.phase) * 16) % 760 + 760) % 760 - 20;
+    const y = ((p.y + p.vy * t) % 1320 + 1320) % 1320 - 20;
+    const pulse = 0.6 + 0.4 * Math.sin(t * 2.2 + p.phase);
+    dCtx.save();
+    dCtx.globalAlpha = p.alpha * pulse;
+    dCtx.shadowColor = '#FF5825'; dCtx.shadowBlur = 8;
+    dCtx.fillStyle = p.color;
+    dCtx.beginPath(); dCtx.arc(x, y, p.r, 0, Math.PI * 2); dCtx.fill();
+    dCtx.restore();
+  }
+}
+
+window.renderFrame = function(t) {
+  if (!TL) return;
+  const kp = TL.key_sync_points;
+  let activeScene = 'S7';
+  for (const s of TL.scenes) {
+    if (t >= s.t_start && t < s.t_end) { activeScene = s.scene; break; }
+  }
+  Object.keys(els).forEach(k => { els[k].style.opacity = k === activeScene ? '1' : '0'; });
+
+  // ==================== S1: Giant 01.01.2027 Zoom-Out + 3 Question Bubbles ====================
+  if (activeScene === 'S1') {
+    const s = SC.S1;
+    const zP = springOut(norm(t, 0.0, 0.72), 0.62, 12.0);
+    const sc = lerp(1.85, 1.0, zP);
+    document.getElementById('s1-date-hero').style.transform = `translate(-50%, -50%) scale(${sc.toFixed(4)})`;
+    document.getElementById('s1-bg').style.transform = `scale(${lerp(1.09, 1.0, norm(t, 0, s.t_end)).toFixed(4)})`;
+
+    [
+      { id: 's1-q1', t0: s.t_voice_start + 0.65, r: -6 },
+      { id: 's1-q2', t0: s.t_voice_start + 1.15, r: 5 },
+      { id: 's1-q3', t0: s.t_voice_start + 1.65, r: -3 },
+    ].forEach(q => {
+      const el = document.getElementById(q.id);
+      const p = norm(t, q.t0, q.t0 + 0.42);
+      const e = springOut(p, 0.54, 14.0);
+      el.style.opacity = norm(t, q.t0, q.t0 + 0.08).toFixed(3);
+      el.style.transform = `scale(${lerp(0.55, 1.0, e).toFixed(4)}) rotate(${q.r}deg) translateY(${(Math.sin(t*3 + q.t0)*5).toFixed(1)}px)`;
+    });
+  }
+
+  // ==================== S2: Cream Studio + 2026->2027 3D Flip + Timeline ====================
+  if (activeScene === 'S2') {
+    const s = SC.S2;
+    const inP = easeOutExpo(norm(t, s.t_start, s.t_start + 0.36));
+    els.S2.style.transform = `translate3d(0, ${lerp(180, 0, inP).toFixed(1)}px, 0)`;
+
+    // 3D Flip 2026 -> 2027 right at kp.t_flip_2027!
+    const flipP = easeInOutQuart(norm(t, kp.t_flip_2027 - 0.10, kp.t_flip_2027 + 0.62));
+    const rx = lerp(0, 180, flipP);
+    const sc = 1 + 0.06 * Math.sin(flipP * Math.PI);
+    document.getElementById('s2-year-card').style.transform = `rotateX(${rx.toFixed(2)}deg) scale(${sc.toFixed(4)})`;
+
+    // Timeline appears cleanly & pins on 01 JAN at kp.t_plan!
+    const tlIn = easeOutCubic(norm(t, kp.t_flip_2027 + 0.35, kp.t_flip_2027 + 0.85));
+    document.getElementById('s2-timeline-wrap').style.opacity = tlIn.toFixed(3);
+    const fillP = easeOutExpo(norm(t, kp.t_flip_2027 + 0.55, kp.t_plan + 0.45));
+    document.getElementById('s2-tl-fill').style.width = `${(fillP * 100).toFixed(1)}%`;
+
+    const pinP = springOut(norm(t, kp.t_plan - 0.05, kp.t_plan + 0.40), 0.54, 14.5);
+    const pinEl = document.getElementById('s2-pin-badge');
+    pinEl.style.opacity = norm(t, kp.t_plan - 0.05, kp.t_plan + 0.08).toFixed(3);
+    pinEl.style.transform = `scale(${lerp(0.6, 1.0, pinP).toFixed(4)}) translateY(${lerp(-20, 0, easeOutExpo(norm(t, kp.t_plan - 0.05, kp.t_plan + 0.3))).toFixed(1)}px)`;
+  }
+
+  // ==================== S3: Burgundy + Sealed 3D Atelier Box + DROP 01 ====================
+  if (activeScene === 'S3') {
+    const s = SC.S3;
+    const dropP = norm(t, s.t_start + 0.04, s.t_start + 0.68);
+    const eDrop = springOut(dropP, 0.56, 12.5);
+    const bw = document.getElementById('s3-box-wrap');
+    bw.style.opacity = norm(t, s.t_start, s.t_start + 0.14).toFixed(3);
+    bw.style.transform = `translate3d(0, ${(lerp(-180, 0, eDrop) + Math.sin((t - s.t_start)*2.2)*7).toFixed(1)}px, 0) scale(${lerp(0.76, 1.02, eDrop).toFixed(4)})`;
+
+    const glowP = 0.65 + 0.35 * Math.sin((t - s.t_start) * 3.8);
+    document.getElementById('s3-glow-ring').style.opacity = glowP.toFixed(3);
+
+    const pillP = springOut(norm(t, s.t_start + 0.32, s.t_start + 0.80), 0.55, 14.0);
+    const dp = document.getElementById('s3-drop-pill');
+    dp.style.opacity = norm(t, s.t_start + 0.32, s.t_start + 0.45).toFixed(3);
+    dp.style.transform = `translateX(-50%) scale(${lerp(0.65, 1.0, pillP).toFixed(4)})`;
+  }
+
+  // ==================== S4: 3 Beat-Synced Spoiler Cards on Cream Studio ====================
+  if (activeScene === 'S4') {
+    const s = SC.S4;
+    const inP = easeOutExpo(norm(t, s.t_start, s.t_start + 0.30));
+    els.S4.style.transform = `translate3d(0, ${lerp(160, 0, inP).toFixed(1)}px, 0)`;
+
+    const c = kp.s4_cards;
+    const c1 = document.getElementById('s4-card-1');
+    const c2 = document.getElementById('s4-card-2');
+    const c3 = document.getElementById('s4-card-3');
+
+    let idx = 1;
+    if (t >= c.presente - 0.04) idx = 3;
+    else if (t >= c.temas - 0.04) idx = 2;
+
+    c1.style.opacity = idx === 1 ? '1' : '0';
+    c2.style.opacity = idx === 2 ? '1' : '0';
+    c3.style.opacity = idx === 3 ? '1' : '0';
+
+    const tStartCard = idx === 1 ? s.t_start : (idx === 2 ? c.temas - 0.04 : c.presente - 0.04);
+    const pop = springOut(norm(t, tStartCard, tStartCard + 0.42), 0.54, 14.5);
+    const activeEl = idx === 1 ? c1 : (idx === 2 ? c2 : c3);
+    activeEl.style.transform = `scale(${lerp(0.76, 1.0, pop).toFixed(4)}) translateY(${(Math.sin((t - tStartCard)*3.0)*6).toFixed(1)}px)`;
+  }
+
+  // ==================== S5: Orange->Burgundy + 3D Theme Selector + Vector Cursor ====================
+  if (activeScene === 'S5') {
+    const s = SC.S5;
+    const loc = t - s.t_start;
+    const cardP = springOut(norm(loc, 0.0, 0.50), 0.60, 13.0);
+    document.getElementById('s5-ui-card').style.transform = `scale(${lerp(0.78, 1.0, cardP).toFixed(4)}) translateY(${(Math.sin(loc*2.0)*5).toFixed(1)}px)`;
+
+    // Highlight pills sequentially on the 4 ticks, then lock onto "Seu tema..." at kp.t_s5_click!
+    const t0 = s.t_voice_start;
+    let activePill = 0;
+    if (t >= kp.t_s5_click - 0.04) activePill = 5;
+    else if (t >= t0 + 1.75) activePill = 4;
+    else if (t >= t0 + 1.30) activePill = 3;
+    else if (t >= t0 + 0.85) activePill = 2;
+    else if (t >= t0 + 0.40) activePill = 1;
+
+    for (let i = 1; i <= 5; i++) {
+      const el = document.getElementById(`tp-${i}`);
+      if (i === activePill) el.classList.add('active');
+      else el.classList.remove('active');
+    }
+
+    // Vector cursor glides smoothly from bottom-right to "Seu tema..." button and clicks at kp.t_s5_click!
+    const curP = easeInOutQuart(norm(t, s.t_voice_start + 1.2, kp.t_s5_click - 0.05));
+    const clickDip = Math.sin(norm(t, kp.t_s5_click - 0.04, kp.t_s5_click + 0.16) * Math.PI);
+    const cx = lerp(660, 415, curP);
+    const cy = lerp(940, 625, curP);
+    const csc = 1 - 0.18 * clickDip;
+    const curEl = document.getElementById('s5-cursor');
+    curEl.style.opacity = norm(t, s.t_voice_start + 1.1, s.t_voice_start + 1.35).toFixed(3);
+    curEl.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0) scale(${csc.toFixed(3)})`;
+  }
+
+  // ==================== S6: Dead Silence + Sharp Click + Live Comment Bubble ====================
+  if (activeScene === 'S6') {
+    const s = SC.S6;
+    const pop = springOut(norm(t, kp.t_sharp_click - 0.04, kp.t_sharp_click + 0.36), 0.52, 15.0);
+    const cb = document.getElementById('s6-comment-box');
+    cb.style.opacity = norm(t, kp.t_sharp_click - 0.04, kp.t_sharp_click + 0.06).toFixed(3);
+    cb.style.transform = `scale(${lerp(0.68, 1.0, pop).toFixed(4)})`;
+
+    // Live typing comment text synced to voice!
+    const fullMsg = 'Quero esse tema em 2027! 🧡';
+    const typeP = norm(t, s.t_voice_start + 0.10, s.t_voice_start + 2.35);
+    const chars = Math.floor(typeP * fullMsg.length);
+    document.getElementById('s6-typed').textContent = fullMsg.slice(0, chars);
+    document.getElementById('s6-bar').style.opacity = (Math.floor(t * 5) % 2 === 0) ? '1' : '0';
+
+    ['s6-sp1', 's6-sp2', 's6-sp3'].forEach((id, k) => {
+      const el = document.getElementById(id);
+      const spP = norm(t, s.t_voice_start + 0.4 + k * 0.35, s.t_voice_start + 1.1 + k * 0.35);
+      el.style.opacity = Math.sin(clamp(spP, 0, 1) * Math.PI * 0.85).toFixed(3);
+      el.style.transform = `translateY(${lerp(24, -18, spP).toFixed(1)}px) scale(${lerp(0.6, 1.15, spP).toFixed(3)})`;
+    });
+  }
+
+  // ==================== S7: FINALE — Solid Opaque 3D Calendar Card 01.01.2027 ====================
+  if (activeScene === 'S7') {
+    const s = SC.S7;
+    const flipP = norm(t, s.t_start, s.t_start + 0.56);
+    const eFlip = springOut(flipP, 0.64, 12.0);
+    const cw = document.getElementById('s7-card-wrap');
+    cw.style.opacity = norm(t, s.t_start, s.t_start + 0.14).toFixed(3);
+    cw.style.transform = `translate3d(0, ${lerp(140, 0, easeOutExpo(flipP)).toFixed(1)}px, 0) rotateX(${lerp(-74, 0, eFlip).toFixed(2)}deg) scale(${lerp(0.82, 1.0, eFlip).toFixed(4)})`;
+
+    document.getElementById('s7-top-logo-wrap').style.opacity = easeOutCubic(norm(t, s.t_start + 0.1, s.t_start + 0.55)).toFixed(3);
+
+    let neon = 0.25;
+    if (t >= kp.t_neon_on && t < kp.t_neon_on + 0.26) {
+      const f = (t - kp.t_neon_on) / 0.26;
+      neon = f < 0.3 ? 1.0 : (f < 0.5 ? 0.35 : 1.0);
+    } else if (t >= kp.t_neon_on + 0.26) {
+      neon = 1.0;
+    }
+    const nd = document.getElementById('s7-neon-date');
+    nd.style.opacity = lerp(0.35, 1.0, neon).toFixed(3);
+    nd.style.textShadow = `0 0 ${(8*neon).toFixed(1)}px #FFF4EC, 0 0 ${(24*neon).toFixed(1)}px #FF5825, 0 0 ${(54*neon).toFixed(1)}px #FF5825, 0 0 ${(105*neon).toFixed(1)}px rgba(255,88,37,0.95)`;
+  }
+
+  const isDark = !(activeScene === 'S2' || activeScene === 'S4');
+  drawDust(t, isDark);
+  renderCaption(t, activeScene);
+
+  const fo = t > TL.total_duration - 0.80 ? easeInOutQuart(norm(t, TL.total_duration - 0.80, TL.total_duration)) : 0;
+  fadeOv.style.opacity = fo.toFixed(4);
+};
+
+init();
+</script>
+</body>
+</html>
