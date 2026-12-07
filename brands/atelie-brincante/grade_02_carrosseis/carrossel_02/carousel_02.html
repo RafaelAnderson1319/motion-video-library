@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Carrossel 02 (Domingo 23h47 • Com Personagem 2D-em-3D)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 3240px; height: 1350px; overflow: hidden;
+    background: #2B0610;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #panorama {
+    position: relative; width: 3240px; height: 1350px; overflow: hidden;
+    background: #FBF0DF;
+  }
+
+  /* ==================== SLIDE 1 BACKGROUND (x = 0..1130): 3D Night Craft Desk ==================== */
+  #s1-bg-zone {
+    position: absolute; left: 0; top: 0; width: 1150px; height: 1350px; overflow: hidden;
+    clip-path: path("M 0 0 L 1068 0 C 1118 270, 1034 520, 1086 730 C 1126 890, 1042 1110, 1072 1350 L 0 1350 Z");
+    z-index: 6;
+  }
+  #s1-desk-bg {
+    position: absolute; inset: 0;
+    background: url("assets/desk_night_craft_3d.jpg") center bottom/cover no-repeat;
+  }
+  #s1-top-vig {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(34,4,11,0.88) 0%, rgba(34,4,11,0.48) 38%, rgba(34,4,11,0.0) 64%, rgba(20,2,6,0.55) 100%);
+  }
+  /* Foreground desk slice using IDENTICAL 1150x1350 geometry as #s1-desk-bg so ZERO pixel drift! */
+  #s1-desk-fg {
+    position: absolute; left: 0; top: 0; width: 1150px; height: 1350px;
+    background: url("assets/desk_night_craft_3d.jpg") center bottom/cover no-repeat;
+    z-index: 24;
+    pointer-events: none;
+    clip-path: path("M 0 925 L 1084 925 L 1072 1350 L 0 1350 Z");
+    -webkit-mask-image: linear-gradient(180deg, transparent 68.5%, #000 71%);
+    mask-image: linear-gradient(180deg, transparent 68.5%, #000 71%);
+  }
+  #s1-bottom-grad {
+    position: absolute; left: 0; bottom: 0; width: 1080px; height: 150px;
+    background: linear-gradient(180deg, transparent 0%, rgba(24,3,8,0.88) 100%);
+    z-index: 26;
+  }
+
+  /* ==================== SLIDE 2 BACKGROUND (x = 1040..2220): Cream Studio + Grid ==================== */
+  #s2-bg-zone {
+    position: absolute; left: 1020px; top: 0; width: 1220px; height: 1350px;
+    background: radial-gradient(circle at 50% 45%, #FBF0DF 0%, #FBF0DF 66%, #F2DEC6 100%);
+    z-index: 2;
+  }
+  #s2-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(101,20,36,0.065) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, rgba(101,20,36,0.065) 1.5px, transparent 1.5px);
+    background-size: 72px 72px;
+  }
+
+  /* ==================== SLIDE 3 BACKGROUND (x = 2110..3240): Burgundy Classroom Wall ==================== */
+  #s3-bg-zone {
+    position: absolute; left: 2110px; top: 0; width: 1130px; height: 1350px; overflow: hidden;
+    clip-path: path("M 80 0 L 1130 0 L 1130 1350 L 80 1350 C 20 1060, 12 810, 56 620 C 92 460, 18 220, 80 0 Z");
+    z-index: 6;
+  }
+  #s3-wall { position: absolute; inset: 0; background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat; }
+  #s3-vig {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 54% 44%, rgba(101,20,36,0.12) 15%, rgba(36,4,12,0.62) 72%, rgba(16,1,5,0.92) 100%);
+  }
+  #dust-s3 { position: absolute; left: 2160px; top: 0; width: 1080px; height: 1350px; z-index: 12; pointer-events: none; }
+
+  #seamless-svg {
+    position: absolute; inset: 0; width: 3240px; height: 1350px; z-index: 35; pointer-events: none;
+  }
+
+  /* ==================== SLIDE CONTAINERS ==================== */
+  .slide {
+    position: absolute; top: 0; width: 1080px; height: 1350px;
+    padding: 78px 82px 66px 82px;
+    display: flex; flex-direction: column;
+    z-index: 30;
+  }
+  #slide-1 { left: 0px; }
+  #slide-2 { left: 1080px; }
+  #slide-3 { left: 2160px; align-items: center; text-align: center; }
+
+  .top-pill {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 13px 30px; border-radius: 999px;
+    font-size: 24px; font-weight: 900; letter-spacing: 2px;
+    width: fit-content;
+  }
+  .top-pill.orange { background: #FF5825; color: #FFF4EC; box-shadow: 0 12px 30px rgba(255,88,37,0.45); }
+  .top-pill.burg { background: #651424; color: #FFF4EC; box-shadow: 0 10px 26px rgba(101,20,36,0.22); }
+
+  .slide-footer {
+    margin-top: auto; width: 100%;
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 20px; position: relative; z-index: 40;
+  }
+  .dots { display: flex; gap: 12px; align-items: center; }
+  .dot { width: 14px; height: 14px; border-radius: 999px; }
+  .dot.on-light { background: rgba(101,20,36,0.22); }
+  .dot.on-light.active { width: 42px; background: #FF5825; }
+  .dot.on-dark { background: rgba(255,244,236,0.28); }
+  .dot.on-dark.active { width: 42px; background: #FF5825; }
+  .swipe-cue { font-size: 24px; font-weight: 800; color: #FF5825; }
+  .swipe-cue.light { color: #FFF4EC; text-shadow: 0 4px 16px rgba(0,0,0,0.85); }
+  .handle-txt { font-size: 24px; font-weight: 700; color: rgba(255,244,236,0.82); }
+
+  /* ==================== SLIDE 1 CONTENT ==================== */
+  #s1-title {
+    margin-top: 34px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 70px; line-height: 1.15; font-weight: 700;
+    color: #FFF4EC;
+    text-shadow: 0 8px 28px rgba(14,1,5,0.85);
+  }
+  .hl-or {
+    display: inline-block; background: #FF5825; color: #FFF4EC;
+    padding: 2px 22px 8px 22px; border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(255,88,37,0.48);
+  }
+  /* Profe Brincante sitting behind the 3D desk (z=20, behind #s1-desk-fg z=24!) */
+  #s1-char-layer {
+    position: absolute; left: 310px; top: 520px; width: 470px; height: 520px;
+    z-index: 20; pointer-events: none;
+    filter: drop-shadow(0 20px 30px rgba(15,2,5,0.65));
+  }
+
+  /* ==================== SLIDE 2 CONTENT ==================== */
+  #s2-heading {
+    margin-top: 24px;
+    font-family: Georgia, serif; font-size: 54px; font-weight: 700;
+    color: #651424; line-height: 1.14;
+  }
+  .cmp-stack {
+    margin-top: 34px; display: flex; flex-direction: column; gap: 30px;
+  }
+  .cmp-card {
+    position: relative; border-radius: 30px; padding: 32px 36px;
+    display: flex; align-items: center; gap: 28px;
+    overflow: hidden;
+  }
+  .cmp-card.old {
+    background: #ECE4DC; border: 3px solid #D1C4B8;
+    box-shadow: 0 14px 36px rgba(101,20,36,0.08);
+  }
+  .cmp-card.new {
+    background: #FFFBF7; border: 4px solid #FF5825;
+    box-shadow: 0 22px 52px rgba(255,88,37,0.18);
+  }
+  .cmp-art {
+    flex-shrink: 0; width: 290px; height: 320px; border-radius: 22px;
+    position: relative; display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+  }
+  .cmp-art.old { background: linear-gradient(180deg, #DFD5CC 0%, #CFC3B8 100%); }
+  .cmp-art.new { background: linear-gradient(180deg, #651424 0%, #3E0915 100%); }
+  .mini-panel-wall {
+    position: absolute; right: 16px; top: 20px; width: 112px; height: 158px;
+    border-radius: 12px; overflow: hidden; border: 3px solid #FFC4A3;
+    box-shadow: 0 10px 22px rgba(10,1,4,0.6);
+  }
+  .mini-panel-wall img { width: 100%; height: 100%; object-fit: cover; }
+
+  .cmp-text { flex: 1; }
+  .cmp-badge {
+    display: inline-block; padding: 8px 20px; border-radius: 999px;
+    font-size: 20px; font-weight: 900; letter-spacing: 1.5px; margin-bottom: 16px;
+  }
+  .cmp-badge.old { background: #7D7068; color: #FFF4EC; }
+  .cmp-badge.new { background: #FF5825; color: #FFF4EC; }
+  .cmp-text h3 {
+    font-family: Georgia, serif; font-size: 38px; font-weight: 700;
+    line-height: 1.18; margin-bottom: 12px;
+  }
+  .cmp-card.old h3 { color: #524742; }
+  .cmp-card.new h3 { color: #651424; }
+  .cmp-text p { font-size: 27px; line-height: 1.38; font-weight: 500; }
+  .cmp-card.old p { color: #6B5F59; }
+  .cmp-card.new p { color: rgba(101,20,36,0.84); }
+
+  /* ==================== SLIDE 3 CONTENT ==================== */
+  #s3-logo-wrap {
+    position: relative; margin-top: 4px; width: 200px; height: 200px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s3-logo-halo {
+    position: absolute; inset: -8px; border-radius: 50%;
+    border: 4px solid #FF5825;
+    box-shadow: 0 0 26px rgba(255,88,37,0.85), 0 0 60px rgba(255,88,37,0.42);
+    background: radial-gradient(circle, rgba(255,244,236,0.92) 0%, rgba(255,244,236,0.74) 60%, rgba(255,88,37,0.12) 100%);
+  }
+  #s3-logo-img {
+    position: relative; width: 146px; height: 146px; object-fit: contain;
+    filter: blur(14px);
+  }
+  #s3-quote {
+    margin-top: 34px;
+    font-family: Georgia, serif; font-size: 56px; line-height: 1.2; font-weight: 700;
+    color: #FFF4EC; text-shadow: 0 8px 26px rgba(14,1,5,0.75);
+  }
+  #s3-hero-row {
+    margin-top: 34px; width: 100%;
+    display: flex; align-items: center; justify-content: center; gap: 22px;
+  }
+  #s3-date-card {
+    width: 520px; border-radius: 24px;
+    background-color: #2B0610; border: 4px solid #FF5825;
+    box-shadow: 0 24px 60px rgba(8,1,3,0.88), 0 0 36px rgba(255,88,37,0.48);
+    overflow: hidden;
+  }
+  #s3-date-hdr {
+    height: 52px; background-color: #FF5825; border-bottom: 4px solid #FFC4A3;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 21px; font-weight: 900; letter-spacing: 4px; color: #FFF4EC;
+  }
+  #s3-date-body {
+    padding: 24px 16px 26px 16px; background-color: #2B0610;
+    font-family: Georgia, serif; font-size: 72px; font-weight: 700;
+    letter-spacing: 2px; color: #FFF4EC;
+    text-shadow: 0 0 10px #FFF4EC, 0 0 26px #FF5825, 0 0 54px rgba(255,88,37,0.85);
+  }
+  #s3-cta {
+    margin-top: 38px;
+    display: inline-flex; align-items: center; gap: 14px;
+    background: #FFF4EC; color: #651424;
+    padding: 20px 38px; border-radius: 999px;
+    font-size: 26px; font-weight: 800;
+    box-shadow: 0 18px 42px rgba(10,1,4,0.68);
+  }
+</style>
+</head>
+<body>
+<div id="panorama">
+  <!-- Backgrounds -->
+  <div id="s2-bg-zone"><div id="s2-grid"></div></div>
+
+  <div id="s1-bg-zone">
+    <div id="s1-desk-bg"></div>
+    <div id="s1-top-vig"></div>
+  </div>
+
+  <!-- SLIDE 1 CHARACTER (Profe Brincante deadpan sitting behind 3D desk!) -->
+  <div id="s1-char-layer">
+    <svg viewBox="0 0 360 400" width="470" height="520">
+      <!-- Stick arms: left resting cheek, right holding vibrant orange craft scissors! -->
+      <path d="M 122 252 Q 86 244 96 196" fill="none" stroke="#24050C" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 238 250 Q 284 252 290 212" fill="none" stroke="#24050C" stroke-width="8" stroke-linecap="round"/>
+      <!-- Orange craft scissors in right hand -->
+      <g transform="translate(274,170) rotate(-18)">
+        <line x1="16" y1="42" x2="36" y2="-4" stroke="#E5E0DC" stroke-width="7" stroke-linecap="round"/>
+        <line x1="18" y1="42" x2="-4" y2="-2" stroke="#CFC7C0" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="17" cy="24" r="3" fill="#3B0914"/>
+        <circle cx="6" cy="54" r="13" fill="none" stroke="#FF5825" stroke-width="6"/>
+        <circle cx="30" cy="54" r="13" fill="none" stroke="#FF5825" stroke-width="6"/>
+      </g>
+      <!-- Pill Torso (Cream blouse + Burgundy Apron + Orange pocket + Pencil!) -->
+      <rect x="118" y="218" width="124" height="168" rx="58" fill="#FFF4EC" stroke="#2B0610" stroke-width="7"/>
+      <path d="M 134 254 L 226 254 L 234 386 L 126 386 Z" fill="#651424" stroke="#2B0610" stroke-width="6" stroke-linejoin="round"/>
+      <!-- Apron straps -->
+      <line x1="146" y1="222" x2="146" y2="256" stroke="#651424" stroke-width="10"/>
+      <line x1="214" y1="222" x2="214" y2="256" stroke="#651424" stroke-width="10"/>
+      <!-- Apron Pocket + Pencil peeking out -->
+      <path d="M 192 268 L 210 240 L 222 248 L 204 276 Z" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+      <polygon points="210,240 220,232 222,248" fill="#FFC4A3" stroke="#2B0610" stroke-width="3"/>
+      <rect x="148" y="274" width="66" height="46" rx="10" fill="#FF5825" stroke="#2B0610" stroke-width="5"/>
+      <!-- Hair Bun on top + Orange scrunchie (warm chestnut so it reads cleanly against dark burgundy!) -->
+      <circle cx="180" cy="48" r="34" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+      <rect x="150" y="68" width="60" height="16" rx="8" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+      <defs>
+        <clipPath id="s1-head-clip"><ellipse cx="180" cy="148" rx="73" ry="67"/></clipPath>
+      </defs>
+      <!-- Oval Pill Head (Ricks Clips signature!) -->
+      <ellipse cx="180" cy="148" rx="76" ry="70" fill="#FFF7F1" stroke="#2B0610" stroke-width="7"/>
+      <!-- Subtle cel-shade crescent cleanly clipped inside head! -->
+      <g clip-path="url(#s1-head-clip)">
+        <ellipse cx="164" cy="140" rx="74" ry="68" fill="none" stroke="#EED4C2" stroke-width="26" opacity="0.72"/>
+      </g>
+      <!-- Bangs -->
+      <path d="M 110 124 Q 146 86 184 94 Q 222 86 250 124 Q 214 106 180 112 Q 144 106 110 124 Z" fill="#7D293B" stroke="#2B0610" stroke-width="5"/>
+      <!-- Round glasses -->
+      <circle cx="150" cy="146" r="22" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+      <circle cx="210" cy="146" r="22" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+      <line x1="172" y1="146" x2="188" y2="146" stroke="#2B0610" stroke-width="4.5"/>
+      <!-- DEADPAN SLEEPY EYES (- -) + Tired Peach Eye-Bags! -->
+      <path d="M 136 164 Q 150 172 164 164" fill="none" stroke="#E0A68B" stroke-width="4" stroke-linecap="round"/>
+      <path d="M 196 164 Q 210 172 224 164" fill="none" stroke="#E0A68B" stroke-width="4" stroke-linecap="round"/>
+      <!-- Half-lidded deadpan eyes -->
+      <path d="M 137 146 L 163 146 A 12 10 0 0 1 137 146 Z" fill="#2B0610"/>
+      <path d="M 197 146 L 223 146 A 12 10 0 0 1 197 146 Z" fill="#2B0610"/>
+      <line x1="133" y1="144" x2="167" y2="146" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+      <line x1="193" y1="146" x2="227" y2="144" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+      <!-- Flat deadpan mouth -->
+      <line x1="168" y1="186" x2="196" y2="184" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- Foreground 3D Desk Edge covering character's lower torso + dark footer gradient -->
+  <div id="s1-desk-fg"></div>
+  <div id="s1-bottom-grad"></div>
+
+  <!-- Slide 3 Background -->
+  <div id="s3-bg-zone">
+    <div id="s3-wall"></div>
+    <div id="s3-vig"></div>
+  </div>
+  <canvas id="dust-s3" width="1080" height="1350"></canvas>
+
+  <!-- Seamless Cross-Slide SVG Curves & Brand 4-Point Sparkles (x=1080 & x=2160) -->
+  <svg id="seamless-svg" viewBox="0 0 3240 1350">
+    <!-- Seam 1 (x=1080): Neon orange edge + dashed peach curve hugging Slide 1 -> Slide 2 wave -->
+    <path d="M 1068 0 C 1118 270, 1034 520, 1086 730 C 1126 890, 1042 1110, 1072 1350"
+          fill="none" stroke="#FF5825" stroke-width="6" opacity="0.92"/>
+    <path d="M 1088 0 C 1138 270, 1054 520, 1106 730 C 1146 890, 1062 1110, 1092 1350"
+          fill="none" stroke="#FFC4A3" stroke-width="3.5" stroke-dasharray="12 10" opacity="0.9"/>
+    <path d="M 1080 682 Q 1088 722 1128 730 Q 1088 738 1080 778 Q 1072 738 1032 730 Q 1072 722 1080 682 Z"
+          fill="#FF5825" stroke="#FFF4EC" stroke-width="3.5" />
+
+    <!-- Seam 2 (x=2160): Neon orange edge + dashed peach curve hugging Slide 2 -> Slide 3 wave -->
+    <path d="M 2190 0 C 2128 220, 2202 460, 2166 620 C 2122 810, 2130 1060, 2190 1350"
+          fill="none" stroke="#FF5825" stroke-width="6" opacity="0.92"/>
+    <path d="M 2170 0 C 2108 220, 2182 460, 2146 620 C 2102 810, 2110 1060, 2170 1350"
+          fill="none" stroke="#FFC4A3" stroke-width="3.5" stroke-dasharray="12 10" opacity="0.9"/>
+    <path d="M 2160 572 Q 2168 612 2208 620 Q 2168 628 2160 668 Q 2152 628 2112 620 Q 2152 612 2160 572 Z"
+          fill="#FF5825" stroke="#FFF4EC" stroke-width="3.5" />
+  </svg>
+
+  <!-- ==================== SLIDE 1 (0..1080): CAPA VINHO ==================== -->
+  <section id="slide-1" class="slide">
+    <div class="top-pill orange">DOMINGO • 23H47</div>
+    <h1 id="s1-title">
+      "Só vou terminar<br/>
+      <span class="hl-or">esse mural</span><br/>
+      rapidinho..."
+    </h1>
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-dark active"></span>
+        <span class="dot on-dark"></span>
+        <span class="dot on-dark"></span>
+      </div>
+      <div class="swipe-cue light">Arrasta →</div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 2 (1080..2160): COMPARATIVO COM PERSONAGEM ==================== -->
+  <section id="slide-2" class="slide">
+    <div class="top-pill burg">A REALIDADE</div>
+    <h2 id="s2-heading">Mesma professora.<br/>Dois domingos diferentes:</h2>
+
+    <div class="cmp-stack">
+      <!-- TOP CARD: PANIC AT 02:15 -->
+      <div class="cmp-card old">
+        <div class="cmp-art old">
+          <svg viewBox="0 0 290 320" width="290" height="320">
+            <!-- Flying paper scraps + chaotic tape -->
+            <rect x="22" y="34" width="44" height="34" rx="4" fill="#FFF4EC" stroke="#8C7E75" stroke-width="3" transform="rotate(-18 44 51)"/>
+            <rect x="224" y="42" width="40" height="30" rx="4" fill="#FFC4A3" stroke="#8C7E75" stroke-width="3" transform="rotate(24 244 57)"/>
+            <rect x="234" y="150" width="38" height="28" rx="4" fill="#FFF4EC" stroke="#8C7E75" stroke-width="3" transform="rotate(-22 253 164)"/>
+            <!-- Stick legs splayed in panic -->
+            <line x1="126" y1="258" x2="104" y2="306" stroke="#2B0610" stroke-width="7" stroke-linecap="round"/>
+            <line x1="164" y1="258" x2="186" y2="306" stroke="#2B0610" stroke-width="7" stroke-linecap="round"/>
+            <!-- Stick arms flung up in cartoon panic! -->
+            <path d="M 106 184 Q 58 148 54 96" fill="none" stroke="#2B0610" stroke-width="7" stroke-linecap="round"/>
+            <path d="M 184 184 Q 232 148 236 96" fill="none" stroke="#2B0610" stroke-width="7" stroke-linecap="round"/>
+            <!-- Sticky tape tangled across arms -->
+            <path d="M 52 114 Q 145 140 238 108" fill="none" stroke="rgba(255,244,236,0.88)" stroke-width="14" stroke-linecap="round"/>
+            <!-- Pill Torso -->
+            <rect x="104" y="160" width="82" height="106" rx="38" fill="#FFF4EC" stroke="#2B0610" stroke-width="6"/>
+            <path d="M 114 184 L 176 184 L 181 264 L 109 264 Z" fill="#651424" stroke="#2B0610" stroke-width="5"/>
+            <rect x="124" y="198" width="42" height="28" rx="7" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+            <!-- Messy Bun -->
+            <circle cx="145" cy="40" r="24" fill="#4A1220" stroke="#2B0610" stroke-width="6"/>
+            <rect x="124" y="54" width="42" height="11" rx="5" fill="#FF5825" stroke="#2B0610" stroke-width="3"/>
+            <!-- Head -->
+            <ellipse cx="145" cy="112" rx="54" ry="50" fill="#FFF7F1" stroke="#2B0610" stroke-width="6"/>
+            <path d="M 96 95 Q 122 68 148 74 Q 174 68 194 95 Q 168 83 145 87 Q 120 83 96 95 Z" fill="#4A1220" stroke="#2B0610" stroke-width="4"/>
+            <!-- Glasses -->
+            <circle cx="123" cy="108" r="17" fill="#FFFFFF" stroke="#2B0610" stroke-width="4"/>
+            <circle cx="167" cy="108" r="17" fill="#FFFFFF" stroke="#2B0610" stroke-width="4"/>
+            <line x1="140" y1="108" x2="150" y2="108" stroke="#2B0610" stroke-width="4"/>
+            <!-- CARTOON PANIC TINY PUPILS + ZIG-ZAG SCREAMING MOUTH (Ricks Clips!) -->
+            <circle cx="123" cy="108" r="4.5" fill="#2B0610"/>
+            <circle cx="167" cy="108" r="4.5" fill="#2B0610"/>
+            <line x1="108" y1="86" x2="132" y2="93" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+            <line x1="182" y1="86" x2="158" y2="93" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+            <path d="M 122 140 L 130 132 L 138 142 L 146 132 L 154 142 L 162 132 L 168 140" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Sweat drop -->
+            <path d="M 206 80 Q 216 96 206 104 Q 196 96 206 80 Z" fill="#7FB8E6" stroke="#2B0610" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="cmp-text">
+          <div class="cmp-badge old">JEITO ANTIGO • 02H15</div>
+          <h3>4 horas recortando do zero</h3>
+          <p>Fita grudada no dedo, papel espalhado pela casa e quase nada pronto.</p>
+        </div>
+      </div>
+
+      <!-- BOTTOM CARD: HAPPY ^ ^ IN 15 MIN -->
+      <div class="cmp-card new">
+        <div class="cmp-art new">
+          <div class="mini-panel-wall"><img src="assets/wall_panel_3d_craft.jpg" alt="" /></div>
+          <svg viewBox="0 0 290 320" width="290" height="320" style="position:relative; z-index:4;">
+            <!-- Stick legs relaxed -->
+            <line x1="94" y1="262" x2="88" y2="308" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+            <line x1="126" y1="262" x2="132" y2="308" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+            <!-- Stick arms: one holding steaming mug! -->
+            <path d="M 74 196 Q 48 214 62 238" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+            <path d="M 146 196 Q 178 206 184 188" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+            <!-- Steaming Mug -->
+            <rect x="174" y="170" width="32" height="34" rx="7" fill="#FFF4EC" stroke="#2B0610" stroke-width="4"/>
+            <path d="M 206 178 A 8 8 0 0 1 206 196" fill="none" stroke="#FFF4EC" stroke-width="4"/>
+            <path d="M 184 162 Q 180 150 186 142" fill="none" stroke="#FFC4A3" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M 196 162 Q 192 150 198 142" fill="none" stroke="#FFC4A3" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- Pill Torso -->
+            <rect x="70" y="166" width="80" height="104" rx="36" fill="#FFF4EC" stroke="#2B0610" stroke-width="6"/>
+            <path d="M 80 188 L 140 188 L 145 268 L 75 268 Z" fill="#651424" stroke="#2B0610" stroke-width="5"/>
+            <rect x="90" y="202" width="40" height="28" rx="7" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+            <!-- Hair Bun -->
+            <circle cx="110" cy="46" r="24" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+            <rect x="90" y="60" width="40" height="11" rx="5" fill="#FF5825" stroke="#2B0610" stroke-width="3"/>
+            <!-- Head -->
+            <ellipse cx="110" cy="118" rx="52" ry="48" fill="#FFF7F1" stroke="#2B0610" stroke-width="6"/>
+            <path d="M 62 102 Q 86 76 112 82 Q 138 76 158 102 Q 134 90 110 94 Q 86 90 62 102 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4"/>
+            <!-- Glasses -->
+            <circle cx="89" cy="116" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+            <circle cx="131" cy="116" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+            <line x1="105" y1="116" x2="115" y2="116" stroke="#2B0610" stroke-width="4"/>
+            <!-- HAPPY ^ ^ EYES + WARM SMILE (Ricks Clips!) -->
+            <path d="M 80 118 Q 89 107 98 118" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+            <path d="M 122 118 Q 131 107 140 118" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+            <path d="M 96 140 Q 110 154 124 140" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+            <!-- Rosy cheeks -->
+            <ellipse cx="76" cy="133" rx="8" ry="5" fill="#FFC4A3" opacity="0.8"/>
+            <ellipse cx="144" cy="133" rx="8" ry="5" fill="#FFC4A3" opacity="0.8"/>
+          </svg>
+        </div>
+        <div class="cmp-text">
+          <div class="cmp-badge new">JEITO 2027 • 15 MIN</div>
+          <h3>Baixou, imprimiu e montou</h3>
+          <p>Painel 3D impecável na parede e o resto do domingo livre pra descansar.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-light"></span>
+        <span class="dot on-light active"></span>
+        <span class="dot on-light"></span>
+      </div>
+      <div class="swipe-cue">Arrasta pro último →</div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 3 (2160..3240): FECHAMENTO + PROFE APONTANDO ==================== -->
+  <section id="slide-3" class="slide">
+    <div id="s3-logo-wrap">
+      <div id="s3-logo-halo"></div>
+      <img id="s3-logo-img" src="assets/Logo-vertical.png" alt="" />
+    </div>
+
+    <h2 id="s3-quote">
+      Seu domingo merece <span class="hl-or">descanso.</span><br/>
+      Sua sala merece <span class="hl-or">encanto.</span>
+    </h2>
+
+    <div id="s3-hero-row">
+      <!-- Profe Brincante smiling ^ ^ pointing at 01.01.2027! -->
+      <svg viewBox="0 0 240 310" width="250" height="320" style="flex-shrink:0; filter:drop-shadow(0 16px 26px rgba(10,1,4,0.65));">
+        <line x1="92" y1="246" x2="86" y2="296" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+        <line x1="128" y1="246" x2="134" y2="296" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+        <!-- Left arm on hip, right arm pointing right toward 01.01.2027! -->
+        <path d="M 74 184 Q 44 202 68 228" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+        <path d="M 148 182 Q 192 172 224 156" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+        <!-- Orange sparkle at fingertip -->
+        <path d="M 224 134 Q 228 152 242 156 Q 228 160 224 178 Q 220 160 206 156 Q 220 152 224 134 Z" fill="#FF5825"/>
+        <!-- Pill Torso -->
+        <rect x="70" y="156" width="80" height="100" rx="36" fill="#FFF4EC" stroke="#2B0610" stroke-width="6"/>
+        <path d="M 80 178 L 140 178 L 145 254 L 75 254 Z" fill="#651424" stroke="#2B0610" stroke-width="5"/>
+        <rect x="90" y="192" width="40" height="28" rx="7" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+        <!-- Hair Bun -->
+        <circle cx="110" cy="40" r="24" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+        <rect x="90" y="54" width="40" height="11" rx="5" fill="#FF5825" stroke="#2B0610" stroke-width="3"/>
+        <!-- Head -->
+        <ellipse cx="110" cy="110" rx="52" ry="48" fill="#FFF7F1" stroke="#2B0610" stroke-width="6"/>
+        <path d="M 62 94 Q 86 68 112 74 Q 138 68 158 94 Q 134 82 110 86 Q 86 82 62 94 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4"/>
+        <!-- Glasses -->
+        <circle cx="89" cy="108" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+        <circle cx="131" cy="108" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+        <line x1="105" y1="108" x2="115" y2="108" stroke="#2B0610" stroke-width="4"/>
+        <!-- Happy ^ ^ eyes + confident smile -->
+        <path d="M 80 110 Q 89 99 98 110" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+        <path d="M 122 110 Q 131 99 140 110" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+        <path d="M 96 132 Q 110 146 124 132" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+      </svg>
+
+      <div id="s3-date-card">
+        <div id="s3-date-hdr">ESTREIA OFICIAL</div>
+        <div id="s3-date-body">01.01.2027</div>
+      </div>
+    </div>
+
+    <div id="s3-cta">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#FF5825"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+      <span>Manda pra amiga professora que vive isso!</span>
+    </div>
+
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-dark"></span>
+        <span class="dot on-dark"></span>
+        <span class="dot on-dark active"></span>
+      </div>
+      <div class="handle-txt">@oateliebrincante</div>
+    </div>
+  </section>
+</div>
+
+<script>
+const c = document.getElementById('dust-s3');
+const ctx = c.getContext('2d');
+let s = 202702;
+const rand = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+for (let i = 0; i < 62; i++) {
+  const x = rand() * 1080, y = rand() * 1350, r = 2 + rand() * 4.5;
+  ctx.save();
+  ctx.globalAlpha = 0.24 + rand() * 0.54;
+  ctx.shadowColor = '#FF5825'; ctx.shadowBlur = 10;
+  ctx.fillStyle = rand() > 0.35 ? '#FFF4EC' : '#FF5825';
+  ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+}
+window.isReady = () => Array.from(document.images).every(im => im.complete && im.naturalWidth > 0);
+</script>
+</body>
+</html>

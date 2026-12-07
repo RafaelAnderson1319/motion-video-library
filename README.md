@@ -17,7 +17,8 @@ flowchart LR
     B --> C["3. IDV Ateliê Brincante\nKit-4K + Brand Profile"]
     C --> D["4. Teaser V1 (40s)\n3D + Narração + SFX"]
     D --> E["5. Novos Refs V07–V09\nBiblioteca -> 9 Vídeos"]
-    E --> F["6. Teaser V2 (32.9s)\nTimeline Única + Karaokê + 0ms Sync"]
+    E --> F["6. Teaser V2 + Vídeo 03\n1ª Grade 01.01.2027"]
+    F --> G["7. Estudo Ricks Clips (2D-em-3D)\n+ 2ª Grade Carrosséis + Reels Profe"]
 ```
 
 1. **Referência de estrutura de Skill (`skillcodex`):** clonamos e lemos `calendario-tematico/SKILL.md` + as 5 referências visuais (`aquarela.jpg`, `arca.jpg`, `pascoa.jpg`, `submarinos.jpg`, `fazendinha-2027.pdf`) para alinhar o padrão de documentação/skills desejado.
@@ -83,12 +84,21 @@ motion-video-library/
         ├── brand_profile.json        # Identidade visual estruturada
         ├── idv/Kit-4K/               # Logos e peças oficiais extraídas (PNG/SVG/PDF)
         ├── teaser_2027/              # Versão V1 (40s) + PROMPT_E_NARRACAO_TEASER_2027.md
-        └── teaser_2027_v2/           # Versão V2 (32.9s) — Atelie_Brincante_Teaser_2027_V2.mp4 + motor HTML/Node
+        ├── teaser_2027_v2/           # Versão V2 (32.9s) — Atelie_Brincante_Teaser_2027_V2.mp4 + motor HTML/Node
+        ├── capas_2027/               # Capas 01.01.2027 e avatar oficial 1080×1080
+        ├── video_03_fechamento_grade/# Vídeo 03 ("Por que 01.01.2027?") + capa Reels 1080×1920
+        └── grade_02_carrosseis/      # 2ª Grade (Carrosséis 3 slides 1080×1350 + Reels animado)
+            ├── ROTEIROS_CARROSSEIS_02_E_03.md
+            ├── carrossel_01/         # Carrossel 01 — 3 sinais de respiro visual (3 PNGs + panorâmico)
+            └── carrossel_02/         # Carrossel 02 — Domingo, 23h47 (Profe Brincante 2D-em-3D)
+                └── video/            # Atelie_Brincante_Domingo_23h47_Reels.mp4 + c2_video.html + master_timeline.json
 ```
 
 ---
 
-## 5. Pendências & Próximos Passos Mapeados
-- **Subir a biblioteca para o Git/GitHub:** o projeto já está organizado e pronto para `git init` + commit + `git push` (basta definir o repositório de destino, nome/e-mail Git e escolher se incluímos os `.mp4` ou só a biblioteca + código).
-- **Editor de Curvas (`claude.ai/artifact/H2ECMZMyxy2qruahwcCGYR`):** ficou pausado aguardando login no `claude.ai` (ou envio de prints/código) para analisar e profissionalizar as curvas originais.
-- **Cérebro Local + Biblioteca Visual para IA:** próximo marco após sua avaliação do V2 — consolidar o *Atlas Visual Anotado* (gráficos de *Speed/Value Graph*, swatches HEX, pranchas com IDs visuais) e empacotar uma **Skill** de produção automática de vídeos para Atividades, Calendários e Painéis.
+## 5. Atualizações Recentes (2ª Grade & Estudo 2D-em-3D)
+- **Estudo `@RicksClips3000` (`videos/ricks_clips_2d_on_3d_study/ANALYSIS_RICKS_CLIPS.md`):** análise de 3 YouTube Shorts mapeando o estilo híbrido de boneco 2D modular sobre cenários 3D, troca seca (*stepped*) de expressões faciais, membros-palito expressivos, lip-sync por sílaba e foley cômico.
+- **Carrossel 01 (`grade_02_carrosseis/carrossel_01/`):** carrossel contínuo de 3 páginas (`1080×1350`) com tema *"3 sinais de respiro visual"*.
+- **Carrossel 02 (`grade_02_carrosseis/carrossel_02/`):** estreia da personagem modular **Profe Brincante** no estilo 2D-em-3D (`Domingo, 23h47` → `02:15` → `15 min em 2027` → `01.01.2027`).
+- **Reels Animado do Carrossel 02 (`Atelie_Brincante_Domingo_23h47_Reels.mp4`, `30.74s`):** adaptação animada `9:16` (`720×1280 @ 30fps`) com locução PT-BR (`Thalita`), trilha `116 BPM`, SFX foley sincronizados via `master_timeline.json`, lip-sync, animação de tesoura/relógio/papéis voando e legendas karaokê centralizadas.
+- **Roteiro pronto para o Carrossel 03 (`ROTEIROS_CARROSSEIS_02_E_03.md`):** *"Quando eles abrem a porta"*, fechando a 2ª grade (`Creme – Vinho – Creme`).

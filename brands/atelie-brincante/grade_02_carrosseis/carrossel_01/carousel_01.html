@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Carrossel 01 (3 Slides 1080x1350)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 3240px; height: 1350px; overflow: hidden;
+    background: #FBF0DF;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #panorama {
+    position: relative; width: 3240px; height: 1350px;
+    overflow: hidden;
+    background: #FBF0DF;
+  }
+
+  /* Continuous Cream Architectural Grid across Slides 1 & 2 (x = 0..2260) */
+  #cream-zone {
+    position: absolute; left: 0; top: 0; width: 2280px; height: 1350px;
+    background: radial-gradient(circle at 30% 44%, #FBF0DF 0%, #FBF0DF 62%, #F3E0CA 100%);
+  }
+  #cream-grid {
+    position: absolute; left: 0; top: 0; width: 2240px; height: 1350px;
+    background-image:
+      linear-gradient(to right, rgba(101,20,36,0.065) 1.5px, transparent 1.5px),
+      linear-gradient(to bottom, rgba(101,20,36,0.065) 1.5px, transparent 1.5px);
+    background-size: 72px 72px;
+  }
+
+  /* Slide 3 Deep Burgundy Classroom Wall Zone (x = 2160..3240, with smooth organic wave invading slightly into Slide 2 right edge!) */
+  #burgundy-zone {
+    position: absolute; left: 2110px; top: 0; width: 1130px; height: 1350px;
+    overflow: hidden;
+    clip-path: path("M 80 0 L 1130 0 L 1130 1350 L 80 1350 C 20 1060, 12 810, 56 620 C 92 460, 18 220, 80 0 Z");
+  }
+  #burgundy-wall {
+    position: absolute; inset: 0;
+    background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat;
+  }
+  #burgundy-vig {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 55% 44%, rgba(101,20,36,0.12) 15%, rgba(36,4,12,0.62) 72%, rgba(16,1,5,0.90) 100%);
+  }
+
+  /* Continuous SVG Connectors & Brand Sparkles crossing slide boundaries (x=1080 & x=2160)! */
+  #seamless-svg {
+    position: absolute; inset: 0; width: 3240px; height: 1350px;
+    z-index: 15; pointer-events: none;
+  }
+
+  /* Slide containers */
+  .slide {
+    position: absolute; top: 0; width: 1080px; height: 1350px;
+    padding: 82px 84px 72px 84px;
+    display: flex; flex-direction: column;
+    z-index: 20;
+  }
+  #slide-1 { left: 0px; }
+  #slide-2 { left: 1080px; }
+  #slide-3 { left: 2160px; align-items: center; text-align: center; }
+
+  /* Common Badges & Footer */
+  .top-pill {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 32px; border-radius: 999px;
+    font-size: 24px; font-weight: 900; letter-spacing: 2px;
+    width: fit-content;
+  }
+  .top-pill.orange {
+    background: #FF5825; color: #FFF4EC;
+    box-shadow: 0 12px 30px rgba(255,88,37,0.34);
+  }
+  .top-pill.burg {
+    background: #651424; color: #FFF4EC;
+    box-shadow: 0 12px 28px rgba(101,20,36,0.24);
+  }
+
+  .slide-footer {
+    margin-top: auto; width: 100%;
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 24px;
+  }
+  .dots { display: flex; gap: 12px; align-items: center; }
+  .dot { width: 14px; height: 14px; border-radius: 999px; }
+  .dot.on-light { background: rgba(101,20,36,0.22); }
+  .dot.on-light.active { width: 42px; background: #FF5825; }
+  .dot.on-dark { background: rgba(255,244,236,0.26); }
+  .dot.on-dark.active { width: 42px; background: #FF5825; }
+
+  .handle-txt {
+    font-size: 24px; font-weight: 700; letter-spacing: 0.4px;
+  }
+  .handle-txt.light { color: rgba(101,20,36,0.72); }
+  .handle-txt.dark { color: rgba(255,244,236,0.78); }
+  .swipe-cue {
+    font-size: 24px; font-weight: 800; color: #FF5825;
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  /* ==================== SLIDE 1 ==================== */
+  #s1-title {
+    margin-top: 42px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 74px; line-height: 1.14; font-weight: 700;
+    color: #651424; letter-spacing: -1px;
+  }
+  .hl-inline {
+    display: inline-block;
+    background: #FF5825; color: #FFF4EC;
+    padding: 4px 22px 10px 22px; border-radius: 20px;
+    box-shadow: 0 14px 34px rgba(255,88,37,0.34);
+    margin-top: 8px;
+  }
+  #s1-sub {
+    margin-top: 28px;
+    font-size: 32px; line-height: 1.42; font-weight: 500;
+    color: rgba(101,20,36,0.80); max-width: 820px;
+  }
+  #s1-art-wrap {
+    position: relative;
+    margin: 28px auto 0 auto;
+    width: 560px; height: 530px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s1-art-wrap img {
+    width: 560px; height: 560px; object-fit: contain;
+    mix-blend-mode: multiply;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+    mask-image: radial-gradient(circle at 50% 50%, #000 58%, transparent 74%);
+  }
+
+  /* ==================== SLIDE 2 ==================== */
+  #s2-heading {
+    margin-top: 30px;
+    font-family: Georgia, serif; font-size: 56px; font-weight: 700;
+    color: #651424; line-height: 1.15; letter-spacing: -0.6px;
+  }
+  #s2-cards {
+    margin-top: 42px;
+    display: flex; flex-direction: column; gap: 30px;
+  }
+  .sig-card {
+    position: relative;
+    background: #FFFBF7;
+    border: 3px solid #FFC4A3;
+    border-radius: 28px;
+    padding: 36px 38px 36px 40px;
+    display: flex; align-items: flex-start; gap: 28px;
+    box-shadow: 0 18px 42px rgba(101,20,36,0.10);
+  }
+  .sig-num {
+    flex-shrink: 0;
+    width: 78px; height: 78px; border-radius: 22px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif; font-size: 36px; font-weight: 700;
+    color: #FFF4EC;
+  }
+  .sig-num.or { background: #FF5825; box-shadow: 0 10px 24px rgba(255,88,37,0.34); }
+  .sig-num.bg { background: #651424; box-shadow: 0 10px 24px rgba(101,20,36,0.28); }
+  .sig-body h3 {
+    font-family: Georgia, serif; font-size: 34px; font-weight: 700;
+    color: #651424; line-height: 1.22; margin-bottom: 10px;
+  }
+  .sig-body p {
+    font-size: 27px; line-height: 1.42; color: rgba(101,20,36,0.78);
+    font-weight: 500;
+  }
+
+  /* ==================== SLIDE 3 ==================== */
+  #s3-logo-wrap {
+    position: relative; margin-top: 12px;
+    width: 240px; height: 240px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s3-logo-halo {
+    position: absolute; inset: -10px; border-radius: 50%;
+    border: 4px solid #FF5825;
+    box-shadow: 0 0 28px rgba(255,88,37,0.85), 0 0 68px rgba(255,88,37,0.45);
+    background: radial-gradient(circle, rgba(255,244,236,0.92) 0%, rgba(255,244,236,0.75) 60%, rgba(255,88,37,0.12) 100%);
+  }
+  #s3-logo-img {
+    position: relative; width: 175px; height: 175px; object-fit: contain;
+    /* Official logo blurred & unreadable to preserve mystery until 01.01.2027! */
+    filter: blur(16px);
+  }
+  #s3-quote {
+    margin-top: 56px;
+    font-family: Georgia, serif; font-size: 62px; line-height: 1.22; font-weight: 700;
+    color: #FFF4EC;
+    text-shadow: 0 8px 28px rgba(14,1,5,0.75);
+  }
+  .hl-dark {
+    display: inline-block; background: #FF5825; color: #FFF4EC;
+    padding: 2px 20px 8px 20px; border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(255,88,37,0.48);
+  }
+
+  /* 100% Solid Opaque Calendar Plaque */
+  #s3-date-card {
+    margin-top: 52px; width: 690px; border-radius: 26px;
+    background-color: #2B0610; border: 4px solid #FF5825;
+    box-shadow: 0 26px 65px rgba(8,1,3,0.85), 0 0 38px rgba(255,88,37,0.45);
+    overflow: hidden;
+  }
+  #s3-date-hdr {
+    height: 58px; background-color: #FF5825;
+    border-bottom: 4px solid #FFC4A3;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 23px; font-weight: 900; letter-spacing: 4px; color: #FFF4EC;
+  }
+  #s3-date-body {
+    padding: 24px 20px 28px 20px; background-color: #2B0610;
+    font-family: Georgia, serif; font-size: 86px; font-weight: 700;
+    letter-spacing: 3px; color: #FFF4EC;
+    text-shadow: 0 0 10px #FFF4EC, 0 0 28px #FF5825, 0 0 58px rgba(255,88,37,0.85);
+  }
+
+  #s3-cta {
+    margin-top: 46px;
+    display: inline-flex; align-items: center; gap: 16px;
+    background: #FFF4EC; color: #651424;
+    padding: 22px 40px; border-radius: 999px;
+    font-size: 27px; font-weight: 800;
+    box-shadow: 0 18px 42px rgba(10,1,4,0.65);
+  }
+
+  /* Subtle dust overlay on Slide 3 */
+  #dust-s3 { position: absolute; left: 2160px; top: 0; width: 1080px; height: 1350px; z-index: 16; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="panorama">
+  <div id="cream-zone"></div>
+  <div id="cream-grid"></div>
+
+  <div id="burgundy-zone">
+    <div id="burgundy-wall"></div>
+    <div id="burgundy-vig"></div>
+  </div>
+  <canvas id="dust-s3" width="1080" height="1350"></canvas>
+
+  <!-- Seamless Cross-Slide Vector Paths & Official Brand Sparkles! -->
+  <svg id="seamless-svg" viewBox="0 0 3240 1350">
+    <!-- Dashed organic curve flowing from Slide 1 right into Slide 2 left (crossing x=1080!) -->
+    <path d="M 760 1120 C 920 1120, 990 980, 1080 960 C 1170 940, 1185 830, 1150 740"
+          fill="none" stroke="#FF5825" stroke-width="5.5" stroke-dasharray="14 12" stroke-linecap="round" opacity="0.85"/>
+    <!-- Brand 4-point orange sparkle crossing x=1080 boundary! -->
+    <path d="M 1080 912 Q 1088 952 1128 960 Q 1088 968 1080 1008 Q 1072 968 1032 960 Q 1072 952 1080 912 Z"
+          fill="#FF5825" />
+
+    <!-- Subtle peach curve + neon orange edge hugging the organic Slide 2 -> Slide 3 transition (x=2160!) -->
+    <path d="M 2190 0 C 2128 220, 2202 460, 2166 620 C 2122 810, 2130 1060, 2190 1350"
+          fill="none" stroke="#FF5825" stroke-width="6" opacity="0.92"/>
+    <path d="M 2170 0 C 2108 220, 2182 460, 2146 620 C 2102 810, 2110 1060, 2170 1350"
+          fill="none" stroke="#FFC4A3" stroke-width="3" stroke-dasharray="12 10" opacity="0.85"/>
+    <!-- Brand sparkle sitting right on x=2160 seam! -->
+    <path d="M 2160 572 Q 2168 612 2208 620 Q 2168 628 2160 668 Q 2152 628 2112 620 Q 2152 612 2160 572 Z"
+          fill="#FF5825" stroke="#FFF4EC" stroke-width="3" />
+  </svg>
+
+  <!-- ==================== SLIDE 1 (0..1080) ==================== -->
+  <section id="slide-1" class="slide">
+    <div class="top-pill orange">SALA DE AULA • 2027</div>
+    <h1 id="s1-title">
+      3 sinais de que sua sala precisa de um<br/>
+      <span class="hl-inline">respiro visual</span>
+    </h1>
+    <p id="s1-sub">E por que isso muda o foco das crianças desde o primeiro minuto de aula.</p>
+    <div id="s1-art-wrap">
+      <img src="assets/classroom_craft_cluster_3d.jpg" alt="" />
+    </div>
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-light active"></span>
+        <span class="dot on-light"></span>
+        <span class="dot on-light"></span>
+      </div>
+      <div class="swipe-cue">Arrasta →</div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 2 (1080..2160) ==================== -->
+  <section id="slide-2" class="slide">
+    <div class="top-pill burg">OS 3 SINAIS</div>
+    <h2 id="s2-heading">Repare se isso acontece<br/>na sua parede hoje:</h2>
+    <div id="s2-cards">
+      <div class="sig-card">
+        <div class="sig-num or">01</div>
+        <div class="sig-body">
+          <h3>Excesso de informação sem hierarquia</h3>
+          <p>Quando tudo disputa atenção na parede ao mesmo tempo, a criança não foca em nada.</p>
+        </div>
+      </div>
+      <div class="sig-card">
+        <div class="sig-num bg">02</div>
+        <div class="sig-body">
+          <h3>Materiais que só enfeitam, mas não ensinam</h3>
+          <p>Um bom mural participa da rotina: datas, combinados e descobertas que ganham vida.</p>
+        </div>
+      </div>
+      <div class="sig-card">
+        <div class="sig-num or">03</div>
+        <div class="sig-body">
+          <h3>Cores brigando entre si</h3>
+          <p>Poluição visual cansa você e a turma. Paleta pensada acolhe e organiza o ambiente.</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-light"></span>
+        <span class="dot on-light active"></span>
+        <span class="dot on-light"></span>
+      </div>
+      <div class="swipe-cue">Arrasta pro último →</div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 3 (2160..3240) ==================== -->
+  <section id="slide-3" class="slide">
+    <div id="s3-logo-wrap">
+      <div id="s3-logo-halo"></div>
+      <img id="s3-logo-img" src="assets/Logo-vertical.png" alt="" />
+    </div>
+
+    <h2 id="s3-quote">
+      Em 2027, sua sala vai unir<br/>
+      <span class="hl-dark">estética</span> e <span class="hl-dark">pedagogia</span><br/>
+      de verdade.
+    </h2>
+
+    <div id="s3-date-card">
+      <div id="s3-date-hdr">ESTREIA OFICIAL</div>
+      <div id="s3-date-body">01.01.2027</div>
+    </div>
+
+    <div id="s3-cta">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#FF5825"><path d="M6 2h12a2 2 0 0 1 2 2v18l-8-4-8 4V4a2 2 0 0 1 2-2z"/></svg>
+      <span>Salva pro seu planejamento de janeiro</span>
+    </div>
+
+    <div class="slide-footer">
+      <div class="dots">
+        <span class="dot on-dark"></span>
+        <span class="dot on-dark"></span>
+        <span class="dot on-dark active"></span>
+      </div>
+      <div class="handle-txt dark">@oateliebrincante</div>
+    </div>
+  </section>
+</div>
+
+<script>
+// Deterministic warm paper dust motes on Slide 3
+const c = document.getElementById('dust-s3');
+const ctx = c.getContext('2d');
+let s = 202701;
+const rand = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+for (let i = 0; i < 62; i++) {
+  const x = rand() * 1080, y = rand() * 1350, r = 2 + rand() * 4.5;
+  ctx.save();
+  ctx.globalAlpha = 0.25 + rand() * 0.55;
+  ctx.shadowColor = '#FF5825'; ctx.shadowBlur = 10;
+  ctx.fillStyle = rand() > 0.35 ? '#FFF4EC' : '#FF5825';
+  ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+  ctx.restore();
+}
+window.isReady = () => Array.from(document.images).every(im => im.complete && im.naturalWidth > 0);
+</script>
+</body>
+</html>

@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Ateliê Brincante — Reels: Domingo 23h47 (Profe Brincante 2D-em-3D)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 720px; height: 1280px; overflow: hidden;
+    background: #22040B; font-family: Georgia, "Times New Roman", serif;
+  }
+  #stage {
+    position: relative; width: 720px; height: 1280px;
+    overflow: hidden; background: #651424; perspective: 1400px;
+  }
+  .scene {
+    position: absolute; inset: 0; opacity: 0;
+    transform-style: preserve-3d; overflow: hidden;
+  }
+
+  /* ---- S1: 3D NIGHT CRAFT DESK + PROFE BEHIND DESK (ZERO GHOST DRIFT!) ---- */
+  #s1-desk-bg {
+    position: absolute; inset: 0;
+    background: url("assets/desk_night_craft_3d.jpg") center bottom/cover no-repeat;
+  }
+  #s1-top-vig {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(28,3,9,0.86) 0%, rgba(28,3,9,0.34) 36%, rgba(28,3,9,0.0) 64%, rgba(16,2,5,0.72) 100%);
+  }
+  /* Identical inset:0 cover geometry clipped cleanly at desk horizon so ZERO pixel misalignment! */
+  #s1-desk-fg {
+    position: absolute; inset: 0;
+    background: url("assets/desk_night_craft_3d.jpg") center bottom/cover no-repeat;
+    z-index: 24; pointer-events: none;
+    -webkit-mask-image: linear-gradient(180deg, transparent 71.5%, #000 73.5%);
+    mask-image: linear-gradient(180deg, transparent 71.5%, #000 73.5%);
+  }
+  #s1-bottom-scrim {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 340px;
+    background: linear-gradient(180deg, rgba(22,3,9,0) 0%, rgba(22,3,9,0.58) 42%, rgba(18,2,7,0.88) 82%, rgba(16,2,6,0.94) 100%);
+    z-index: 26; pointer-events: none;
+  }
+  #s1-clock-pill {
+    position: absolute; left: 50%; top: 118px; transform: translateX(-50%);
+    padding: 14px 34px; border-radius: 999px;
+    background: #FF5825; color: #FFF4EC; border: 3px solid #FFC4A3;
+    font-family: "Segoe UI", sans-serif; font-size: 28px; font-weight: 900; letter-spacing: 2px;
+    box-shadow: 0 14px 36px rgba(255,88,37,0.55); z-index: 30;
+  }
+  #s1-profe-wrap {
+    position: absolute; left: 50%; top: 530px;
+    width: 390px; height: 420px; margin-left: -195px;
+    z-index: 18;
+    filter: drop-shadow(0 18px 26px rgba(14,1,5,0.68));
+  }
+
+  /* ---- S2: CREAM STUDIO + CLOCK SPIN 23:47->02:15 + PROFE PANIC + FLYING PAPERS ---- */
+  .bg-cream {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, #FBF0DF 0%, #FBF0DF 68%, #F2DEC6 100%);
+  }
+  .line-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(101,20,36,0.065) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(101,20,36,0.065) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  #s2-clock-box {
+    position: absolute; left: 50%; top: 120px; transform: translateX(-50%);
+    padding: 16px 46px; border-radius: 22px;
+    background: #651424; color: #FFF4EC; border: 4px solid #FF5825;
+    font-family: "Segoe UI", monospace; font-size: 56px; font-weight: 900; letter-spacing: 3px;
+    box-shadow: 0 18px 42px rgba(101,20,36,0.28);
+  }
+  #s2-profe-wrap {
+    position: absolute; left: 50%; top: 340px;
+    width: 440px; height: 500px; margin-left: -220px;
+    filter: drop-shadow(0 20px 30px rgba(101,20,36,0.22));
+  }
+  .scrap {
+    position: absolute; border-radius: 6px;
+    box-shadow: 0 10px 22px rgba(101,20,36,0.22);
+  }
+
+  /* ---- S3: BURGUNDY WALL + 3 STEP PILLS + HAPPY PROFE + 3D WALL PANEL ---- */
+  .bg-burg-wall {
+    position: absolute; inset: -25px;
+    background: url("assets/classroom_wall_burgundy.jpg") center/cover no-repeat;
+  }
+  .bg-vig {
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 42%, rgba(101,20,36,0.08) 12%, rgba(36,4,12,0.58) 72%, rgba(16,1,5,0.90) 100%);
+  }
+  #s3-pills-row {
+    position: absolute; left: 32px; right: 32px; top: 118px;
+    display: flex; justify-content: center; gap: 14px; z-index: 25;
+  }
+  .s3-step {
+    padding: 13px 24px; border-radius: 999px;
+    font-family: "Segoe UI", sans-serif; font-size: 25px; font-weight: 900;
+    box-shadow: 0 12px 28px rgba(14,1,5,0.55); opacity: 0;
+  }
+  .s3-step.or { background: #FF5825; color: #FFF4EC; }
+  .s3-step.cr { background: #FFF4EC; color: #651424; border: 3px solid #FF5825; }
+  #s3-panel-card {
+    position: absolute; right: 44px; top: 270px;
+    width: 340px; height: 485px; border-radius: 24px; overflow: hidden;
+    border: 4px solid #FFC4A3;
+    box-shadow: 0 30px 70px rgba(10,1,4,0.82), 0 0 42px rgba(255,88,37,0.34);
+    opacity: 0;
+  }
+  #s3-panel-card img { width: 100%; height: 100%; object-fit: cover; }
+  #s3-profe-wrap {
+    position: absolute; left: 26px; top: 410px;
+    width: 330px; height: 430px; z-index: 22;
+    filter: drop-shadow(0 18px 28px rgba(10,1,4,0.72));
+  }
+
+  /* ---- S4: DEAD SILENCE + SHARP CLICK + MANIFESTO ---- */
+  #s4-headline {
+    position: absolute; left: 48px; right: 48px; top: 165px;
+    text-align: center;
+    font-family: Georgia, serif; font-size: 56px; line-height: 1.24; font-weight: 700;
+    color: #FFF4EC; text-shadow: 0 8px 28px rgba(10,1,4,0.85);
+  }
+  .s4-hl {
+    display: inline-block; background: #FF5825; color: #FFF4EC;
+    padding: 2px 18px 8px 18px; border-radius: 16px;
+  }
+  #s4-profe-wrap {
+    position: absolute; left: 50%; top: 455px;
+    width: 380px; height: 440px; margin-left: -190px;
+    filter: drop-shadow(0 20px 34px rgba(10,1,4,0.78));
+  }
+
+  /* ---- S5: FINALE 01.01.2027 SOLID CARD + BLURRED LOGO + PROFE WAVING + CTA ---- */
+  #s5-bg-panel {
+    position: absolute; inset: 0;
+    background: url("assets/wall_panel_3d_craft.jpg") center/cover no-repeat;
+    opacity: 0.16; filter: blur(8px) brightness(0.58);
+  }
+  #s5-top-logo-wrap {
+    position: absolute; left: 50%; top: 13%;
+    width: 186px; height: 186px; margin: -93px 0 0 -93px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s5-top-halo {
+    position: absolute; inset: -12px; border-radius: 50%;
+    border: 3px solid rgba(255,88,37,0.82);
+    background: radial-gradient(circle, rgba(255,244,236,0.72) 0%, rgba(255,88,37,0.34) 55%, rgba(101,20,36,0) 78%);
+    filter: blur(10px);
+  }
+  #s5-top-logo { position: relative; width: 148px; height: 148px; object-fit: contain; filter: blur(17px); }
+  #s5-card-wrap {
+    position: absolute; left: 50%; top: 39%;
+    width: 560px; height: 320px; margin: -160px 0 0 -280px;
+    transform-style: preserve-3d;
+  }
+  #s5-card-solid {
+    width: 100%; height: 100%; border-radius: 26px;
+    background-color: #2B0610; border: 4px solid #FF5825;
+    box-shadow: 0 34px 86px rgba(8,1,3,0.92), 0 0 42px rgba(255,88,37,0.62);
+    overflow: hidden;
+  }
+  #s5-card-hdr {
+    height: 72px; background-color: #FF5825; border-bottom: 5px solid #FFC4A3;
+    display: flex; align-items: center; justify-content: space-evenly; padding: 0 70px;
+  }
+  .s5-ring {
+    width: 22px; height: 40px; border-radius: 11px;
+    background: linear-gradient(180deg, #FFF4EC, #FFC4A3 65%, #D67A4B);
+    border: 2px solid #651424; transform: translateY(-7px);
+  }
+  #s5-card-body {
+    height: 248px; background-color: #2B0610;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #s5-neon-date {
+    font-family: Georgia, serif; font-size: 84px; font-weight: 700;
+    letter-spacing: 3px; color: #FFF4EC;
+    text-shadow: 0 0 8px #FFF4EC, 0 0 24px #FF5825, 0 0 54px #FF5825, 0 0 100px rgba(255,88,37,0.95);
+  }
+  #s5-cta-pill {
+    position: absolute; left: 50%; top: 904px; transform: translateX(-50%);
+    padding: 16px 34px; border-radius: 999px;
+    background: #FFF4EC; color: #651424;
+    font-family: "Segoe UI", sans-serif; font-size: 25px; font-weight: 800; white-space: nowrap;
+    box-shadow: 0 18px 42px rgba(8,1,3,0.72); opacity: 0; z-index: 28;
+  }
+  #s5-profe-mini {
+    position: absolute; left: 50%; top: 682px; margin-left: -82px;
+    width: 164px; height: 204px; z-index: 25;
+    filter: drop-shadow(0 14px 24px rgba(10,1,4,0.72));
+  }
+
+  /* ---- Z4: CENTERED KARAOKE CAPTIONS ---- */
+  #kinetic-caption {
+    position: absolute; left: 32px; right: 32px; bottom: 118px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+    gap: 10px 12px; z-index: 50; min-height: 110px;
+  }
+  .k-word {
+    display: inline-block; font-family: Georgia, serif;
+    font-size: 44px; font-weight: 700; line-height: 1.15;
+    padding: 5px 12px; border-radius: 14px;
+  }
+  .k-word.on-dark { color: #FFF4EC; text-shadow: 0 3px 12px rgba(14,1,5,0.98), 0 0 24px rgba(14,1,5,0.92); }
+  .k-word.on-dark.hl { background: #FF5825; color: #FFF4EC; box-shadow: 0 10px 28px rgba(255,88,37,0.52); text-shadow: none; }
+  .k-word.on-light { color: #651424; text-shadow: 0 4px 16px rgba(101,20,36,0.12); }
+  .k-word.on-light.hl { background: #FF5825; color: #FFF4EC; box-shadow: 0 10px 26px rgba(255,88,37,0.38); text-shadow: none; }
+
+  #dust-canvas { position: absolute; inset: 0; z-index: 42; pointer-events: none; }
+  #fade-overlay { position: absolute; inset: 0; background: #180208; opacity: 0; z-index: 70; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1: DOMINGO 23:47 + PROFE DEADPAN BEHIND 3D DESK -->
+  <div id="scene-S1" class="scene">
+    <div id="s1-desk-bg"></div>
+    <div id="s1-top-vig"></div>
+    <div id="s1-clock-pill">DOMINGO • 23:47</div>
+    <div id="s1-profe-wrap">
+      <svg viewBox="0 0 360 400" width="390" height="420">
+        <defs><clipPath id="s1-hc"><ellipse cx="180" cy="148" rx="73" ry="67"/></clipPath></defs>
+        <g id="s1-body-bob">
+          <path d="M 122 252 Q 86 244 96 196" fill="none" stroke="#24050C" stroke-width="8" stroke-linecap="round"/>
+          <g id="s1-arm-r" transform-origin="238px 250px">
+            <path d="M 238 250 Q 284 252 290 212" fill="none" stroke="#24050C" stroke-width="8" stroke-linecap="round"/>
+            <g id="s1-scissors" transform="translate(274,170) rotate(-18)">
+              <line id="sc-b1" x1="16" y1="42" x2="36" y2="-4" stroke="#E5E0DC" stroke-width="7" stroke-linecap="round"/>
+              <line id="sc-b2" x1="18" y1="42" x2="-4" y2="-2" stroke="#CFC7C0" stroke-width="7" stroke-linecap="round"/>
+              <circle cx="17" cy="24" r="3" fill="#3B0914"/>
+              <circle cx="6" cy="54" r="13" fill="none" stroke="#FF5825" stroke-width="6"/>
+              <circle cx="30" cy="54" r="13" fill="none" stroke="#FF5825" stroke-width="6"/>
+            </g>
+          </g>
+          <rect x="118" y="218" width="124" height="168" rx="58" fill="#FFF4EC" stroke="#2B0610" stroke-width="7"/>
+          <path d="M 134 254 L 226 254 L 234 386 L 126 386 Z" fill="#651424" stroke="#2B0610" stroke-width="6"/>
+          <line x1="146" y1="222" x2="146" y2="256" stroke="#651424" stroke-width="10"/>
+          <line x1="214" y1="222" x2="214" y2="256" stroke="#651424" stroke-width="10"/>
+          <path d="M 192 268 L 210 240 L 222 248 L 204 276 Z" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+          <rect x="148" y="274" width="66" height="46" rx="10" fill="#FF5825" stroke="#2B0610" stroke-width="5"/>
+          <g id="s1-head-g" transform-origin="180px 210px">
+            <circle cx="180" cy="48" r="34" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+            <rect x="150" y="68" width="60" height="16" rx="8" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+            <ellipse cx="180" cy="148" rx="76" ry="70" fill="#FFF7F1" stroke="#2B0610" stroke-width="7"/>
+            <g clip-path="url(#s1-hc)"><ellipse cx="164" cy="140" rx="74" ry="68" fill="none" stroke="#EED4C2" stroke-width="24" opacity="0.72"/></g>
+            <path d="M 110 124 Q 146 86 184 94 Q 222 86 250 124 Q 214 106 180 112 Q 144 106 110 124 Z" fill="#7D293B" stroke="#2B0610" stroke-width="5"/>
+            <circle cx="150" cy="146" r="22" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+            <circle cx="210" cy="146" r="22" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+            <line x1="172" y1="146" x2="188" y2="146" stroke="#2B0610" stroke-width="4.5"/>
+            <path d="M 136 164 Q 150 172 164 164" fill="none" stroke="#E0A68B" stroke-width="4" stroke-linecap="round"/>
+            <path d="M 196 164 Q 210 172 224 164" fill="none" stroke="#E0A68B" stroke-width="4" stroke-linecap="round"/>
+            <g id="s1-eyes-open">
+              <path d="M 137 146 L 163 146 A 12 10 0 0 1 137 146 Z" fill="#2B0610"/>
+              <path d="M 197 146 L 223 146 A 12 10 0 0 1 197 146 Z" fill="#2B0610"/>
+              <line x1="133" y1="144" x2="167" y2="146" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+              <line x1="193" y1="146" x2="227" y2="144" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <g id="s1-eyes-blink" opacity="0">
+              <line x1="135" y1="150" x2="165" y2="150" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+              <line x1="195" y1="150" x2="225" y2="150" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+            </g>
+            <!-- Lip-sync mouth -->
+            <line id="s1-mouth-shut" x1="168" y1="186" x2="196" y2="184" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+            <ellipse id="s1-mouth-talk" cx="182" cy="186" rx="13" ry="9" fill="#651424" stroke="#2B0610" stroke-width="4.5" opacity="0"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div id="s1-desk-fg"></div>
+    <div id="s1-bottom-scrim"></div>
+  </div>
+
+  <!-- S2: 02:15 PANIC + FLYING PAPERS ON CREAM STUDIO -->
+  <div id="scene-S2" class="scene">
+    <div class="bg-cream"></div>
+    <div class="line-grid"></div>
+    <div id="s2-clock-box">23:47</div>
+    <div id="s2-scraps"></div>
+    <div id="s2-profe-wrap">
+      <svg viewBox="0 0 320 380" width="440" height="500">
+        <g id="s2-shake">
+          <line x1="138" y1="292" x2="112" y2="352" stroke="#2B0610" stroke-width="8" stroke-linecap="round"/>
+          <line x1="182" y1="292" x2="208" y2="352" stroke="#2B0610" stroke-width="8" stroke-linecap="round"/>
+          <path id="s2-arm-l" d="M 118 206 Q 62 162 56 102" fill="none" stroke="#2B0610" stroke-width="8" stroke-linecap="round"/>
+          <path id="s2-arm-r" d="M 202 206 Q 258 162 264 102" fill="none" stroke="#2B0610" stroke-width="8" stroke-linecap="round"/>
+          <path id="s2-tape" d="M 52 126 Q 160 156 268 118" fill="none" stroke="rgba(255,196,163,0.92)" stroke-width="15" stroke-linecap="round"/>
+          <rect x="114" y="180" width="92" height="122" rx="44" fill="#FFF4EC" stroke="#2B0610" stroke-width="7"/>
+          <path d="M 126 208 L 194 208 L 200 300 L 120 300 Z" fill="#651424" stroke="#2B0610" stroke-width="6"/>
+          <rect x="136" y="224" width="48" height="32" rx="8" fill="#FF5825" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="160" cy="46" r="28" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+          <rect x="136" y="64" width="48" height="13" rx="6" fill="#FF5825" stroke="#2B0610" stroke-width="3.5"/>
+          <ellipse cx="160" cy="128" rx="62" ry="56" fill="#FFF7F1" stroke="#2B0610" stroke-width="7"/>
+          <path d="M 104 108 Q 134 78 164 85 Q 194 78 216 108 Q 186 95 160 99 Q 132 95 104 108 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="136" cy="124" r="20" fill="#FFFFFF" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="184" cy="124" r="20" fill="#FFFFFF" stroke="#2B0610" stroke-width="4.5"/>
+          <line x1="156" y1="124" x2="164" y2="124" stroke="#2B0610" stroke-width="4.5"/>
+          <circle id="s2-p1" cx="136" cy="124" r="5" fill="#2B0610"/>
+          <circle id="s2-p2" cx="184" cy="124" r="5" fill="#2B0610"/>
+          <line x1="118" y1="98" x2="146" y2="106" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <line x1="202" y1="98" x2="174" y2="106" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <path id="s2-mouth-zig" d="M 134 158 L 143 148 L 152 160 L 160 148 L 168 160 L 177 148 L 186 158" fill="none" stroke="#2B0610" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path id="s2-sweat" d="M 232 94 Q 244 114 232 124 Q 220 114 232 94 Z" fill="#7FB8E6" stroke="#2B0610" stroke-width="3.5"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S3: JEITO 2027 (15 MIN) + HAPPY PROFE + 3D WALL PANEL -->
+  <div id="scene-S3" class="scene">
+    <div class="bg-burg-wall"></div>
+    <div class="bg-vig"></div>
+    <div id="s3-pills-row">
+      <div id="s3-p1" class="s3-step cr">1. Baixa</div>
+      <div id="s3-p2" class="s3-step cr">2. Imprime</div>
+      <div id="s3-p3" class="s3-step or">3. 15 min!</div>
+    </div>
+    <div id="s3-panel-card"><img src="assets/wall_panel_3d_craft.jpg" alt="" /></div>
+    <div id="s3-profe-wrap">
+      <svg viewBox="0 0 280 360" width="330" height="430">
+        <g id="s3-profe-g">
+          <line x1="114" y1="292" x2="108" y2="348" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <line x1="150" y1="292" x2="156" y2="348" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <path d="M 92 214 Q 60 236 78 264" fill="none" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <path d="M 172 214 Q 208 224 218 202" fill="none" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <!-- Steaming Mug -->
+          <rect x="206" y="182" width="38" height="40" rx="8" fill="#FFF4EC" stroke="#2B0610" stroke-width="4.5"/>
+          <path d="M 244 192 A 9 9 0 0 1 244 212" fill="none" stroke="#FFF4EC" stroke-width="4.5"/>
+          <path id="s3-st1" d="M 218 172 Q 214 156 222 144" fill="none" stroke="#FFC4A3" stroke-width="4" stroke-linecap="round"/>
+          <path id="s3-st2" d="M 232 172 Q 228 156 236 144" fill="none" stroke="#FFC4A3" stroke-width="4" stroke-linecap="round"/>
+          <rect x="88" y="182" width="88" height="118" rx="42" fill="#FFF4EC" stroke="#2B0610" stroke-width="6.5"/>
+          <path d="M 100 208 L 164 208 L 170 298 L 94 298 Z" fill="#651424" stroke="#2B0610" stroke-width="5.5"/>
+          <rect x="110" y="224" width="44" height="32" rx="8" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+          <circle cx="132" cy="48" r="27" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+          <rect x="110" y="64" width="44" height="12" rx="6" fill="#FF5825" stroke="#2B0610" stroke-width="3.5"/>
+          <ellipse cx="132" cy="128" rx="58" ry="54" fill="#FFF7F1" stroke="#2B0610" stroke-width="6.5"/>
+          <path d="M 78 110 Q 106 80 136 88 Q 166 80 186 110 Q 158 96 132 100 Q 104 96 78 110 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="109" cy="126" r="18" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="155" cy="126" r="18" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+          <line x1="127" y1="126" x2="137" y2="126" stroke="#2B0610" stroke-width="4.5"/>
+          <path d="M 99 128 Q 109 116 119 128" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M 145 128 Q 155 116 165 128" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <path id="s3-smile" d="M 116 154 Q 132 170 148 154" fill="none" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+          <ellipse id="s3-talk" cx="132" cy="158" rx="13" ry="9" fill="#651424" stroke="#2B0610" stroke-width="4" opacity="0"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S4: DEAD SILENCE + SHARP CLICK + MANIFESTO -->
+  <div id="scene-S4" class="scene">
+    <div class="bg-burg-wall"></div>
+    <div class="bg-vig"></div>
+    <div id="s4-headline">
+      Seu domingo merece<br/><span class="s4-hl">descanso.</span><br/>
+      Sua sala merece <span class="s4-hl">encanto.</span>
+    </div>
+    <div id="s4-profe-wrap">
+      <svg viewBox="0 0 280 340" width="380" height="440">
+        <g id="s4-profe-g">
+          <line x1="118" y1="274" x2="112" y2="328" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <line x1="154" y1="274" x2="160" y2="328" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <path d="M 98 202 Q 66 220 88 248" fill="none" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <path d="M 176 200 Q 220 184 246 156" fill="none" stroke="#FFF4EC" stroke-width="8" stroke-linecap="round"/>
+          <path id="s4-spark" d="M 248 124 Q 254 150 276 156 Q 254 162 248 188 Q 242 162 220 156 Q 242 150 248 124 Z" fill="#FF5825"/>
+          <rect x="92" y="170" width="88" height="114" rx="42" fill="#FFF4EC" stroke="#2B0610" stroke-width="6.5"/>
+          <path d="M 104 196 L 168 196 L 174 282 L 98 282 Z" fill="#651424" stroke="#2B0610" stroke-width="5.5"/>
+          <rect x="114" y="212" width="44" height="32" rx="8" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+          <circle cx="136" cy="44" r="27" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+          <rect x="114" y="60" width="44" height="12" rx="6" fill="#FF5825" stroke="#2B0610" stroke-width="3.5"/>
+          <ellipse cx="136" cy="122" rx="58" ry="52" fill="#FFF7F1" stroke="#2B0610" stroke-width="6.5"/>
+          <path d="M 82 104 Q 110 76 140 84 Q 170 76 190 104 Q 162 92 136 96 Q 108 92 82 104 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="113" cy="120" r="18" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+          <circle cx="159" cy="120" r="18" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4.5"/>
+          <line x1="131" y1="120" x2="141" y2="120" stroke="#2B0610" stroke-width="4.5"/>
+          <path d="M 103 122 Q 113 110 123 122" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M 149 122 Q 159 110 169 122" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+          <path id="s4-smile" d="M 120 146 Q 136 162 152 146" fill="none" stroke="#2B0610" stroke-width="6" stroke-linecap="round"/>
+          <ellipse id="s4-talk" cx="136" cy="150" rx="13" ry="9" fill="#651424" stroke="#2B0610" stroke-width="4" opacity="0"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- S5: FINALE 01.01.2027 SOLID CARD + BLURRED LOGO + CTA -->
+  <div id="scene-S5" class="scene">
+    <div class="bg-burg-wall"></div>
+    <div id="s5-bg-panel"></div>
+    <div class="bg-vig"></div>
+    <div id="s5-top-logo-wrap">
+      <div id="s5-top-halo"></div>
+      <img id="s5-top-logo" src="assets/Logo-vertical.png" alt="" />
+    </div>
+    <div id="s5-card-wrap">
+      <div id="s5-card-solid">
+        <div id="s5-card-hdr">
+          <div class="s5-ring"></div><div class="s5-ring"></div>
+          <div class="s5-ring"></div><div class="s5-ring"></div>
+        </div>
+        <div id="s5-card-body"><div id="s5-neon-date">01.01.2027</div></div>
+      </div>
+    </div>
+    <div id="s5-cta-pill">✈️ Manda pra amiga professora!</div>
+    <div id="s5-profe-mini">
+      <svg viewBox="0 0 240 310" width="164" height="204">
+        <g id="s5-wave-g">
+          <line x1="94" y1="248" x2="88" y2="298" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+          <line x1="130" y1="248" x2="136" y2="298" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+          <path d="M 76 184 Q 44 202 68 228" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+          <path id="s5-wave-arm" d="M 150 182 Q 194 150 206 106" fill="none" stroke="#FFF4EC" stroke-width="7" stroke-linecap="round"/>
+          <rect x="72" y="156" width="80" height="100" rx="36" fill="#FFF4EC" stroke="#2B0610" stroke-width="6"/>
+          <path d="M 82 178 L 142 178 L 147 254 L 77 254 Z" fill="#651424" stroke="#2B0610" stroke-width="5"/>
+          <rect x="92" y="192" width="40" height="28" rx="7" fill="#FF5825" stroke="#2B0610" stroke-width="4"/>
+          <circle cx="112" cy="40" r="24" fill="#7D293B" stroke="#2B0610" stroke-width="6"/>
+          <rect x="92" y="54" width="40" height="11" rx="5" fill="#FF5825" stroke="#2B0610" stroke-width="3"/>
+          <ellipse cx="112" cy="110" rx="52" ry="48" fill="#FFF7F1" stroke="#2B0610" stroke-width="6"/>
+          <path d="M 64 94 Q 88 68 114 74 Q 140 68 160 94 Q 136 82 112 86 Q 88 82 64 94 Z" fill="#7D293B" stroke="#2B0610" stroke-width="4"/>
+          <circle cx="91" cy="108" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+          <circle cx="133" cy="108" r="16" fill="rgba(255,255,255,0.22)" stroke="#2B0610" stroke-width="4"/>
+          <line x1="107" y1="108" x2="117" y2="108" stroke="#2B0610" stroke-width="4"/>
+          <path d="M 82 110 Q 91 99 100 110" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+          <path d="M 124 110 Q 133 99 142 110" fill="none" stroke="#2B0610" stroke-width="5" stroke-linecap="round"/>
+          <path d="M 98 132 Q 112 146 126 132" fill="none" stroke="#2B0610" stroke-width="5.5" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <canvas id="dust-canvas" width="720" height="1280"></canvas>
+  <div id="kinetic-caption"></div>
+  <div id="fade-overlay"></div>
+</div>
+
+<script>
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const lerp = (a, b, t) => a + (b - a) * t;
+const norm = (t, t0, t1) => clamp((t - t0) / Math.max(0.0001, t1 - t0), 0, 1);
+const easeOutExpo = x => x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const easeInOutQuart = x => x < 0.5 ? 8*x*x*x*x : 1 - Math.pow(-2*x + 2, 4)/2;
+const easeOutCubic = x => 1 - Math.pow(1 - x, 3);
+function springOut(x, zeta = 0.56, omega = 13.5) {
+  if (x <= 0) return 0; if (x >= 1) return 1;
+  const wd = omega * Math.sqrt(Math.max(0.01, 1 - zeta * zeta));
+  const f = (u) => 1 - Math.exp(-zeta*omega*u)*(Math.cos(wd*u)+(zeta/Math.sqrt(1-zeta*zeta))*Math.sin(wd*u));
+  return f(x) / f(1);
+}
+
+// Dust motes
+let seed = 202723;
+const rand = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const dust = Array.from({ length: 50 }, () => ({
+  x: rand()*720, y: rand()*1280, r: 1.5 + rand()*3.8,
+  vx: (rand()-0.4)*16, vy: -(12 + rand()*22), phase: rand()*6.28,
+  alpha: 0.16 + rand()*0.42, color: rand() > 0.4 ? '#FFF4EC' : '#FF5825'
+}));
+
+// Flying paper scraps for S2 panic scene
+const scrapsLayer = document.getElementById('s2-scraps');
+const scraps = Array.from({ length: 12 }, (_, i) => {
+  const el = document.createElement('div');
+  el.className = 'scrap';
+  const w = 44 + (i % 3) * 18, h = 34 + (i % 2) * 16;
+  const cols = ['#FFF4EC', '#FFC4A3', '#FF5825', '#651424'];
+  el.style.width = w + 'px'; el.style.height = h + 'px';
+  el.style.background = cols[i % cols.length];
+  el.style.border = '2.5px solid #2B0610';
+  scrapsLayer.appendChild(el);
+  return { el, x0: 60 + (i * 57) % 600, y0: 250 + (i * 89) % 580, vx: (i%2?1:-1)*(26+i*4), vy: -18 - (i%4)*9, rot0: i*35, vr: (i%2?1:-1)*(65+i*12) };
+});
+
+let TL = null, SC = {}, CHUNKS = [], READY = false;
+async function init() {
+  TL = await (await fetch('master_timeline.json')).json();
+  TL.scenes.forEach(s => { SC[s.scene] = s; });
+  const map = new Map();
+  for (const w of TL.words) {
+    if (!map.has(w.chunk_id)) map.set(w.chunk_id, { id: w.chunk_id, scene: w.scene, start: w.chunk_start, end: w.chunk_end, words: [] });
+    map.get(w.chunk_id).words.push(w);
+  }
+  CHUNKS = Array.from(map.values());
+  READY = true;
+  window.renderFrame(0);
+}
+window.isReady = () => READY && Array.from(document.images).every(im => im.complete && im.naturalWidth > 0);
+
+const els = {
+  S1: document.getElementById('scene-S1'), S2: document.getElementById('scene-S2'),
+  S3: document.getElementById('scene-S3'), S4: document.getElementById('scene-S4'),
+  S5: document.getElementById('scene-S5'),
+};
+const capBox = document.getElementById('kinetic-caption');
+const dustCanvas = document.getElementById('dust-canvas');
+const dCtx = dustCanvas.getContext('2d');
+const fadeOv = document.getElementById('fade-overlay');
+let lastChunkId = null;
+
+function isSpeaking(t) {
+  return TL.words.some(w => t >= w.t_start && t <= w.t_end);
+}
+
+function renderCaption(t, activeScene) {
+  if (t > SC.S5.t_voice_end + 0.15) { capBox.innerHTML = ''; lastChunkId = null; return; }
+  const active = CHUNKS.find(c => t >= c.start - 0.04 && t <= c.end);
+  if (!active) { capBox.innerHTML = ''; lastChunkId = null; return; }
+  const isLight = (activeScene === 'S2');
+  const clsBase = isLight ? 'on-light' : 'on-dark';
+
+  if (lastChunkId !== active.id) {
+    capBox.innerHTML = active.words.map((w, i) => `<span class="k-word ${clsBase}" id="kw-${i}">${w.text}</span>`).join('');
+    lastChunkId = active.id;
+  }
+  active.words.forEach((w, i) => {
+    const sp = document.getElementById(`kw-${i}`);
+    if (!sp) return;
+    const p = norm(t, w.t_start - 0.04, w.t_start + 0.14);
+    const e = springOut(p, 0.56, 15.0);
+    const spoken = t >= w.t_start - 0.04;
+    const isCur = t >= w.t_start - 0.04 && t <= w.t_end + 0.08;
+    sp.style.opacity = (spoken ? lerp(0.45, 1.0, clamp(p*2.2, 0, 1)) : 0.42).toFixed(3);
+    sp.style.transform = `translate3d(0, ${(spoken ? lerp(10, 0, easeOutExpo(p)) : 6).toFixed(1)}px, 0) scale(${(spoken ? (isCur ? lerp(0.92, 1.06, e) : 1.0) : 0.94).toFixed(4)})`;
+    if (w.highlight) { if (spoken) sp.classList.add('hl'); else sp.classList.remove('hl'); }
+  });
+}
+
+function drawDust(t, isDark) {
+  dCtx.clearRect(0, 0, 720, 1280);
+  if (!isDark) return;
+  for (const p of dust) {
+    const x = ((p.x + p.vx*t + Math.sin(t*1.1+p.phase)*14) % 760 + 760) % 760 - 20;
+    const y = ((p.y + p.vy*t) % 1320 + 1320) % 1320 - 20;
+    dCtx.save();
+    dCtx.globalAlpha = p.alpha * (0.6 + 0.4 * Math.sin(t*2.2 + p.phase));
+    dCtx.shadowColor = '#FF5825'; dCtx.shadowBlur = 8; dCtx.fillStyle = p.color;
+    dCtx.beginPath(); dCtx.arc(x, y, p.r, 0, Math.PI*2); dCtx.fill();
+    dCtx.restore();
+  }
+}
+
+window.renderFrame = function(t) {
+  if (!TL) return;
+  const kp = TL.key_sync_points;
+  const talking = isSpeaking(t) && (Math.floor(t * 11) % 2 === 0);
+
+  let activeScene = 'S5';
+  for (const s of TL.scenes) { if (t >= s.t_start && t < s.t_end) { activeScene = s.scene; break; } }
+  Object.keys(els).forEach(k => { els[k].style.opacity = k === activeScene ? '1' : '0'; });
+
+  // ==================== S1: DOMINGO 23:47 + DEADPAN PROFE BEHIND DESK ====================
+  if (activeScene === 'S1') {
+    const s = SC.S1;
+    const pilP = springOut(norm(t, 0.0, 0.45), 0.56, 14.0);
+    document.getElementById('s1-clock-pill').style.transform = `translateX(-50%) scale(${lerp(0.65, 1.0, pilP).toFixed(4)})`;
+
+    // Slow sleepy head nod + periodic blink + Ricks-Clips stepped lip-sync!
+    const bobY = Math.sin(t * 2.2) * 5;
+    document.getElementById('s1-body-bob').setAttribute('transform', `translate(0, ${bobY.toFixed(1)})`);
+    const headTilt = Math.sin(t * 1.4) * 3.5;
+    document.getElementById('s1-head-g').setAttribute('transform', `rotate(${headTilt.toFixed(2)}, 180, 210)`);
+
+    const blink = (t > 1.05 && t < 1.24) || (t > 3.25 && t < 3.44);
+    document.getElementById('s1-eyes-open').setAttribute('opacity', blink ? '0' : '1');
+    document.getElementById('s1-eyes-blink').setAttribute('opacity', blink ? '1' : '0');
+    document.getElementById('s1-mouth-shut').setAttribute('opacity', talking ? '0' : '1');
+    document.getElementById('s1-mouth-talk').setAttribute('opacity', talking ? '1' : '0');
+
+    // Scissors snip animation locked EXACTLY to t_snip1 & t_snip2!
+    const sn1 = Math.sin(norm(t, kp.t_snip1 - 0.05, kp.t_snip1 + 0.16) * Math.PI);
+    const sn2 = Math.sin(norm(t, kp.t_snip2 - 0.05, kp.t_snip2 + 0.16) * Math.PI);
+    const sn = Math.max(sn1, sn2);
+    document.getElementById('s1-arm-r').setAttribute('transform', `rotate(${(-12 * sn).toFixed(1)}, 238, 250)`);
+    document.getElementById('sc-b1').setAttribute('x2', (36 - 16 * sn).toFixed(1));
+    document.getElementById('sc-b2').setAttribute('x2', (-4 + 16 * sn).toFixed(1));
+  }
+
+  // ==================== S2: 02:15 CARTOON PANIC + FLYING PAPERS ====================
+  if (activeScene === 'S2') {
+    const s = SC.S2;
+    const loc = t - s.t_start;
+    const inP = easeOutExpo(norm(loc, 0, 0.34));
+    els.S2.style.transform = `translate3d(0, ${lerp(180, 0, inP).toFixed(1)}px, 0)`;
+
+    // Clock steps rapidly 23:47 -> 00:30 -> 01:40 -> 02:15 on the 4 clock_tick SFX!
+    const times = ['23:47', '00:30', '01:40', '02:15'];
+    let ci = 0;
+    if (loc >= 0.84) ci = 3; else if (loc >= 0.62) ci = 2; else if (loc >= 0.40) ci = 1;
+    const cb = document.getElementById('s2-clock-box');
+    cb.textContent = times[ci];
+    const tickPop = 1 + 0.09 * Math.sin(norm(loc, 0.18 + ci*0.22, 0.36 + ci*0.22) * Math.PI);
+    cb.style.transform = `translateX(-50%) scale(${tickPop.toFixed(3)})`;
+
+    // Frantic panic jitter + waving stick arms + bouncing sweat drop!
+    const jx = Math.sin(t * 42) * 3.5;
+    const jy = Math.cos(t * 36) * 3.5;
+    document.getElementById('s2-shake').setAttribute('transform', `translate(${jx.toFixed(1)}, ${jy.toFixed(1)})`);
+    const wave = Math.sin(t * 18) * 18;
+    document.getElementById('s2-arm-l').setAttribute('d', `M 118 206 Q 62 ${(162 + wave).toFixed(0)} ${(56 + wave*0.4).toFixed(0)} ${(102 - wave).toFixed(0)}`);
+    document.getElementById('s2-arm-r').setAttribute('d', `M 202 206 Q 258 ${(162 - wave).toFixed(0)} ${(264 - wave*0.4).toFixed(0)} ${(102 + wave).toFixed(0)}`);
+    document.getElementById('s2-p1').setAttribute('cx', (136 + Math.sin(t*28)*3).toFixed(1));
+    document.getElementById('s2-p2').setAttribute('cx', (184 + Math.cos(t*28)*3).toFixed(1));
+    document.getElementById('s2-sweat').setAttribute('transform', `translate(0, ${(Math.sin(t*10)*8).toFixed(1)})`);
+
+    // Flying chaotic paper scraps
+    scraps.forEach(sc => {
+      const x = ((sc.x0 + sc.vx * loc) % 760 + 760) % 760 - 20;
+      const y = ((sc.y0 + sc.vy * loc) % 860 + 860) % 860 + 180;
+      const rot = sc.rot0 + sc.vr * loc;
+      sc.el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${rot.toFixed(1)}deg)`;
+    });
+  }
+
+  // ==================== S3: JEITO 2027 (15 MIN) + HAPPY PROFE + 3D WALL PANEL ====================
+  if (activeScene === 'S3') {
+    const s = SC.S3;
+    const st = kp.s3_times;
+    [
+      { id: 's3-p1', t0: st.baixa || s.t_voice_start + 1.5 },
+      { id: 's3-p2', t0: st.imprime || s.t_voice_start + 2.1 },
+      { id: 's3-p3', t0: st.quinze || s.t_voice_start + 2.8 },
+    ].forEach(p => {
+      const el = document.getElementById(p.id);
+      const pr = springOut(norm(t, p.t0 - 0.04, p.t0 + 0.36), 0.54, 14.5);
+      el.style.opacity = norm(t, p.t0 - 0.04, p.t0 + 0.08).toFixed(3);
+      el.style.transform = `scale(${lerp(0.6, 1.0, pr).toFixed(4)})`;
+    });
+
+    const tPan = st.painel || (s.t_voice_start + 3.2);
+    const panP = springOut(norm(t, Math.min(s.t_start + 0.35, tPan - 0.2), Math.min(s.t_start + 0.95, tPan + 0.35)), 0.58, 12.5);
+    const pc = document.getElementById('s3-panel-card');
+    pc.style.opacity = norm(t, s.t_start + 0.25, s.t_start + 0.55).toFixed(3);
+    pc.style.transform = `scale(${lerp(0.74, 1.0, panP).toFixed(4)}) translateY(${(Math.sin(t*2.4)*6).toFixed(1)}px)`;
+
+    // Happy swaying Profe + steaming coffee + lip-sync!
+    const sway = Math.sin(t * 3.2) * 3.5;
+    document.getElementById('s3-profe-g').setAttribute('transform', `rotate(${sway.toFixed(2)}, 132, 340)`);
+    document.getElementById('s3-st1').setAttribute('transform', `translate(0, ${(-((t*24)%16)).toFixed(1)})`);
+    document.getElementById('s3-st2').setAttribute('transform', `translate(0, ${(-(((t+0.35)*24)%16)).toFixed(1)})`);
+    document.getElementById('s3-smile').setAttribute('opacity', talking ? '0' : '1');
+    document.getElementById('s3-talk').setAttribute('opacity', talking ? '1' : '0');
+  }
+
+  // ==================== S4: DEAD SILENCE + SHARP CLICK + MANIFESTO ====================
+  if (activeScene === 'S4') {
+    const pop = springOut(norm(t, kp.t_sharp_click - 0.04, kp.t_sharp_click + 0.42), 0.56, 13.5);
+    document.getElementById('s4-headline').style.opacity = norm(t, kp.t_sharp_click - 0.04, kp.t_sharp_click + 0.10).toFixed(3);
+    document.getElementById('s4-headline').style.transform = `scale(${lerp(0.82, 1.0, pop).toFixed(4)})`;
+    document.getElementById('s4-profe-wrap').style.transform = `scale(${lerp(0.84, 1.0, pop).toFixed(4)}) translateY(${(Math.sin(t*2.8)*5).toFixed(1)}px)`;
+    const spSc = 0.85 + 0.25 * Math.sin(t * 7.5);
+    document.getElementById('s4-spark').setAttribute('transform', `translate(248,156) scale(${spSc.toFixed(3)}) translate(-248,-156)`);
+    document.getElementById('s4-smile').setAttribute('opacity', talking ? '0' : '1');
+    document.getElementById('s4-talk').setAttribute('opacity', talking ? '1' : '0');
+  }
+
+  // ==================== S5: FINALE 01.01.2027 SOLID CARD + WAVING PROFE + CTA ====================
+  if (activeScene === 'S5') {
+    const s = SC.S5;
+    const flipP = norm(t, s.t_start, s.t_start + 0.56);
+    const eFlip = springOut(flipP, 0.64, 12.0);
+    const cw = document.getElementById('s5-card-wrap');
+    cw.style.opacity = norm(t, s.t_start, s.t_start + 0.14).toFixed(3);
+    cw.style.transform = `translate3d(0, ${lerp(130, 0, easeOutExpo(flipP)).toFixed(1)}px, 0) rotateX(${lerp(-74, 0, eFlip).toFixed(2)}deg) scale(${lerp(0.82, 1.0, eFlip).toFixed(4)})`;
+    document.getElementById('s5-top-logo-wrap').style.opacity = easeOutCubic(norm(t, s.t_start + 0.1, s.t_start + 0.55)).toFixed(3);
+
+    let neon = 0.25;
+    if (t >= kp.t_neon_on && t < kp.t_neon_on + 0.26) {
+      const f = (t - kp.t_neon_on) / 0.26;
+      neon = f < 0.3 ? 1.0 : (f < 0.5 ? 0.35 : 1.0);
+    } else if (t >= kp.t_neon_on + 0.26) neon = 1.0;
+    const nd = document.getElementById('s5-neon-date');
+    nd.style.opacity = lerp(0.35, 1.0, neon).toFixed(3);
+    nd.style.textShadow = `0 0 ${(8*neon).toFixed(1)}px #FFF4EC, 0 0 ${(24*neon).toFixed(1)}px #FF5825, 0 0 ${(54*neon).toFixed(1)}px #FF5825, 0 0 ${(100*neon).toFixed(1)}px rgba(255,88,37,0.95)`;
+
+    const ctaP = springOut(norm(t, kp.t_cta - 0.04, kp.t_cta + 0.40), 0.54, 14.5);
+    const ctaEl = document.getElementById('s5-cta-pill');
+    ctaEl.style.opacity = norm(t, kp.t_cta - 0.04, kp.t_cta + 0.10).toFixed(3);
+    ctaEl.style.transform = `translateX(-50%) scale(${lerp(0.65, 1.0, ctaP).toFixed(4)})`;
+
+    // Profe waving goodbye cheerfully!
+    const wv = Math.sin(t * 10) * 14;
+    document.getElementById('s5-wave-arm').setAttribute('d', `M 150 182 Q 194 150 ${(206 + wv).toFixed(1)} 106`);
+  }
+
+  drawDust(t, activeScene !== 'S2');
+  renderCaption(t, activeScene);
+  const fo = t > TL.total_duration - 0.80 ? easeInOutQuart(norm(t, TL.total_duration - 0.80, TL.total_duration)) : 0;
+  fadeOv.style.opacity = fo.toFixed(4);
+};
+
+init();
+</script>
+</body>
+</html>

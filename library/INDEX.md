@@ -38,3 +38,7 @@ Esta biblioteca consolida toda a engenharia reversa frame a frame dos 9 vídeos 
 - **`V07_brands_tailer`** — *BrandsTailer — Tired of Poor Marketing? (High-Pace Corporate 3D Motion Promo)* (`17.8s`): `videos/V07_brands_tailer/breakdown.md` | `videos/V07_brands_tailer/elements.json` | `analysis/contact_sheets/V07_brands_tailer/`
 - **`V08_cynosure_designs`** — *Cynosure Designs — Every Brand Starts as a Blank Space (Fluid Crimson & Editorial White Brand Motion Reel)* (`50.02s`): `videos/V08_cynosure_designs/breakdown.md` | `videos/V08_cynosure_designs/elements.json` | `analysis/contact_sheets/V08_cynosure_designs/`
 - **`V09_social_heaven`** — *Social Heaven — Why Your Instagram Ads Fail (5 Profile Fixes Before Running Ads)* (`77.63s`): `videos/V09_social_heaven/breakdown.md` | `videos/V09_social_heaven/elements.json` | `analysis/contact_sheets/V09_social_heaven/`
+
+## Estudos Especiais de Personagens & Formatos (`videos/`)
+
+- **`ricks_clips_2d_on_3d_study`** — *Análise 2D-em-3D estilo `@RicksClips3000` (3 YouTube Shorts: bonecos modulares minimalistas, troca seca de expressões, lip-sync por sílaba, membros palito e foley cômico)*: `videos/ricks_clips_2d_on_3d_study/ANALYSIS_RICKS_CLIPS.md`
